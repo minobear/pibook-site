@@ -159,19 +159,19 @@
     <div class="doc-meta">
       <span lang="zh-Hant">生效日期：2026 年 8 月 28 日</span>
       <span lang="en">Effective: 28 August 2026</span>
-      <span lang="zh-Hant">最後更新：2026 年 10 月 21 日</span>
-      <span lang="en">Last updated: 21 October 2026</span>
-      <span lang="zh-Hant">版本 1.9</span>
+      <span lang="zh-Hant">最後更新：2026 年 11 月 14 日</span>
+      <span lang="en">Last updated: 14 November 2026</span>
+      <span lang="zh-Hant">版本 2.0</span>
       <span lang="zh-Hans">生效日期：2026 年 8 月 28 日</span>
-      <span lang="zh-Hans">最后更新：2026 年 10 月 21 日</span>
-      <span lang="zh-Hans">版本 1.9</span>
-      <span lang="en">Version 1.9</span>
+      <span lang="zh-Hans">最后更新：2026 年 11 月 14 日</span>
+      <span lang="zh-Hans">版本 2.0</span>
+      <span lang="en">Version 2.0</span>
       <span lang="ja">施行日：2026年8月28日</span>
-      <span lang="ja">最終更新日：2026年10月21日</span>
-      <span lang="ja">バージョン 1.9</span>
+      <span lang="ja">最終更新日：2026年11月14日</span>
+      <span lang="ja">バージョン 2.0</span>
       <span lang="ko">시행일: 2026년 8월 28일</span>
-      <span lang="ko">최종 수정일: 2026년 10월 21일</span>
-      <span lang="ko">버전 1.9</span>
+      <span lang="ko">최종 수정일: 2026년 11월 14일</span>
+      <span lang="ko">버전 2.0</span>
     </div>
   </div>
 
@@ -788,13 +788,13 @@
         </thead>
         <tbody>
           <tr>
-            <td>匿名安裝識別碼</td>
-            <td>App 首次啟動時在本機產生的隨機字串。它不是裝置識別碼，也不含任何可辨識你身分的資訊；解除安裝後重裝會產生新的一組。</td>
-            <td>啟動 App 時（可隨分析功能一併關閉）</td>
+            <td>裝置識別碼<br>（拍簿自己的）</td>
+            <td>App 首次啟動時產生的隨機字串，用來認出「這是同一台裝置」。iPhone、iPad 上存在裝置的鑰匙圈，<strong>重新安裝後沿用同一組</strong>；Android 上是由系統提供給本 App 的 ANDROID_ID 推導出的單向雜湊（原始值不會離開裝置；每個 App 拿到的都不同，無法用來跨 App 追蹤）。它不含任何可辨識你身分的資訊，也不是廣告識別碼。用途：使用分析、登入後帳號的裝置清單與每台裝置各自的備份、避免同一台裝置重複兌換邀請碼。</td>
+            <td>啟動 App 時（關閉分析功能後不再送往分析服務）</td>
           </tr>
           <tr>
             <td>安裝次數紀錄<br>（僅 iPhone、iPad）</td>
-            <td>存在你裝置鑰匙圈裡的一小筆紀錄：這台裝置裝過拍簿幾次、第一次安裝的日期、最後一次使用的日期與 App 版本。它<strong>不含任何識別碼</strong>，無法把刪除前與重新安裝後的使用串成同一個人。iOS 在解除安裝 App 後仍會保留鑰匙圈裡的資料，所以這筆紀錄會留在裝置上；傳給我們的只有「這是第幾次安裝、離上次使用隔了幾天、之前用的版本」，用來統計重新安裝的比例。</td>
+            <td>存在你裝置鑰匙圈裡的一小筆紀錄：這台裝置裝過拍簿幾次、第一次安裝的日期、最後一次使用的日期與 App 版本。這筆紀錄本身<strong>不含任何識別碼</strong>。iOS 在解除安裝 App 後仍會保留鑰匙圈裡的資料，所以這筆紀錄會留在裝置上；傳給我們的只有「這是第幾次安裝、離上次使用隔了幾天、之前用的版本」，用來統計重新安裝的比例。</td>
             <td>每次安裝後第一次啟動 App 時（關閉分析功能後不再記錄，也不再傳送）</td>
           </tr>
           <tr>
@@ -803,18 +803,23 @@
             <td>只有在你主動選擇登入時</td>
           </tr>
           <tr>
+            <td>帳號的裝置清單<br>（僅登入時）</td>
+            <td>裝置識別碼、平台、機型名稱（例如 iPhone 15 Pro；<strong>不含你替裝置取的名稱</strong>）、最後使用時間、是否正在使用帳號上的 Premium、被哪一台新手機接手。用來在帳號頁列出你的裝置，以及限制同一個帳號同時使用 Premium 的裝置數。你可以在帳號頁移除任何一台。</td>
+            <td>登入後開啟 App 時</td>
+          </tr>
+          <tr>
             <td>整理進度備份<br>（雲端備份，選用）</td>
-            <td>照片<strong>指紋</strong>（由拍攝時間、檔案大小、影像感知雜湊等推導出的單向雜湊值，<strong>無法還原成影像</strong>）、你裝置系統相簿中的照片編號、各項整理狀態（已整理／待刪除／已壓縮等）、備份裝置代號、平台與 App 版本；以及你在修圖裡存下的自訂內容（例如風格、版面、署名與浮水印的文字、追色用過的參考照片的色彩數據，<strong>不含任何照片</strong>）。</td>
+            <td>照片<strong>指紋</strong>（由拍攝時間、檔案大小、影像感知雜湊等推導出的單向雜湊值，<strong>無法還原成影像</strong>）、你裝置系統相簿中的照片編號、各項整理狀態（已整理／待刪除／已壓縮等）、備份裝置代號、平台與 App 版本；以及你在修圖裡存下的自訂內容（例如風格、版面、署名與浮水印的文字、追色用過的參考照片的色彩數據，<strong>不含任何照片</strong>）。<strong>每台裝置各存一份。</strong>同一個帳號的其他裝置會讀取這份備份：取用你的設定與修圖自訂內容；照片相同的裝置之間同步整理進度；換新手機時接手舊手機的紀錄。待刪除清單只會帶回同一台裝置（重新安裝時）或接手它的新手機，不會出現在其他裝置。</td>
             <td>登入且開啟雲端備份後，定期自動進行</td>
           </tr>
           <tr>
             <td>訂閱與購買紀錄</td>
-            <td>商品代號、商店交易編號、購買與到期時間、購買平台、權益狀態。<strong>我們不會接觸到你的信用卡號、銀行帳號或任何付款憑證</strong> —— 訂閱付款全程由 Apple 或 Google 處理。</td>
+            <td>商品代號、商店交易編號、購買與到期時間、購買平台、權益狀態；以及這筆購買屬於哪一個拍簿帳號。你在持有該商店帳號的手機上登入其他拍簿帳號時，App 會顯示所屬帳號部分遮蔽的電子郵件（例如 s•••@gmail.com），讓你知道它屬於哪個帳號。<strong>我們不會接觸到你的信用卡號、銀行帳號或任何付款憑證</strong> —— 訂閱付款全程由 Apple 或 Google 處理。</td>
             <td>你購買或還原購買時</td>
           </tr>
           <tr>
             <td>邀請紀錄<br>（僅在你使用邀請功能時）</td>
-            <td>你的邀請碼；每一次兌換的時間、兌換雙方的帳號識別碼、雙方各得到的 Premium 天數，以及兌換那台裝置的匿名安裝識別碼（用來避免同一台裝置重複兌換，或兌換自己另一個帳號的碼）。<strong>邀請碼本身不含任何個人資料；</strong>你分享給誰、用什麼方式分享，我們不會知道。</td>
+            <td>你的邀請碼；每一次兌換的時間、兌換雙方的帳號識別碼、雙方各得到的 Premium 天數，以及兌換那台裝置的裝置識別碼（用來避免同一台裝置重複兌換，或兌換自己另一個帳號的碼）。<strong>邀請碼本身不含任何個人資料；</strong>你分享給誰、用什麼方式分享，我們不會知道。</td>
             <td>登入後打開任務中心時產生邀請碼；朋友兌換時</td>
           </tr>
           <tr>
@@ -843,13 +848,13 @@
         </thead>
         <tbody>
           <tr>
-            <td>Anonymous install ID</td>
-            <td>A random string generated locally on first launch. It is not a device identifier and contains nothing that identifies you. Reinstalling produces a new one.</td>
-            <td>On app launch (switched off with analytics)</td>
+            <td>Device ID<br>(Pibook’s own)</td>
+            <td>A random string generated on first launch that lets us recognise the same device. On iPhone and iPad it is kept in the device keychain, so <strong>a reinstall keeps the same one</strong>; on Android it is a one-way hash derived from the ANDROID_ID the system gives this app (the raw value never leaves the device, and every app gets a different one, so it cannot track you across apps). It contains nothing that identifies you and is not an advertising identifier. Used for analytics, for your account’s device list and per-device backups once signed in, and to stop one device redeeming invite codes repeatedly.</td>
+            <td>On app launch (no longer sent to analytics once analytics is off)</td>
           </tr>
           <tr>
             <td>Install count record<br>(iPhone and iPad only)</td>
-            <td>A small record kept in your device’s keychain: how many times Pibook has been installed on this device, the date of the first install, and the date and app version of the last use. It <strong>contains no identifier</strong> and cannot link use before and after a reinstall to the same person. iOS keeps keychain data after an app is deleted, so this record stays on the device. We receive only which install this is, how many days passed since the last use and the previous version, so we can measure how often people reinstall.</td>
+            <td>A small record kept in your device’s keychain: how many times Pibook has been installed on this device, the date of the first install, and the date and app version of the last use. The record itself <strong>contains no identifier</strong>. iOS keeps keychain data after an app is deleted, so this record stays on the device. We receive only which install this is, how many days passed since the last use and the previous version, so we can measure how often people reinstall.</td>
             <td>On the first launch after each install (no longer recorded or sent once analytics is off)</td>
           </tr>
           <tr>
@@ -858,18 +863,23 @@
             <td>Only if you choose to sign in</td>
           </tr>
           <tr>
+            <td>Your account’s device list<br>(signed in only)</td>
+            <td>Device ID, platform, model name (for example iPhone 15 Pro; <strong>never the name you gave the device</strong>), when it was last used, whether it is using the account’s Premium, and which new phone took it over. Used to list your devices on the account screen and to limit how many devices can use one account’s Premium at the same time. You can remove any device from the account screen.</td>
+            <td>When you open the app while signed in</td>
+          </tr>
+          <tr>
             <td>Progress backup<br>(cloud backup, optional)</td>
-            <td>Photo <strong>fingerprints</strong> (one-way hashes derived from capture time, file size and perceptual image hashes — <strong>no image can be reconstructed from them</strong>), the photo identifiers used by your device’s system library, your organising state (reviewed / pending deletion / compressed, and so on), a device key, platform and app version; and the custom content you have saved in the editor (such as styles, layouts, the text of your signature and watermark, and the colour data of reference photos you have used in Match — <strong>never any photos</strong>).</td>
+            <td>Photo <strong>fingerprints</strong> (one-way hashes derived from capture time, file size and perceptual image hashes — <strong>no image can be reconstructed from them</strong>), the photo identifiers used by your device’s system library, your organising state (reviewed / pending deletion / compressed, and so on), a device key, platform and app version; and the custom content you have saved in the editor (such as styles, layouts, the text of your signature and watermark, and the colour data of reference photos you have used in Match — <strong>never any photos</strong>).<strong>Each device keeps its own backup.</strong> Your account’s other devices read it to pick up your preferences and saved edits, to share organising progress between devices that have the same photos, and to let a new phone pick up where your old one left off. Pending deletions only return to the same device (after a reinstall) or to the new phone that takes it over, never to your other devices.</td>
             <td>Periodically, once signed in with backup enabled</td>
           </tr>
           <tr>
             <td>Subscription and purchase records</td>
-            <td>Product ID, store transaction ID, purchase and expiry times, platform, entitlement status. <strong>We never see your card number, bank details or any payment credential</strong> — subscription payments are handled end to end by Apple or Google.</td>
+            <td>Product ID, store transaction ID, purchase and expiry times, platform, entitlement status; and which Pibook account the purchase belongs to. If you sign in to a different Pibook account on the phone that holds the store account, the app shows the owning account’s partly hidden email (for example s•••@gmail.com) so you know which account it belongs to. <strong>We never see your card number, bank details or any payment credential</strong> — subscription payments are handled end to end by Apple or Google.</td>
             <td>When you purchase or restore</td>
           </tr>
           <tr>
             <td>Invite records<br>(only if you use invites)</td>
-            <td>Your invite code; for each redemption, the time, the account identifiers of both people, the Premium days each received, and the anonymous install ID of the redeeming device (so one device cannot redeem twice, or redeem a code belonging to another of its own accounts). <strong>An invite code contains no personal data.</strong> We do not know whom you share it with or how.</td>
+            <td>Your invite code; for each redemption, the time, the account identifiers of both people, the Premium days each received, and the device ID of the redeeming device (so one device cannot redeem twice, or redeem a code belonging to another of its own accounts). <strong>An invite code contains no personal data.</strong> We do not know whom you share it with or how.</td>
             <td>Code created when you open Tasks while signed in; records made when a friend redeems</td>
           </tr>
           <tr>
@@ -913,13 +923,13 @@
         </thead>
         <tbody>
           <tr>
-            <td>匿名安装标识符</td>
-            <td>App 首次启动时在本地生成的随机字符串。它不是设备标识符，也不含任何可识别你身份的信息；卸载后重新安装会生成一个新的标识符。</td>
-            <td>启动 App 时（可随分析功能一并关闭）</td>
+            <td>设备标识符<br>（拍簿自己的）</td>
+            <td>App 首次启动时生成的随机字符串，用来认出“这是同一台设备”。iPhone、iPad 上存储在设备的钥匙串中，<strong>重新安装后沿用同一组</strong>；Android 上是由系统提供给本 App 的 ANDROID_ID 推导出的单向哈希（原始值不会离开设备；每个 App 拿到的都不同，无法用来跨 App 追踪）。它不含任何可识别你身份的信息，也不是广告标识符。用途：使用分析、登录后账号的设备列表与每台设备各自的备份、避免同一台设备重复兑换邀请码。</td>
+            <td>启动 App 时（关闭分析功能后不再发送给分析服务）</td>
           </tr>
           <tr>
             <td>安装次数记录<br>（仅 iPhone、iPad）</td>
-            <td>保存在你设备钥匙串中的一小条记录：这台设备安装过拍簿几次、第一次安装的日期、最后一次使用的日期与 App 版本。它<strong>不含任何标识符</strong>，无法把删除前与重新安装后的使用关联为同一个人。iOS 在卸载 App 后仍会保留钥匙串中的数据，所以这条记录会留在设备上；发送给我们的只有“这是第几次安装、距离上次使用隔了几天、之前使用的版本”，用于统计重新安装的比例。</td>
+            <td>存储在你设备钥匙串中的一小条记录：这台设备安装过拍簿几次、首次安装日期、最后一次使用的日期与 App 版本。这条记录本身<strong>不含任何标识符</strong>。iOS 在卸载 App 后仍会保留钥匙串中的数据，因此这条记录会留在设备上；发送给我们的只有“这是第几次安装、距上次使用隔了几天、之前使用的版本”，用于统计重新安装的比例。</td>
             <td>每次安装后第一次启动 App 时（关闭分析功能后不再记录，也不再发送）</td>
           </tr>
           <tr>
@@ -928,18 +938,23 @@
             <td>仅在你主动选择登录时</td>
           </tr>
           <tr>
+            <td>账号的设备列表<br>（仅登录时）</td>
+            <td>设备标识符、平台、机型名称（例如 iPhone 15 Pro；<strong>不含你为设备取的名称</strong>）、最后使用时间、是否正在使用账号上的 Premium、被哪一台新手机接手。用于在账号页列出你的设备，以及限制同一个账号同时使用 Premium 的设备数。你可以在账号页移除任何一台。</td>
+            <td>登录后打开 App 时</td>
+          </tr>
+          <tr>
             <td>整理进度备份<br>（云端备份，可选）</td>
-            <td>照片<strong>指纹</strong>（由拍摄时间、文件大小、图像感知哈希等推导出的单向哈希值，<strong>无法还原成图像</strong>）、你设备系统相册中的照片编号、各项整理状态（已整理／待删除／已压缩等）、备份设备代号、平台与 App 版本；以及你在修图里保存的自定义内容（例如风格、版面、署名与水印的文字、追色用过的参考照片的色彩数据，<strong>不含任何照片</strong>）。</td>
+            <td>照片<strong>指纹</strong>（由拍摄时间、文件大小、图像感知哈希等推导出的单向哈希值，<strong>无法还原成图像</strong>）、你设备系统相册中的照片编号、各项整理状态（已整理／待删除／已压缩等）、备份设备代号、平台与 App 版本；以及你在修图里保存的自定义内容（例如风格、版面、署名与水印的文字、追色用过的参考照片的色彩数据，<strong>不含任何照片</strong>）。<strong>每台设备各存一份。</strong>同一个账号的其他设备会读取这份备份：取用你的设置与修图自定义内容；照片相同的设备之间同步整理进度；换新手机时接手旧手机的记录。待删除列表只会带回同一台设备（重新安装时）或接手它的新手机，不会出现在其他设备。</td>
             <td>登录并开启云端备份后，定期自动进行</td>
           </tr>
           <tr>
             <td>订阅与购买记录</td>
-            <td>商品代号、商店交易编号、购买与到期时间、购买平台、权益状态。<strong>我们不会接触到你的信用卡号、银行账号或任何支付凭证</strong>——订阅付款全程由 Apple 或 Google 处理。</td>
+            <td>商品代号、商店交易编号、购买与到期时间、购买平台、权益状态；以及这笔购买属于哪一个拍簿账号。你在持有该商店账号的手机上登录其他拍簿账号时，App 会显示所属账号部分遮蔽的电子邮件（例如 s•••@gmail.com），让你知道它属于哪个账号。<strong>我们不会接触到你的信用卡号、银行账号或任何支付凭证</strong>——订阅付款全程由 Apple 或 Google 处理。</td>
             <td>你购买或恢复购买时</td>
           </tr>
           <tr>
             <td>邀请记录<br>（仅在你使用邀请功能时）</td>
-            <td>你的邀请码；每一次兑换的时间、兑换双方的账号标识符、双方各得到的 Premium 天数，以及兑换那台设备的匿名安装标识符（用来避免同一台设备重复兑换，或兑换自己另一个账号的码）。<strong>邀请码本身不含任何个人信息；</strong>你分享给谁、用什么方式分享，我们不会知道。</td>
+            <td>你的邀请码；每一次兑换的时间、兑换双方的账号标识符、双方各得到的 Premium 天数，以及兑换那台设备的设备标识符（用来避免同一台设备重复兑换，或兑换自己另一个账号的码）。<strong>邀请码本身不含任何个人信息；</strong>你分享给谁、用什么方式分享，我们不会知道。</td>
             <td>登录后打开任务中心时生成邀请码；朋友兑换时</td>
           </tr>
           <tr>
@@ -982,13 +997,13 @@
         </thead>
         <tbody>
           <tr>
-            <td>匿名のインストール ID</td>
-            <td>本アプリの初回起動時に端末内で生成されるランダムな文字列です。端末識別子ではなく、個人を特定できる情報も含みません。アンインストール後に再インストールすると、新しいものが生成されます。</td>
-            <td>アプリの起動時（分析機能と一緒にオフにできます）</td>
+            <td>端末 ID<br>（Pibook 独自のもの）</td>
+            <td>アプリの初回起動時に生成するランダムな文字列で、「同じ端末であること」を判別するために使います。iPhone・iPad では端末のキーチェーンに保存されるため、<strong>再インストールしても同じものを使います</strong>。Android では、システムが本アプリに提供する ANDROID_ID から導いた一方向ハッシュです（元の値は端末の外に出ません。アプリごとに異なる値のため、アプリをまたいだ追跡には使えません）。ユーザーを特定できる情報は含まず、広告 ID でもありません。用途：利用状況の分析、ログイン後のアカウントの端末一覧と端末ごとのバックアップ、同じ端末による招待コードの重複利用の防止。</td>
+            <td>アプリの起動時（分析を無効にすると分析サービスには送信されません）</td>
           </tr>
           <tr>
             <td>インストール回数の記録<br>（iPhone・iPad のみ）</td>
-            <td>端末のキーチェーンに保存される小さな記録です。この端末に本アプリをインストールした回数、最初のインストール日、最後に使った日とアプリのバージョンだけを含みます。<strong>識別子は含まれず</strong>、削除前と再インストール後の利用を同じ人として結びつけることはできません。iOS はアプリを削除してもキーチェーンのデータを残すため、この記録は端末に残ります。当社に送信されるのは「何回目のインストールか、前回の利用から何日たったか、以前のバージョン」だけで、再インストールの割合を把握するために使います。</td>
+            <td>端末のキーチェーンに保存する小さな記録です。この端末に Pibook をインストールした回数、初回インストール日、最後に使った日とアプリのバージョンを記録します。この記録自体には<strong>識別子は含まれません</strong>。iOS はアプリを削除してもキーチェーンのデータを保持するため、この記録は端末に残ります。当社に送信されるのは「何回目のインストールか、前回の利用から何日経ったか、以前のバージョン」のみで、再インストールの割合を集計するために使います。</td>
             <td>インストール後の初回起動時（分析機能をオフにすると、記録も送信も行いません）</td>
           </tr>
           <tr>
@@ -997,13 +1012,18 @@
             <td>自らサインインを選んだ場合のみ</td>
           </tr>
           <tr>
+            <td>アカウントの端末一覧<br>（ログイン時のみ）</td>
+            <td>端末 ID、プラットフォーム、機種名（例：iPhone 15 Pro。<strong>ユーザーが端末につけた名前は含みません</strong>）、最後に使った日時、アカウントの Premium を使用中かどうか、どの新しいスマホに引き継がれたか。アカウント画面に端末を一覧表示し、1 つのアカウントで同時に Premium を使える端末数を制限するために使います。どの端末もアカウント画面から解除できます。</td>
+            <td>ログインした状態でアプリを開いたとき</td>
+          </tr>
+          <tr>
             <td>整理の記録のバックアップ<br>（クラウド、任意）</td>
-            <td>写真の<strong>指紋</strong>（撮影日時、ファイルサイズ、画像の知覚ハッシュなどから導き出した一方向ハッシュ値で、<strong>画像に復元することはできません</strong>）、端末のシステム写真ライブラリにおける写真の ID、各種の整理状態（整理済み／削除予定／圧縮済みなど）、バックアップ元端末の識別コード、プラットフォーム、アプリのバージョン。また、編集で保存したカスタム内容（スタイル、レイアウト、署名や透かしの文字、色合わせで使った参照写真の色のデータなど。<strong>写真は一切含みません</strong>）。</td>
+            <td>写真の<strong>指紋</strong>（撮影日時、ファイルサイズ、画像の知覚ハッシュなどから導き出した一方向ハッシュ値で、<strong>画像に復元することはできません</strong>）、端末のシステム写真ライブラリにおける写真の ID、各種の整理状態（整理済み／削除予定／圧縮済みなど）、バックアップ元端末の識別コード、プラットフォーム、アプリのバージョン。また、編集で保存したカスタム内容（スタイル、レイアウト、署名や透かしの文字、色合わせで使った参照写真の色のデータなど。<strong>写真は一切含みません</strong>）。<strong>端末ごとに 1 つずつ保存します。</strong>同じアカウントのほかの端末はこのバックアップを読み取り、設定と編集で保存した内容を取り込みます。同じ写真の端末どうしでは整理の進み具合を共有し、新しいスマホでは古いスマホの記録を引き継ぎます。削除予定は同じ端末（再インストール時）か、それを引き継ぐ新しいスマホにのみ戻り、ほかの端末には表示されません。</td>
             <td>サインインしてバックアップをオンにした後、定期的に自動で行われます</td>
           </tr>
           <tr>
             <td>サブスクリプションと購入の記録</td>
-            <td>商品 ID、ストアの取引番号、購入日時と有効期限、購入したプラットフォーム、利用権の状態。<strong>当社がクレジットカード番号、銀行口座、その他の支払い認証情報に触れることはありません。</strong>サブスクリプションの支払いは、最初から最後まで Apple または Google が処理します。</td>
+            <td>商品 ID、ストアの取引番号、購入日時と有効期限、購入したプラットフォーム、利用権の状態、およびその購入がどの Pibook アカウントに紐づいているか。そのストアアカウントのスマホで別の Pibook アカウントにログインした場合、紐づけ先のアカウントのメールアドレスを一部伏せた形（例：s•••@gmail.com）で表示し、どのアカウントのものかが分かるようにします。<strong>当社がクレジットカード番号、銀行口座、その他の支払い認証情報に触れることはありません。</strong>サブスクリプションの支払いは、最初から最後まで Apple または Google が処理します。</td>
             <td>購入時、または購入を復元したとき</td>
           </tr>
           <tr>
@@ -1047,13 +1067,13 @@
         </thead>
         <tbody>
           <tr>
-            <td>익명 설치 식별자</td>
-            <td>본 앱을 처음 실행할 때 기기에서 생성되는 무작위 문자열입니다. 기기 식별자가 아니며, 이용자의 신원을 알아볼 수 있는 정보도 포함하지 않습니다. 앱을 삭제한 뒤 다시 설치하면 새 식별자가 생성됩니다.</td>
-            <td>앱 실행 시(분석 기능과 함께 끌 수 있음)</td>
+            <td>기기 식별자<br>(Pibook 자체 식별자)</td>
+            <td>앱을 처음 실행할 때 생성하는 무작위 문자열로, “같은 기기인지”를 알아보는 데 씁니다. iPhone·iPad에서는 기기의 키체인에 저장되어 <strong>다시 설치해도 같은 값을 씁니다</strong>. Android에서는 시스템이 이 앱에 제공하는 ANDROID_ID에서 만든 단방향 해시입니다(원래 값은 기기 밖으로 나가지 않으며, 앱마다 값이 달라 앱 간 추적에 쓸 수 없습니다). 이용자를 식별할 수 있는 정보를 담고 있지 않으며 광고 식별자도 아닙니다. 용도: 이용 분석, 로그인 후 계정의 기기 목록과 기기별 백업, 같은 기기의 초대 코드 중복 사용 방지.</td>
+            <td>앱 실행 시(분석을 끄면 분석 서비스로 보내지 않음)</td>
           </tr>
           <tr>
             <td>설치 횟수 기록<br>(iPhone·iPad만 해당)</td>
-            <td>기기의 키체인에 저장되는 작은 기록입니다. 이 기기에 본 앱을 설치한 횟수, 처음 설치한 날짜, 마지막으로 사용한 날짜와 앱 버전만 담고 있습니다. <strong>식별자는 포함하지 않으며</strong>, 삭제 전과 재설치 후의 이용을 같은 사람으로 연결할 수 없습니다. iOS는 앱을 삭제해도 키체인 데이터를 남기므로 이 기록은 기기에 남습니다. 회사로 전송되는 것은 '몇 번째 설치인지, 마지막 이용 후 며칠이 지났는지, 이전 버전'뿐이며, 재설치 비율을 파악하는 데 사용합니다.</td>
+            <td>기기의 키체인에 저장하는 작은 기록으로, 이 기기에 Pibook을 설치한 횟수, 처음 설치한 날짜, 마지막으로 사용한 날짜와 앱 버전을 담습니다. 이 기록 자체에는 <strong>식별자가 포함되지 않습니다</strong>. iOS는 앱을 삭제해도 키체인 데이터를 유지하므로 이 기록은 기기에 남습니다. 회사로 전송되는 것은 “몇 번째 설치인지, 마지막 사용 후 며칠이 지났는지, 이전에 사용한 버전”뿐이며, 재설치 비율을 집계하는 데 사용합니다.</td>
             <td>설치 후 첫 실행 시(분석 기능을 끄면 기록하지도 전송하지도 않음)</td>
           </tr>
           <tr>
@@ -1062,13 +1082,18 @@
             <td>이용자가 직접 로그인을 선택한 경우에만</td>
           </tr>
           <tr>
+            <td>계정의 기기 목록<br>(로그인 시에만)</td>
+            <td>기기 식별자, 플랫폼, 기종 이름(예: iPhone 15 Pro, <strong>이용자가 기기에 붙인 이름은 포함하지 않음</strong>), 마지막 사용 시각, 계정의 Premium을 사용 중인지 여부, 어느 새 휴대폰이 이어받았는지. 계정 화면에 기기를 보여 주고, 한 계정으로 동시에 Premium을 쓸 수 있는 기기 수를 제한하는 데 씁니다. 계정 화면에서 어느 기기든 제거할 수 있습니다.</td>
+            <td>로그인한 상태로 앱을 열 때</td>
+          </tr>
+          <tr>
             <td>정리 진행 상황 백업<br>(클라우드 백업, 선택 사항)</td>
-            <td>사진 <strong>지문</strong>(촬영 시각, 파일 크기, 이미지 지각 해시 등에서 도출한 단방향 해시값으로, <strong>이미지로 복원할 수 없음</strong>), 기기 시스템 보관함의 사진 식별 번호, 각종 정리 상태(정리함/삭제 예정/압축됨 등), 백업한 기기의 식별 코드, 플랫폼 및 앱 버전, 그리고 편집에서 저장한 사용자 지정 내용(스타일, 레이아웃, 서명과 워터마크의 문구, 색 맞추기에서 사용한 참고 사진의 색 데이터 등. <strong>사진은 포함하지 않음</strong>).</td>
+            <td>사진 <strong>지문</strong>(촬영 시각, 파일 크기, 이미지 지각 해시 등에서 도출한 단방향 해시값으로, <strong>이미지로 복원할 수 없음</strong>), 기기 시스템 보관함의 사진 식별 번호, 각종 정리 상태(정리함/삭제 예정/압축됨 등), 백업한 기기의 식별 코드, 플랫폼 및 앱 버전, 그리고 편집에서 저장한 사용자 지정 내용(스타일, 레이아웃, 서명과 워터마크의 문구, 색 맞추기에서 사용한 참고 사진의 색 데이터 등. <strong>사진은 포함하지 않음</strong>).<strong>기기마다 하나씩 저장합니다.</strong> 같은 계정의 다른 기기는 이 백업을 읽어 설정과 편집에서 저장한 내용을 가져가고, 사진이 같은 기기끼리는 정리 진행 상황을 공유하며, 새 휴대폰은 이전 휴대폰의 기록을 이어받습니다. 삭제 예정 목록은 같은 기기(다시 설치할 때)나 그 기기를 이어받는 새 휴대폰에만 돌아오며, 다른 기기에는 나타나지 않습니다.</td>
             <td>로그인하고 클라우드 백업을 켠 뒤 정기적으로 자동 수집</td>
           </tr>
           <tr>
             <td>구독 및 구매 기록</td>
-            <td>상품 ID, 스토어 거래 번호, 구매 및 만료 시각, 구매 플랫폼, 이용 권한 상태. <strong>회사는 이용자의 신용카드 번호, 은행 계좌 번호, 그 밖의 어떠한 결제 인증 정보에도 접근하지 않습니다.</strong> 구독 결제는 처음부터 끝까지 Apple 또는 Google이 처리합니다.</td>
+            <td>상품 ID, 스토어 거래 번호, 구매 및 만료 시각, 구매 플랫폼, 이용 권한 상태, 그리고 이 구매가 어느 Pibook 계정에 속하는지. 해당 스토어 계정이 있는 휴대폰에서 다른 Pibook 계정으로 로그인하면, 앱은 소속 계정의 이메일 일부를 가린 형태(예: s•••@gmail.com)로 보여 주어 어느 계정의 것인지 알 수 있게 합니다. <strong>회사는 이용자의 신용카드 번호, 은행 계좌 번호, 그 밖의 어떠한 결제 인증 정보에도 접근하지 않습니다.</strong> 구독 결제는 처음부터 끝까지 Apple 또는 Google이 처리합니다.</td>
             <td>구매하거나 구매를 복원할 때</td>
           </tr>
           <tr>
@@ -1115,9 +1140,9 @@
         </thead>
         <tbody>
           <tr><td>提供帳號、雲端備份與跨裝置還原</td><td>帳號資料、整理進度備份</td><td>履行契約</td></tr>
-          <tr><td>判斷你是否擁有 Premium 權益、防止重複領取</td><td>帳號資料、訂閱與購買紀錄、匿名安裝識別碼</td><td>履行契約</td></tr>
+          <tr><td>判斷你是否擁有 Premium 權益、防止重複領取</td><td>帳號資料、訂閱與購買紀錄、裝置識別碼</td><td>履行契約</td></tr>
           <tr><td>改善產品、找出當機與效能問題</td><td>使用分析、畫面互動錄影</td><td>同意（App 內可隨時撤回）</td></tr>
-          <tr><td>防止詐欺、濫用與異常退款</td><td>訂閱與購買紀錄、匿名安裝識別碼</td><td>正當利益</td></tr>
+          <tr><td>防止詐欺、濫用與異常退款</td><td>訂閱與購買紀錄、裝置識別碼</td><td>正當利益</td></tr>
           <tr><td>回覆客服詢問</td><td>客服往來紀錄</td><td>正當利益／履行契約</td></tr>
           <tr><td>遵循稅務、會計與消費者保護法規</td><td>購買紀錄</td><td>法定義務</td></tr>
         </tbody>
@@ -1151,9 +1176,9 @@
         </thead>
         <tbody>
           <tr><td>提供账号、云端备份与跨设备恢复</td><td>账号信息、整理进度备份</td><td>履行合同</td></tr>
-          <tr><td>判断你是否拥有 Premium 权益、防止重复领取</td><td>账号信息、订阅与购买记录、匿名安装标识符</td><td>履行合同</td></tr>
+          <tr><td>判断你是否拥有 Premium 权益、防止重复领取</td><td>账号信息、订阅与购买记录、设备标识符</td><td>履行合同</td></tr>
           <tr><td>改进产品、找出崩溃与性能问题</td><td>使用分析、界面交互录屏</td><td>同意（可在 App 内随时撤回）</td></tr>
-          <tr><td>防止欺诈、滥用与异常退款</td><td>订阅与购买记录、匿名安装标识符</td><td>正当利益</td></tr>
+          <tr><td>防止欺诈、滥用与异常退款</td><td>订阅与购买记录、设备标识符</td><td>正当利益</td></tr>
           <tr><td>回复客服咨询</td><td>客服往来记录</td><td>正当利益／履行合同</td></tr>
           <tr><td>遵守税务、会计与消费者保护法规</td><td>购买记录</td><td>法定义务</td></tr>
         </tbody>
@@ -1175,9 +1200,9 @@
         </thead>
         <tbody>
           <tr><td>アカウント、バックアップ、端末をまたいだ復元の提供</td><td>アカウント情報、整理の記録のバックアップ</td><td>契約の履行</td></tr>
-          <tr><td>Premium の利用権の有無の判定、重複取得の防止</td><td>アカウント情報、サブスクリプションと購入の記録、匿名のインストール ID</td><td>契約の履行</td></tr>
+          <tr><td>Premium の利用権の有無の判定、重複取得の防止</td><td>アカウント情報、サブスクリプションと購入の記録、端末 ID</td><td>契約の履行</td></tr>
           <tr><td>製品の改善、クラッシュやパフォーマンスの問題の特定</td><td>利用状況の分析、画面操作の録画</td><td>同意（アプリ内でいつでも撤回できます）</td></tr>
-          <tr><td>詐欺、不正利用、異常な返金の防止</td><td>サブスクリプションと購入の記録、匿名のインストール ID</td><td>正当な利益</td></tr>
+          <tr><td>詐欺、不正利用、異常な返金の防止</td><td>サブスクリプションと購入の記録、端末 ID</td><td>正当な利益</td></tr>
           <tr><td>サポートへのお問い合わせへの回答</td><td>サポートとのやり取りの記録</td><td>正当な利益／契約の履行</td></tr>
           <tr><td>税務、会計、消費者保護に関する法令の遵守</td><td>購入の記録</td><td>法的義務</td></tr>
         </tbody>
@@ -1194,9 +1219,9 @@
         </thead>
         <tbody>
           <tr><td>계정, 클라우드 백업 및 기기 간 복원 제공</td><td>계정 정보, 정리 진행 상황 백업</td><td>계약 이행</td></tr>
-          <tr><td>Premium 이용 권한 보유 여부 확인 및 중복 수령 방지</td><td>계정 정보, 구독 및 구매 기록, 익명 설치 식별자</td><td>계약 이행</td></tr>
+          <tr><td>Premium 이용 권한 보유 여부 확인 및 중복 수령 방지</td><td>계정 정보, 구독 및 구매 기록, 기기 식별자</td><td>계약 이행</td></tr>
           <tr><td>제품 개선, 비정상 종료 및 성능 문제 파악</td><td>이용 분석, 화면 상호작용 녹화</td><td>동의(앱에서 언제든 철회 가능)</td></tr>
-          <tr><td>사기, 악용 및 비정상적인 환불 방지</td><td>구독 및 구매 기록, 익명 설치 식별자</td><td>정당한 이익</td></tr>
+          <tr><td>사기, 악용 및 비정상적인 환불 방지</td><td>구독 및 구매 기록, 기기 식별자</td><td>정당한 이익</td></tr>
           <tr><td>고객 문의 응대</td><td>고객 문의 기록</td><td>정당한 이익/계약 이행</td></tr>
           <tr><td>세무, 회계 및 소비자 보호 법규 준수</td><td>구매 기록</td><td>법적 의무</td></tr>
         </tbody>
@@ -1394,8 +1419,9 @@
         <thead><tr><th>資料</th><th>保存期間</th></tr></thead>
         <tbody>
           <tr><td>帳號資料</td><td>帳號存續期間。刪除帳號後 30 日內自所有正式系統移除，備份媒介上的殘留副本最遲於 90 日內覆寫。</td></tr>
-          <tr><td>整理進度備份</td><td>只保留每位使用者最近的少數幾份，較舊的自動清除。刪除帳號時一併刪除。</td></tr>
-          <tr><td>邀請紀錄</td><td>帳號存續期間。刪除帳號後，你的邀請碼作廢且不再發給任何人；兌換紀錄與你的帳號解除連結，只留下邀請碼、兌換時間與兌換裝置的匿名安裝識別碼，用來避免刪除帳號後重新註冊、重複兌換。</td></tr>
+          <tr><td>整理進度備份</td><td>每台裝置只保留最近的少數幾份，較舊的自動清除；一個帳號最多保留 5 台裝置的備份，被新手機接手的舊手機在接手 30 天後清除。刪除帳號時一併刪除。</td></tr>
+          <tr><td>帳號的裝置清單</td><td>直到你在帳號頁移除該裝置，或刪除帳號為止。</td></tr>
+          <tr><td>邀請紀錄</td><td>帳號存續期間。刪除帳號後，你的邀請碼作廢且不再發給任何人；兌換紀錄與你的帳號解除連結，只留下邀請碼、兌換時間與兌換裝置的裝置識別碼，用來避免刪除帳號後重新註冊、重複兌換。</td></tr>
           <tr><td>訂閱與購買紀錄</td><td>依台灣稅捐稽徵與商業會計相關法令，交易憑證自帳務發生年度起<strong>保存 5 年</strong>。此部分不因帳號刪除而移除，但會與你的帳號解除連結，僅保留法定必要欄位。</td></tr>
           <tr><td>使用分析</td><td>最長 24 個月，之後自動刪除或彙總為無法識別個人的統計數字。</td></tr>
           <tr><td>畫面互動錄影</td><td>最長 90 日。</td></tr>
@@ -1409,8 +1435,9 @@
         <thead><tr><th>数据</th><th>保存期限</th></tr></thead>
         <tbody>
           <tr><td>账号信息</td><td>账号存续期间。删除账号后 30 日内从所有正式系统中移除，备份介质上的残留副本最迟于 90 日内被覆盖。</td></tr>
-          <tr><td>整理进度备份</td><td>每位用户只保留最近的少数几份，较旧的自动清除。删除账号时一并删除。</td></tr>
-          <tr><td>邀请记录</td><td>账号存续期间。删除账号后，你的邀请码作废且不再发给任何人；兑换记录与你的账号解除关联，只保留邀请码、兑换时间与兑换设备的匿名安装标识符，用来避免删除账号后重新注册、重复兑换。</td></tr>
+          <tr><td>整理进度备份</td><td>每台设备只保留最近的少数几份，较旧的自动清除；一个账号最多保留 5 台设备的备份，被新手机接手的旧手机在接手 30 天后清除。删除账号时一并删除。</td></tr>
+          <tr><td>账号的设备列表</td><td>直到你在账号页移除该设备，或删除账号为止。</td></tr>
+          <tr><td>邀请记录</td><td>账号存续期间。删除账号后，你的邀请码作废且不再发给任何人；兑换记录与你的账号解除关联，只保留邀请码、兑换时间与兑换设备的设备标识符，用来避免删除账号后重新注册、重复兑换。</td></tr>
           <tr><td>订阅与购买记录</td><td>根据台湾税捐稽征与商业会计相关法令，交易凭证自账务发生年度起<strong>保存 5 年</strong>。此部分不因账号删除而移除，但会与你的账号解除关联，仅保留法定必要字段。</td></tr>
           <tr><td>使用分析</td><td>最长 24 个月，之后自动删除或汇总为无法识别个人的统计数据。</td></tr>
           <tr><td>界面交互录屏</td><td>最长 90 日。</td></tr>
@@ -1425,8 +1452,9 @@
         <thead><tr><th>Data</th><th>Retention</th></tr></thead>
         <tbody>
           <tr><td>Account data</td><td>For the life of the account. Removed from all production systems within 30 days of deletion; residual copies on backup media are overwritten within 90 days at the latest.</td></tr>
-          <tr><td>Progress backups</td><td>Only the most recent few per user are kept; older ones are pruned automatically. Deleted with the account.</td></tr>
-          <tr><td>Invite records</td><td>For the life of the account. When the account is deleted, your code is voided and never reissued; redemption records are unlinked from your account and keep only the code, the time and the redeeming device’s anonymous install ID, so the same device cannot redeem again after re-registering.</td></tr>
+          <tr><td>Progress backups</td><td>Only the most recent few per device; older ones are removed automatically. Backups are kept for at most 5 devices per account, and an old phone’s backup is removed 30 days after a new phone takes it over. Deleted with your account.</td></tr>
+          <tr><td>Your account’s device list</td><td>Until you remove the device on the account screen or delete your account.</td></tr>
+          <tr><td>Invite records</td><td>For the life of the account. When the account is deleted, your code is voided and never reissued; redemption records are unlinked from your account and keep only the code, the time and the redeeming device’s device ID, so the same device cannot redeem again after re-registering.</td></tr>
           <tr><td>Subscription and purchase records</td><td>Taiwanese tax and accounting law requires transaction records to be kept for <strong>5 years</strong> from the accounting year. These survive account deletion but are unlinked from your account, retaining only the fields the law requires.</td></tr>
           <tr><td>Usage analytics</td><td>Up to 24 months, then deleted or aggregated into non-identifying statistics.</td></tr>
           <tr><td>Session replay</td><td>Up to 90 days.</td></tr>
@@ -1440,7 +1468,8 @@
         <thead><tr><th>データ</th><th>保存期間</th></tr></thead>
         <tbody>
           <tr><td>アカウント情報</td><td>アカウントが存続する期間。アカウントの削除後 30 日以内にすべての本番システムから消去され、バックアップ媒体上に残った複製も遅くとも 90 日以内に上書きされます。</td></tr>
-          <tr><td>整理の記録のバックアップ</td><td>ユーザーごとに直近の数件のみを保持し、それより古いものは自動的に削除されます。アカウントを削除すると、あわせて削除されます。</td></tr>
+          <tr><td>整理の記録のバックアップ</td><td>端末ごとに直近の数件のみを保存し、古いものは自動的に削除します。1 つのアカウントで保存するのは最大 5 台分で、新しいスマホに引き継がれた古いスマホのバックアップは引き継ぎから 30 日後に削除します。アカウントの削除時に併せて削除します。</td></tr>
+          <tr><td>アカウントの端末一覧</td><td>アカウント画面でその端末を解除するか、アカウントを削除するまで。</td></tr>
           <tr><td>招待の記録</td><td>アカウントが存続する間。アカウントを削除すると、招待コードは無効になり、ほかの人に発行されることはありません。利用の記録はアカウントとの紐づけを解除し、コード、利用日時、利用した端末の匿名インストール ID のみを残します。アカウントを削除して再登録し、もう一度利用することを防ぐためです。</td></tr>
           <tr><td>サブスクリプションと購入の記録</td><td>台湾の税の徴収と商業会計に関する法令に基づき、取引の証憑は取引が発生した会計年度から <strong>5 年間保存</strong>します。これらの記録はアカウントを削除しても消去されませんが、アカウントとの紐づけは解除され、法令上必要な項目のみが保持されます。</td></tr>
           <tr><td>利用状況の分析</td><td>最長 24 か月。その後は自動的に削除されるか、個人を特定できない統計値に集計されます。</td></tr>
@@ -1455,7 +1484,8 @@
         <thead><tr><th>정보</th><th>보유 기간</th></tr></thead>
         <tbody>
           <tr><td>계정 정보</td><td>계정이 유지되는 기간. 계정 삭제 후 30일 이내에 모든 운영 시스템에서 삭제되며, 백업 매체에 남은 사본은 늦어도 90일 이내에 덮어씁니다.</td></tr>
-          <tr><td>정리 진행 상황 백업</td><td>이용자별로 최근 몇 개만 보관하며, 오래된 백업은 자동으로 삭제됩니다. 계정을 삭제하면 함께 삭제됩니다.</td></tr>
+          <tr><td>정리 진행 상황 백업</td><td>기기마다 최근 몇 개만 보관하며, 오래된 백업은 자동으로 삭제됩니다. 한 계정당 최대 5대 기기의 백업을 보관하며, 새 휴대폰이 이어받은 이전 휴대폰의 백업은 이어받은 날부터 30일 후 삭제됩니다. 계정을 삭제하면 함께 삭제됩니다.</td></tr>
+          <tr><td>계정의 기기 목록</td><td>계정 화면에서 해당 기기를 제거하거나 계정을 삭제할 때까지.</td></tr>
           <tr><td>초대 기록</td><td>계정이 존속하는 동안. 계정을 삭제하면 초대 코드는 무효가 되며 다른 사람에게 발급되지 않습니다. 사용 기록은 계정과의 연결을 끊고 코드, 사용 일시, 사용한 기기의 익명 설치 ID만 남깁니다. 계정을 삭제한 뒤 다시 가입해 중복 사용하는 것을 막기 위해서입니다.</td></tr>
           <tr><td>구독 및 구매 기록</td><td>대만의 조세 징수 및 상업 회계 관련 법령에 따라 거래 증빙은 거래가 발생한 회계연도부터 <strong>5년간 보관</strong>합니다. 이 기록은 계정을 삭제해도 삭제되지 않지만, 이용자의 계정과의 연결을 끊고 법령상 필요한 항목만 보관합니다.</td></tr>
           <tr><td>이용 분석</td><td>최대 24개월. 이후 자동으로 삭제되거나 개인을 식별할 수 없는 통계 수치로 집계됩니다.</td></tr>
