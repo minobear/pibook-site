@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>拍簿 Pibook — 盡情拍、放心錄，整理與回憶靠拍簿</title>
-<script type="application/json" id="page-titles">{"zh-Hant": "拍簿 Pibook — 盡情拍、放心錄，整理與回憶靠拍簿", "zh-Hans": "拍簿 Pibook — 尽情拍、放心录，整理与回忆靠拍簿", "en": "Pibook — Shoot freely. Pibook does the rest", "ja": "Pibook — 思いきり撮って、整理は Pibook に", "ko": "Pibook — 마음껏 찍고, 정리는 Pibook이"}</script>
+<title>拍簿 Pibook｜盡情拍，剩下的交給拍簿</title>
+<script type="application/json" id="page-titles">{"zh-Hant": "拍簿 Pibook｜盡情拍，剩下的交給拍簿", "zh-Hans": "拍簿 Pibook｜尽情拍，剩下的交给拍簿", "en": "Pibook | Shoot freely. Pibook does the rest", "ja": "Pibook｜思いきり撮って、あとは Pibook に", "ko": "Pibook | 마음껏 찍고, 나머지는 Pibook에게"}</script>
 <!-- @partial:head -->
 <script>
 (function (d, w) {
@@ -100,22 +100,27 @@
 </script>
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@500;700&display=swap"></noscript>
 <!-- @/partial:head -->
-<meta name="description" content="拍簿是一款照片整理 App。滑一下就整理好一張、連拍自動挑出最美、空間悄悄回來——全部在你的手機上完成，照片不離開裝置。">
+<meta name="description" content="拍簿把整理、搜尋、修圖、剪影片、回味與省空間放進同一個 App。滑一下就整理好一張，用一句話找到照片，全部在你的手機上完成。iPhone 與 Android 都能下載。">
 <meta name="theme-color" content="#FBF7F0" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#171E25" media="(prefers-color-scheme: dark)">
-<meta property="og:title" content="拍簿 Pibook — 盡情拍、放心錄">
-<meta property="og:description" content="整理與回憶靠拍簿。所有整理都在你的手機上完成，照片不離開裝置。">
+<meta property="og:title" content="拍簿 Pibook｜盡情拍，剩下的交給拍簿">
+<meta property="og:description" content="整理、搜尋、修圖、剪影片、回味，都在同一個 App 裡，也都在你的手機上完成。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://pibook.app/">
+<meta property="og:image" content="https://pibook.app/assets/home/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://pibook.app/">
 <link rel="icon" type="image/png" href="/assets/app_icon.png">
 <link rel="apple-touch-icon" href="/assets/app_icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="/assets/style.css?v=20260925">
-<link rel="stylesheet" href="/assets/landing.css?v=20261001">
+<link rel="stylesheet" href="/assets/style.css?v=20261229">
+<link rel="stylesheet" href="/assets/home.css?v=20261229">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "MobileApplication", "name": "拍簿 Pibook", "alternateName": "Pibook", "url": "https://pibook.app/", "image": "https://pibook.app/assets/app_icon.png", "operatingSystem": "iOS 15.5, Android 8.0", "applicationCategory": "MultimediaApplication", "softwareVersion": "2.2.0", "inLanguage": ["zh-Hant", "zh-Hans", "en", "ja", "ko"], "description": "拍簿把整理、搜尋、修圖、剪影片、回味與省空間放進同一個 App。滑一下就整理好一張，用一句話找到照片，全部在你的手機上完成。iPhone 與 Android 都能下載。", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "installUrl": ["https://apps.apple.com/app/id6806170678", "https://play.google.com/store/apps/details?id=com.minobear.pibook"], "publisher": {"@type": "Organization", "name": "8CO Technology Co., Ltd.", "url": "https://pibook.app/"}}]}</script>
 </head>
-<body>
+<body class="home">
 
 <!-- @partial:header -->
 <header class="site-header">
@@ -132,15 +137,25 @@
         <span lang="zh-Hans" class="latin">PIBOOK</span>
       </span>
     </a>
+    <nav class="site-nav">
+      <a href="/#organise"><span lang="zh-Hant">整理</span><span lang="zh-Hans">整理</span><span lang="en">Organise</span><span lang="ja">整理</span><span lang="ko">정리</span></a>
+      <a href="/#search"><span lang="zh-Hant">搜尋</span><span lang="zh-Hans">搜索</span><span lang="en">Search</span><span lang="ja">検索</span><span lang="ko">검색</span></a>
+      <a href="/#edit"><span lang="zh-Hant">修圖</span><span lang="zh-Hans">修图</span><span lang="en">Edit</span><span lang="ja">写真編集</span><span lang="ko">사진 편집</span></a>
+      <a href="/#video"><span lang="zh-Hant">剪輯</span><span lang="zh-Hans">剪辑</span><span lang="en">Video</span><span lang="ja">動画編集</span><span lang="ko">동영상 편집</span></a>
+      <a href="/#memories"><span lang="zh-Hant">回憶</span><span lang="zh-Hans">回忆</span><span lang="en">Memories</span><span lang="ja">思い出</span><span lang="ko">추억</span></a>
+      <a href="/#privacy"><span lang="zh-Hant">隱私</span><span lang="zh-Hans">隐私</span><span lang="en">Privacy</span><span lang="ja">プライバシー</span><span lang="ko">개인정보</span></a>
+    </nav>
     <div class="lang-switch">
       <button type="button" class="lang-button" id="lang-button"
               aria-haspopup="menu" aria-expanded="false" aria-controls="lang-menu">
         <svg class="lang-globe" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.6"/><path d="M3.4 12h17.2"/><path d="M12 3.4c2.3 2.4 3.5 5.3 3.5 8.6s-1.2 6.2-3.5 8.6c-2.3-2.4-3.5-5.3-3.5-8.6s1.2-6.2 3.5-8.6z"/></svg>
-        <span lang="zh-Hant">繁體中文</span>
-        <span lang="zh-Hans">简体中文</span>
-        <span lang="en">English</span>
-        <span lang="ja">日本語</span>
-        <span lang="ko">한국어</span>
+        <span class="lang-now">
+          <span lang="zh-Hant">繁體中文</span>
+          <span lang="zh-Hans">简体中文</span>
+          <span lang="en">English</span>
+          <span lang="ja">日本語</span>
+          <span lang="ko">한국어</span>
+        </span>
         <svg class="lang-chevron" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.6 6 7.6 9 4.6"/></svg>
       </button>
       <ul class="lang-menu" id="lang-menu" role="menu" aria-labelledby="lang-button" hidden>
@@ -151,29 +166,36 @@
         <li role="none"><button type="button" role="menuitemradio" aria-checked="false" data-set-lang="ko"><span lang="ko">한국어</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.4 6.6 11.4 12.5 4.8"/></svg></button></li>
       </ul>
     </div>
+    <a class="site-get" href="/#download"><span lang="zh-Hant">下載</span><span lang="zh-Hans">下载</span><span lang="en">Get the app</span><span lang="ja">ダウンロード</span><span lang="ko">다운로드</span></a>
   </div>
 </header>
 <!-- @/partial:header -->
 
-<main>
+<main id="top">
 
-  <!-- ═══ 英雄區 ═══ -->
-  <section class="hero2">
-    <div class="wrap hero2-grid">
-      <div class="hero2-copy">
-        <h1 lang="zh-Hant"><span class="l1 rise rise-1">盡情拍、放心錄</span><span class="l2 rise rise-2"><span class="hl hl--blush">整理</span>與<span class="hl hl--blue">回憶</span>，靠<span class="brandword">拍簿</span></span></h1>
-        <h1 lang="zh-Hans"><span class="l1 rise rise-1">尽情拍、放心录</span><span class="l2 rise rise-2"><span class="hl hl--blush">整理</span>与<span class="hl hl--blue">回忆</span>，靠<span class="brandword">拍簿</span></span></h1>
-        <h1 lang="en"><span class="l1 rise rise-1">Shoot freely, record freely</span><span class="l2 rise rise-2"><span class="hl hl--blush">Organising</span> and <span class="hl hl--blue">reliving</span> — that’s <span class="brandword">Pibook</span></span></h1>
-        <h1 lang="ja"><span class="l1 rise rise-1">思いきり撮って、</span><span class="l2 rise rise-2"><span class="hl hl--blush">整理</span>も<span class="hl hl--blue">思い出</span>も <span class="brandword">Pibook</span> に</span></h1>
-        <h1 lang="ko"><span class="l1 rise rise-1">마음껏 찍고,</span><span class="l2 rise rise-2"><span class="hl hl--blush">정리</span>도 <span class="hl hl--blue">추억</span>도 <span class="brandword">Pibook</span>이</span></h1>
-
-        <p lang="zh-Hant" class="lede rise rise-3">拍的當下不用猶豫，回頭也不必硬著頭皮面對幾千張。滑一下就整理好一張、連拍自動挑出最美、空間悄悄回來 —— 全部在你的手機上完成。</p>
-        <p lang="zh-Hans" class="lede rise rise-3">拍的当下不用犹豫，回头也不必硬着头皮面对几千张。划一下就整理好一张、连拍自动挑出最美、空间悄悄回来 —— 全部在你的手机上完成。</p>
-        <p lang="en" class="lede rise rise-3">Never hesitate at the shutter, never dread the backlog. One swipe organises one photo, bursts pick their own best shot, storage quietly comes back — all on your phone.</p>
-        <p lang="ja" class="lede rise rise-3">撮るときに迷う必要はありません。あとで何千枚と向き合う覚悟も、もういりません。スワイプ一回で一枚が片づき、連写からはいちばんいい一枚が自動で選ばれ、容量も静かに戻ってきます。すべてスマホの中で完結します。</p>
-        <p lang="ko" class="lede rise rise-3">찍는 순간엔 망설이지 않아도 돼요. 나중에 수천 장을 붙잡고 씨름할 일도 없어요. 한 번 밀면 한 장이 정리되고, 연사 중 가장 잘 나온 사진은 알아서 골라지고, 용량은 조용히 돌아와요. 이 모든 게 휴대폰 안에서 이루어져요.</p>
-
-        <div class="badge-row rise rise-4">
+  <!-- ══ 英雄區：右邊那支手機真的可以滑（assets/home.js 的 deck） ══ -->
+  <section class="front">
+    <div class="hero-wall" aria-hidden="true">
+      <div><img src="/assets/home/p/16705978.webp" width="540" height="360" alt="" decoding="async"><img src="/assets/home/p/8535889.webp" width="380" height="569" alt="" decoding="async"><img src="/assets/home/p/6324292.webp" width="380" height="570" alt="" decoding="async"><img src="/assets/home/p/37796899.webp" width="379" height="570" alt="" decoding="async"><img src="/assets/home/p/6412836.webp" width="667" height="1000" alt="" decoding="async"><img src="/assets/home/p/7669136.webp" width="539" height="360" alt="" decoding="async"><img src="/assets/home/p/5119589.webp" width="380" height="570" alt="" decoding="async"><img src="/assets/home/p/132263.webp" width="380" height="570" alt="" decoding="async"></div>
+      <div><img src="/assets/home/p/13232354.webp" width="380" height="570" alt="" decoding="async"><img src="/assets/home/p/38867600.webp" width="380" height="507" alt="" decoding="async"><img src="/assets/home/p/36627096.webp" width="380" height="570" alt="" decoding="async"><img src="/assets/home/p/4617316.webp" width="540" height="360" alt="" decoding="async"><img src="/assets/home/p/32058400.webp" width="380" height="570" alt="" decoding="async"><img src="/assets/home/p/20424752.webp" width="380" height="565" alt="" decoding="async"><img src="/assets/home/p/19044497.webp" width="380" height="507" alt="" decoding="async"><img src="/assets/home/p/35995973.webp" width="321" height="570" alt="" decoding="async"></div>
+      <div><img src="/assets/home/p/7336946.webp" width="380" height="570" alt="" decoding="async"><img src="/assets/home/p/31139336.webp" width="380" height="507" alt="" decoding="async"><img src="/assets/home/p/949592.webp" width="1000" height="667" alt="" decoding="async"><img src="/assets/home/p/30194647.webp" width="380" height="505" alt="" decoding="async"><img src="/assets/home/p/4127427.webp" width="540" height="360" alt="" decoding="async"><img src="/assets/home/p/14267667.webp" width="700" height="933" alt="" decoding="async"><img src="/assets/home/p/12032890.webp" width="377" height="570" alt="" decoding="async"><img src="/assets/home/p/7972660.webp" width="380" height="570" alt="" decoding="async"></div>
+      <div><img src="/assets/home/p/34360871.webp" width="380" height="570" alt="" decoding="async"><img src="/assets/home/p/7669136.webp" width="539" height="360" alt="" decoding="async"><img src="/assets/home/p/5119589.webp" width="380" height="570" alt="" decoding="async"><img src="/assets/home/p/132263.webp" width="380" height="570" alt="" decoding="async"><img src="/assets/home/p/35689607.webp" width="380" height="507" alt="" decoding="async"><img src="/assets/home/p/8535889.webp" width="380" height="569" alt="" decoding="async"><img src="/assets/home/p/6324292.webp" width="380" height="570" alt="" decoding="async"><img src="/assets/home/p/37796899.webp" width="379" height="570" alt="" decoding="async"></div>
+      <div><img src="/assets/home/p/5571768.webp" width="380" height="570" alt="" decoding="async"><img src="/assets/home/p/20424752.webp" width="380" height="565" alt="" decoding="async"><img src="/assets/home/p/19044497.webp" width="380" height="507" alt="" decoding="async"><img src="/assets/home/p/35995973.webp" width="321" height="570" alt="" decoding="async"><img src="/assets/home/p/5506093.webp" width="380" height="570" alt="" decoding="async"><img src="/assets/home/p/38867600.webp" width="380" height="507" alt="" decoding="async"><img src="/assets/home/p/36627096.webp" width="380" height="570" alt="" decoding="async"><img src="/assets/home/p/4617316.webp" width="540" height="360" alt="" decoding="async"></div>
+      <div><img src="/assets/home/p/12940112.webp" width="667" height="1000" alt="" decoding="async"><img src="/assets/home/p/14267667.webp" width="700" height="933" alt="" decoding="async"><img src="/assets/home/p/12032890.webp" width="377" height="570" alt="" decoding="async"><img src="/assets/home/p/7972660.webp" width="380" height="570" alt="" decoding="async"><img src="/assets/home/p/27068360.webp" width="667" height="1000" alt="" decoding="async"><img src="/assets/home/p/31139336.webp" width="380" height="507" alt="" decoding="async"><img src="/assets/home/p/949592.webp" width="1000" height="667" alt="" decoding="async"><img src="/assets/home/p/30194647.webp" width="380" height="505" alt="" decoding="async"></div>
+    </div>
+    <div class="w hero-grid">
+      <div class="hero-copy">
+        <h1 lang="zh-Hant"><span class="k">盡情拍，</span><br>剩下的交給拍簿</h1>
+        <h1 lang="zh-Hans"><span class="k">尽情拍，</span><br>剩下的交给拍簿</h1>
+        <h1 lang="en">Shoot freely.<br>Pibook does the rest</h1>
+        <h1 lang="ja"><span class="k">思いきり撮って、</span><br>あとは Pibook に</h1>
+        <h1 lang="ko">마음껏 찍고,<br>나머지는 Pibook에게</h1>
+        <p lang="zh-Hant" class="lede">整理、搜尋、修圖、剪影片、回味，都在同一個 App 裡，也都在你的手機上完成。</p>
+        <p lang="zh-Hans" class="lede">整理、搜索、修图、剪视频、回味，都在同一个 App 里，也都在你的手机上完成。</p>
+        <p lang="en" class="lede">Organise, search, edit photos, cut videos and look back. It all happens in one app, on your phone.</p>
+        <p lang="ja" class="lede">整理も検索も、写真や動画の編集も、思い出の振り返りも。ひとつのアプリで、すべてスマホの中で完結します。</p>
+        <p lang="ko" class="lede">정리, 검색, 사진과 동영상 편집, 추억 돌아보기까지. 앱 하나로, 모두 휴대폰 안에서 끝나요.</p>
+        <div class="badges">
           <a class="store-badge store-badge--apple" href="https://apps.apple.com/app/id6806170678" aria-label="Download on the App Store">
             <svg class="sb-glyph" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.05 12.54c-.03-2.9 2.37-4.3 2.48-4.37-1.35-1.98-3.46-2.25-4.21-2.28-1.79-.18-3.5 1.05-4.4 1.05-.9 0-2.31-1.03-3.8-1-1.95.03-3.75 1.14-4.76 2.88-2.03 3.52-.52 8.73 1.46 11.59.97 1.4 2.12 2.97 3.63 2.91 1.46-.06 2.01-.94 3.77-.94 1.76 0 2.26.94 3.8.91 1.57-.03 2.57-1.42 3.53-2.83 1.11-1.62 1.57-3.19 1.6-3.27-.04-.02-3.07-1.18-3.1-4.65ZM14.16 4c.8-.97 1.34-2.32 1.19-3.67-1.15.05-2.55.77-3.38 1.74-.74.86-1.39 2.24-1.22 3.56 1.29.1 2.6-.65 3.41-1.63Z"/></svg>
             <span class="sb-text"><small>Download on the</small><strong>App Store</strong></span>
@@ -184,298 +206,819 @@
           </a>
         </div>
       </div>
-
-      <div class="hero2-stage rise rise-5">
-        <img class="hero2-mascot" src="/assets/mascot/pipi_showing.webp" alt="" aria-hidden="true">
-        <figure class="shot-card shot-card--hero" style="--iw:123.55%;--ml:-11.82%;--mt:-3.04%;--mb:-20.49%">
-          <img lang="zh-Hant" src="/assets/shots/zh-Hant/01_cover-800.webp" srcset="/assets/shots/zh-Hant/01_cover-480.webp 480w, /assets/shots/zh-Hant/01_cover-800.webp 800w, /assets/shots/zh-Hant/01_cover-1200.webp 1200w" sizes="(max-width: 880px) calc(min(280px, 70vw) * 1.2355), calc(312px * 1.2355)" width="1200" height="2199" alt="拍簿首頁：今天拍的還沒整理、歷史今日與最近項目" loading="lazy" decoding="async">
-          <img lang="zh-Hans" src="/assets/shots/zh-Hans/01_cover-800.webp" srcset="/assets/shots/zh-Hans/01_cover-480.webp 480w, /assets/shots/zh-Hans/01_cover-800.webp 800w, /assets/shots/zh-Hans/01_cover-1200.webp 1200w" sizes="(max-width: 880px) calc(min(280px, 70vw) * 1.2355), calc(312px * 1.2355)" width="1200" height="2199" alt="拍簿首页：今天拍的还没整理、历史今日与最近项目" loading="lazy" decoding="async">
-          <img lang="en" src="/assets/shots/en/01_cover-800.webp" srcset="/assets/shots/en/01_cover-480.webp 480w, /assets/shots/en/01_cover-800.webp 800w, /assets/shots/en/01_cover-1200.webp 1200w" sizes="(max-width: 880px) calc(min(280px, 70vw) * 1.2355), calc(312px * 1.2355)" width="1200" height="2199" alt="Pibook home screen: photos taken today, On This Day and Recent" loading="lazy" decoding="async">
-          <img lang="ja" src="/assets/shots/ja/01_cover-800.webp" srcset="/assets/shots/ja/01_cover-480.webp 480w, /assets/shots/ja/01_cover-800.webp 800w, /assets/shots/ja/01_cover-1200.webp 1200w" sizes="(max-width: 880px) calc(min(280px, 70vw) * 1.2355), calc(312px * 1.2355)" width="1200" height="2199" alt="Pibook のホーム画面：今日の未整理、過去のこの日、最近の項目" loading="lazy" decoding="async">
-          <img lang="ko" src="/assets/shots/ko/01_cover-800.webp" srcset="/assets/shots/ko/01_cover-480.webp 480w, /assets/shots/ko/01_cover-800.webp 800w, /assets/shots/ko/01_cover-1200.webp 1200w" sizes="(max-width: 880px) calc(min(280px, 70vw) * 1.2355), calc(312px * 1.2355)" width="1200" height="2199" alt="Pibook 홈 화면: 오늘 찍은 사진, 예전 오늘, 최근 항목" loading="lazy" decoding="async">
-        </figure>
+      <div class="hero-stage">
+        <div class="deck" id="deck" tabindex="0" role="group">
+          <div class="deck-top">
+            <i class="deck-x" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg><b id="deck-bin" hidden>0</b></i>
+            <span class="deck-pill"><span lang="zh-Hant">今天</span>
+<span lang="zh-Hans">今天</span>
+<span lang="en">Today</span>
+<span lang="ja">今日</span>
+<span lang="ko">오늘</span><em id="deck-n">1 / 8</em></span>
+            <i class="deck-x" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h.01M12 12h.01M19 12h.01" stroke-width="3"/></svg></i>
+          </div>
+          <div class="deck-cards" id="deck-cards">
+            <div class="deck-stamp deck-stamp--keep" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.6 4.6L19 7.4"/></svg></div>
+            <div class="deck-stamp deck-stamp--bin" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 7h14M10 7V5h4v2M7 7l.8 12h8.4L17 7"/></svg><span lang="zh-Hant">丟棄</span>
+<span lang="zh-Hans">丢弃</span>
+<span lang="en">Discard</span>
+<span lang="ja">削除予定へ</span>
+<span lang="ko">삭제 예정</span></div>
+          </div>
+          <div class="deck-strip" id="deck-strip" aria-hidden="true"></div>
+          <div class="deck-rail">
+              <button type="button" class="alb" data-alb="food" tabindex="-1"><img src="/assets/home/icon/food.png" width="96" height="96" alt=""><span lang="zh-Hant">美食</span>
+<span lang="zh-Hans">美食</span>
+<span lang="en">Food</span>
+<span lang="ja">ごはん</span>
+<span lang="ko">음식</span></button>
+              <button type="button" class="alb" data-alb="family" tabindex="-1"><img src="/assets/home/icon/family.png" width="96" height="96" alt=""><span lang="zh-Hant">家人</span>
+<span lang="zh-Hans">家人</span>
+<span lang="en">Family</span>
+<span lang="ja">家族</span>
+<span lang="ko">가족</span></button>
+              <button type="button" class="alb" data-alb="cake" tabindex="-1"><img src="/assets/home/icon/cake.png" width="96" height="96" alt=""><span lang="zh-Hant">生日</span>
+<span lang="zh-Hans">生日</span>
+<span lang="en">Birthday</span>
+<span lang="ja">誕生日</span>
+<span lang="ko">생일</span></button>
+              <button type="button" class="alb" data-alb="mountain" tabindex="-1"><img src="/assets/home/icon/mountain.png" width="96" height="96" alt=""><span lang="zh-Hant">風景</span>
+<span lang="zh-Hans">风景</span>
+<span lang="en">Scenery</span>
+<span lang="ja">風景</span>
+<span lang="ko">풍경</span></button>
+              <button type="button" class="alb" data-alb="cat" tabindex="-1"><img src="/assets/home/icon/cat.png" width="96" height="96" alt=""><span lang="zh-Hant">寵物</span>
+<span lang="zh-Hans">宠物</span>
+<span lang="en">Pets</span>
+<span lang="ja">ペット</span>
+<span lang="ko">반려동물</span></button>
+          </div>
+          <div class="deck-end" id="deck-end" hidden>
+            <i class="deck-ring" aria-hidden="true"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="52"/><circle class="r" cx="60" cy="60" r="52"/><path d="M42 61l13 13 25-27"/></svg></i>
+            <p lang="zh-Hant" class="deck-end-h">今天的都整理好了</p>
+            <p lang="zh-Hans" class="deck-end-h">今天的都整理好了</p>
+            <p lang="en" class="deck-end-h">Today is all sorted</p>
+            <p lang="ja" class="deck-end-h">今日の分は整理完了</p>
+            <p lang="ko" class="deck-end-h">오늘 사진을 다 정리했어요</p>
+            <dl><div><dt><span lang="zh-Hant">保留</span>
+<span lang="zh-Hans">保留</span>
+<span lang="en">Kept</span>
+<span lang="ja">残した</span>
+<span lang="ko">남김</span></dt><dd id="deck-kept">0</dd></div><div><dt><span lang="zh-Hant">待刪除</span>
+<span lang="zh-Hans">待删除</span>
+<span lang="en">To delete</span>
+<span lang="ja">削除予定</span>
+<span lang="ko">삭제 예정</span></dt><dd id="deck-gone">0</dd></div></dl>
+            <p lang="zh-Hant" class="deck-end-p">待刪除的照片，等你確認才會真的刪。</p>
+            <p lang="zh-Hans" class="deck-end-p">待删除的照片，等你确认才会真的删。</p>
+            <p lang="en" class="deck-end-p">Nothing is deleted until you confirm.</p>
+            <p lang="ja" class="deck-end-p">確認するまで、削除されることはありません。</p>
+            <p lang="ko" class="deck-end-p">확인하기 전까지는 지워지지 않아요.</p>
+            <button type="button" id="deck-again"><span lang="zh-Hant">再滑一次</span>
+<span lang="zh-Hans">再滑一次</span>
+<span lang="en">Swipe again</span>
+<span lang="ja">もう一度</span>
+<span lang="ko">다시 해 보기</span></button>
+          </div>
+        </div>
+        <p lang="zh-Hant" class="hero-hint">這支手機可以滑。往左留著，往下丟掉，點相簿就收進去。</p>
+        <p lang="zh-Hans" class="hero-hint">这部手机可以滑。往左留着，往下丢掉，点相册就收进去。</p>
+        <p lang="en" class="hero-hint">This phone works. Swipe left to keep, down to discard, or tap an album to file the photo.</p>
+        <p lang="ja" class="hero-hint">この画面は実際に動かせます。左で残す、下で削除予定、アルバムをタップで収納。</p>
+        <p lang="ko" class="hero-hint">이 화면은 직접 움직여 볼 수 있어요. 왼쪽은 남기기, 아래는 삭제 예정, 앨범을 누르면 담겨요.</p>
       </div>
     </div>
   </section>
-  <script>
-  /* 首頁第一張圖是整頁最先要看到的東西：只把目前語言那一張改成立刻載入，
-     其餘四種語言維持 lazy（它們是 display:none，瀏覽器根本不會去拿）。 */
-  (function () {
-    var img = document.querySelector('.shot-card--hero img[lang="' + document.documentElement.getAttribute('data-lang') + '"]');
-    if (img) { img.loading = 'eager'; img.fetchPriority = 'high'; }
-  })();
-  </script>
 
-  <!-- ═══ 三句話：一進來就知道它替你做什麼 ═══ -->
-  <section class="quickstrip">
-    <div class="wrap">
-      <p lang="zh-Hant" class="qs-lead">照片越拍越多，難的從來不是拍，是回頭整理。<b>拍簿把它拆成三件很輕的事：</b></p>
-      <p lang="zh-Hans" class="qs-lead">照片越拍越多，难的从来不是拍，是回头整理。<b>拍簿把它拆成三件很轻的事：</b></p>
-      <p lang="en" class="qs-lead">The hard part was never taking photos — it’s going back through them. <b>Pibook makes it three light things:</b></p>
-      <p lang="ja" class="qs-lead">写真は増える一方。大変なのは撮ることではなく、あとで整理することです。<b>Pibook は、それを三つの軽い作業に分けました。</b></p>
-      <p lang="ko" class="qs-lead">사진은 계속 늘어나요. 어려운 건 찍는 게 아니라 나중에 정리하는 일이죠. <b>Pibook은 그 일을 가벼운 세 가지로 나눴어요.</b></p>
-      <ul class="qs-list">
+  <!-- ══ 全貌：先讓人看懂它做哪些事，再往下看每一件 ══ -->
+  <section class="all">
+    <div class="w">
+      <h2 lang="zh-Hant"><span class="k">拍完之後的事，</span><span class="k">都在這裡</span></h2>
+      <h2 lang="zh-Hans"><span class="k">拍完之后的事，</span><span class="k">都在这里</span></h2>
+      <h2 lang="en">Everything after the shutter</h2>
+      <h2 lang="ja"><span class="k">撮ったあとのことは、</span><span class="k">ぜんぶここで</span></h2>
+      <h2 lang="ko">찍은 다음의 일은 모두 여기서</h2>
+      <nav class="all-grid">
+        <a href="#organise" class="go-organise">
+          <strong lang="zh-Hant">整理</strong>
+          <strong lang="zh-Hans">整理</strong>
+          <strong lang="en">Organise</strong>
+          <strong lang="ja">整理</strong>
+          <strong lang="ko">정리</strong>
+          <span lang="zh-Hant">一張照片一個決定，滑一下就好</span>
+          <span lang="zh-Hans">一张照片一个决定，滑一下就好</span>
+          <span lang="en">One photo, one decision, one swipe</span>
+          <span lang="ja">一枚ずつ、スワイプで決めるだけ</span>
+          <span lang="ko">한 장씩, 밀어서 정하면 끝</span>
+        </a>
+        <a href="#search" class="go-search">
+          <strong lang="zh-Hant">搜尋</strong>
+          <strong lang="zh-Hans">搜索</strong>
+          <strong lang="en">Search</strong>
+          <strong lang="ja">検索</strong>
+          <strong lang="ko">검색</strong>
+          <span lang="zh-Hant">用平常講話的方式找照片</span>
+          <span lang="zh-Hans">用平常说话的方式找照片</span>
+          <span lang="en">Find photos the way you'd describe them</span>
+          <span lang="ja">ふだんの言葉で写真を探せる</span>
+          <span lang="ko">평소 말하듯 사진을 찾아요</span>
+        </a>
+        <a href="#edit" class="go-edit">
+          <strong lang="zh-Hant">修圖</strong>
+          <strong lang="zh-Hans">修图</strong>
+          <strong lang="en">Edit</strong>
+          <strong lang="ja">写真編集</strong>
+          <strong lang="ko">사진 편집</strong>
+          <span lang="zh-Hant">修好一張，整組都能跟著變</span>
+          <span lang="zh-Hans">修好一张，整组都能跟着变</span>
+          <span lang="en">Edit one photo, or the whole set</span>
+          <span lang="ja">一枚でも、まとめてでも</span>
+          <span lang="ko">한 장도, 여러 장도 한 번에</span>
+        </a>
+        <a href="#video" class="go-video">
+          <strong lang="zh-Hant">剪輯</strong>
+          <strong lang="zh-Hans">剪辑</strong>
+          <strong lang="en">Video</strong>
+          <strong lang="ja">動画編集</strong>
+          <strong lang="ko">동영상 편집</strong>
+          <span lang="zh-Hant">自動上字幕，一路剪到匯出</span>
+          <span lang="zh-Hans">自动加字幕，一路剪到导出</span>
+          <span lang="en">From captions to the final export</span>
+          <span lang="ja">字幕入れから書き出しまで</span>
+          <span lang="ko">자막부터 내보내기까지</span>
+        </a>
+        <a href="#memories" class="go-memories">
+          <strong lang="zh-Hant">回憶</strong>
+          <strong lang="zh-Hans">回忆</strong>
+          <strong lang="en">Memories</strong>
+          <strong lang="ja">思い出</strong>
+          <strong lang="ko">추억</strong>
+          <span lang="zh-Hant">像滑短影音，重看那些日子</span>
+          <span lang="zh-Hans">像刷短视频，重看那些日子</span>
+          <span lang="en">Relive your days like short videos</span>
+          <span lang="ja">ショート動画のように振り返る</span>
+          <span lang="ko">숏폼처럼 넘기며 돌아봐요</span>
+        </a>
+        <a href="#space" class="go-space">
+          <strong lang="zh-Hant">省空間</strong>
+          <strong lang="zh-Hans">省空间</strong>
+          <strong lang="en">Space</strong>
+          <strong lang="ja">容量</strong>
+          <strong lang="ko">용량</strong>
+          <span lang="zh-Hant">連拍挑一張，影片縮小一點</span>
+          <span lang="zh-Hans">连拍挑一张，视频缩小一点</span>
+          <span lang="en">Thin out bursts, shrink videos</span>
+          <span lang="ja">連写は一枚に、動画は小さく</span>
+          <span lang="ko">연사는 한 장만, 동영상은 작게</span>
+        </a>
+      </nav>
+    </div>
+  </section>
+
+  <!-- ══ 整理 ══ -->
+  <section class="band org" id="organise">
+    <div class="w org-grid">
+      <div class="org-copy">
+        <h2 lang="zh-Hant"><span class="k">一張照片，</span><br>一個決定</h2>
+        <h2 lang="zh-Hans"><span class="k">一张照片，</span><br>一个决定</h2>
+        <h2 lang="en">One photo,<br>one decision</h2>
+        <h2 lang="ja"><span class="k">一枚に、</span><br>一つの判断</h2>
+        <h2 lang="ko">한 장에,<br>한 번의 결정</h2>
+        <p lang="zh-Hant" class="lede">幾千張照片一起整理很難，一張就只是一個決定。往左滑留著，往下滑丟掉，想歸檔就點下面的相簿，不必離開這個畫面。</p>
+        <p lang="zh-Hans" class="lede">几千张照片一起整理很难，一张就只是一个决定。往左滑留着，往下滑丢掉，想归档就点下面的相册，不必离开这个画面。</p>
+        <p lang="en" class="lede">Thousands of photos are hard to face. One is easy. Swipe left to keep it, down to discard it, or tap an album below to file it without leaving the screen.</p>
+        <p lang="ja" class="lede">何千枚もまとめて片付けるのは大変でも、一枚ならすぐに決められます。左にスワイプで残す、下にスワイプで削除予定へ。しまいたい写真は、下のアルバムをタップするだけです。</p>
+        <p lang="ko" class="lede">수천 장을 한꺼번에 정리하기는 어려워도, 한 장은 금방 정할 수 있어요. 왼쪽으로 밀면 남기고, 아래로 밀면 삭제 예정이에요. 담고 싶은 사진은 아래 앨범만 누르면 돼요.</p>
+        <ul class="points">
+          <li>
+            <h3 lang="zh-Hant">丟掉的，還能反悔</h3>
+            <h3 lang="zh-Hans">丢掉的，还能反悔</h3>
+            <h3 lang="en">You can change your mind</h3>
+            <h3 lang="ja">消す前に、もう一度確認</h3>
+            <h3 lang="ko">지우기 전에 한 번 더 확인</h3>
+            <p lang="zh-Hant">丟掉的照片先放在待刪除，等你確認才真的刪。</p>
+            <p lang="zh-Hans">丢掉的照片先放在待删除，等你确认才真的删。</p>
+            <p lang="en">Discarded photos wait in Pending deletion until you confirm.</p>
+            <p lang="ja">削除予定に入れた写真は、確認するまで消えません。</p>
+            <p lang="ko">삭제 예정에 넣은 사진은 확인하기 전까지 지워지지 않아요.</p>
+          </li>
+          <li>
+            <h3 lang="zh-Hant">整理過的相簿，不必重來</h3>
+            <h3 lang="zh-Hans">整理过的相册，不必重来</h3>
+            <h3 lang="en">Sorted albums stay sorted</h3>
+            <h3 lang="ja">整理済みのアルバムは、そのまま</h3>
+            <h3 lang="ko">이미 정리한 앨범은 그대로</h3>
+            <p lang="zh-Hant">勾選早就分好的相簿，裡面的照片直接算保留，之後新放進去的也一樣。</p>
+            <p lang="zh-Hans">勾选早就分好的相册，里面的照片直接算保留，之后新放进去的也一样。</p>
+            <p lang="en">Tick the albums you've already sorted. Their photos count as kept, including ones you add later.</p>
+            <p lang="ja">整理済みのアルバムにチェックを入れれば、中の写真は「残す」扱いに。あとから追加した写真も同じです。</p>
+            <p lang="ko">정리해 둔 앨범을 체크하면 안의 사진은 ‘남기기’로 처리돼요. 나중에 추가한 사진도 마찬가지예요.</p>
+          </li>
+          <li>
+            <h3 lang="zh-Hant">整理到哪裡，一眼就知道</h3>
+            <h3 lang="zh-Hans">整理到哪里，一眼就知道</h3>
+            <h3 lang="en">See where you left off</h3>
+            <h3 lang="ja">どこまで進んだか、ひと目で</h3>
+            <h3 lang="ko">어디까지 했는지 한눈에</h3>
+            <p lang="zh-Hant">圖庫的每張縮圖都標著整理狀態，從任何一張都能接著整理。</p>
+            <p lang="zh-Hans">图库的每张缩略图都标着整理状态，从任何一张都能接着整理。</p>
+            <p lang="en">Every thumbnail in Gallery shows its status, so you can pick up from any photo.</p>
+            <p lang="ja">ギャラリーのサムネイルに整理の状態が表示され、どの一枚からでも続けられます。</p>
+            <p lang="ko">갤러리 썸네일마다 정리 상태가 표시되고, 어느 사진에서든 이어서 정리할 수 있어요.</p>
+          </li>
+        </ul>
+      </div>
+      <div class="org-stage">
+        <div class="phone" data-clip="album">
+          <img class="phone-poster" src="/assets/home/v/album_zh-Hant.webp" width="600" height="1256" alt="拍簿的整理畫面：一張張滑過今天的照片，最後看到保留與丟棄的張數" data-alts='{"zh-Hant": "拍簿的整理畫面：一張張滑過今天的照片，最後看到保留與丟棄的張數", "zh-Hans": "拍簿的整理画面：一张张滑过今天的照片，最后看到保留与丢弃的张数", "en": "Pibook&#39;s organising screen: swiping through today&#39;s photos, then a summary of what was kept and discarded", "ja": "Pibook の整理画面。今日の写真を一枚ずつスワイプし、最後に残した枚数と削除予定の枚数が表示される", "ko": "Pibook 정리 화면. 오늘 사진을 한 장씩 밀고 나면 남긴 사진과 삭제 예정 사진 수가 표시된다"}' loading="lazy" decoding="async">
+          <video muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ 相似照片 ══ -->
+  <section class="band sim" id="similar">
+    <div class="w">
+      <div class="split-h">
+        <h2 lang="zh-Hant"><span class="k">連拍的照片，</span><span class="k">自動排成一組</span></h2>
+        <h2 lang="zh-Hans"><span class="k">连拍的照片，</span><span class="k">自动排成一组</span></h2>
+        <h2 lang="en">Burst shots, grouped for you</h2>
+        <h2 lang="ja"><span class="k">連写した写真を、</span><span class="k">自動でひとまとめ</span></h2>
+        <h2 lang="ko">연사로 찍은 사진을 알아서 묶어요</h2>
+        <p lang="zh-Hant" class="lede">同一個瞬間拍了好幾張，拍簿會把它們放在一起，標出最清楚、光線最好的那一張。其餘的，一次清掉。</p>
+        <p lang="zh-Hans" class="lede">同一个瞬间拍了好几张，拍簿会把它们放在一起，标出最清晰、光线最好的那一张。其余的，一次清掉。</p>
+        <p lang="en" class="lede">Shots of the same moment go into one group, with the sharpest, best-lit one marked. Clear the rest in one go.</p>
+        <p lang="ja" class="lede">同じ瞬間の写真を一つのグループにまとめ、いちばん鮮明で明るい一枚に印をつけます。残りは、まとめて片付けられます。</p>
+        <p lang="ko" class="lede">같은 순간에 찍은 여러 장을 한 그룹으로 묶고, 가장 선명하고 밝은 한 장을 표시해요. 나머지는 한 번에 정리할 수 있어요.</p>
+      </div>
+      <div class="sim-row" id="sim">
+        <figure class="sim-1"><img src="/assets/home/sim1.webp" width="1000" height="668" alt="白貓趴在窗邊的藍色毯子上，標記為最佳" loading="lazy" decoding="async"><figcaption><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.2l1.7 5.1L14.8 8l-5.1 1.7L8 14.8l-1.7-5.1L1.2 8l5.1-1.7z"/></svg><span lang="zh-Hant">最佳</span>
+<span lang="zh-Hans">最佳</span>
+<span lang="en">Best</span>
+<span lang="ja">ベスト</span>
+<span lang="ko">베스트</span></figcaption></figure>
+        <figure class="sim-2"><img src="/assets/home/sim2.webp" width="1000" height="668" alt="" loading="lazy" decoding="async"></figure>
+        <figure class="sim-3"><img src="/assets/home/sim3.webp" width="1000" height="668" alt="" loading="lazy" decoding="async"></figure>
+        <div class="sim-act" aria-live="polite">
+          <button type="button" class="btn" id="sim-do"><span lang="zh-Hant">只留最好的一張</span>
+<span lang="zh-Hans">只留最好的一张</span>
+<span lang="en">Keep only the best</span>
+<span lang="ja">ベストの一枚だけ残す</span>
+<span lang="ko">베스트 한 장만 남기기</span></button>
+          <p id="sim-done" hidden><span lang="zh-Hant">另外 2 張放進待刪除了</span>
+<span lang="zh-Hans">另外 2 张放进待删除了</span>
+<span lang="en">2 photos moved to Pending deletion</span>
+<span lang="ja">残りの2枚を削除予定に入れました</span>
+<span lang="ko">나머지 2장을 삭제 예정에 넣었어요</span><button type="button" class="link" id="sim-undo"><span lang="zh-Hant">復原</span>
+<span lang="zh-Hans">撤销</span>
+<span lang="en">Undo</span>
+<span lang="ja">元に戻す</span>
+<span lang="ko">되돌리기</span></button></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ 搜尋：每一句的結果都是 App 在示範圖庫裡實際跑出來的（照片 id 在 assets/home.js） ══ -->
+  <section class="band search" id="search">
+    <div class="w">
+      <div class="split-h">
+        <div>
+          <p class="new"><span lang="zh-Hant">2.2.0 新功能</span>
+<span lang="zh-Hans">2.2.0 新功能</span>
+<span lang="en">New in 2.2.0</span>
+<span lang="ja">2.2.0 の新機能</span>
+<span lang="ko">2.2.0 새 기능</span></p>
+          <h2 lang="zh-Hant"><span class="k">記得什麼，</span><span class="k">就搜什麼</span></h2>
+          <h2 lang="zh-Hans"><span class="k">记得什么，</span><span class="k">就搜什么</span></h2>
+          <h2 lang="en">Search for what you remember</h2>
+          <h2 lang="ja"><span class="k">覚えていることで、</span><span class="k">探せる</span></h2>
+          <h2 lang="ko">기억나는 대로 검색하세요</h2>
+        </div>
+        <p lang="zh-Hant" class="lede">不必記得日期，也不必先分類。時間、地點、照片裡的東西和照片上的字都能找，還可以合在一句話裡。</p>
+        <p lang="zh-Hans" class="lede">不必记得日期，也不必先分类。时间、地点、照片里的东西和照片上的字都能找，还可以合在一句话里。</p>
+        <p lang="en" class="lede">No dates to remember, no sorting beforehand. Search by time, place, what's in the photo or the text in it, or put them all in one sentence.</p>
+        <p lang="ja" class="lede">日付を覚えておく必要も、分類しておく必要もありません。日時、場所、写っているもの、写真の中の文字から探せて、一文にまとめても大丈夫です。</p>
+        <p lang="ko" class="lede">날짜를 외울 필요도, 미리 분류할 필요도 없어요. 날짜, 장소, 사진 속 사물, 사진 속 글자로 찾을 수 있고, 한 문장에 함께 써도 돼요.</p>
+      </div>
+      <div class="sbox"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.4 15.4L21 21"/></svg><span id="sq" aria-live="polite"></span><i class="caret" aria-hidden="true"></i></div>
+      <div class="schips" id="schips"><span class="schips-l"><span lang="zh-Hant">點一句試試</span>
+<span lang="zh-Hans">点一句试试</span>
+<span lang="en">Try one</span>
+<span lang="ja">タップして試す</span>
+<span lang="ko">눌러서 해 보세요</span></span></div>
+      <div class="sgrid" id="sgrid" aria-hidden="true">
+        <p class="slab" id="slab-best"><span lang="zh-Hant">最相關</span>
+<span lang="zh-Hans">最相关</span>
+<span lang="en">Best matches</span>
+<span lang="ja">関連度が高い</span>
+<span lang="ko">가장 관련 있는 사진</span> <b></b></p>
+        <p class="slab" id="slab-maybe"><span lang="zh-Hant">可能相關</span>
+<span lang="zh-Hans">可能相关</span>
+<span lang="en">Possible matches</span>
+<span lang="ja">関連の可能性あり</span>
+<span lang="ko">관련 있을 수도 있음</span> <b></b></p>
+      </div>
+      <p lang="zh-Hant" class="note">畫面是示範圖庫。認識照片的過程都在手機上進行，照片不會上傳。</p>
+      <p lang="zh-Hans" class="note">画面是示范图库。认识照片的过程都在手机上进行，照片不会上传。</p>
+      <p lang="en" class="note">Shown with a demo library. Pibook gets to know your photos on your phone, and they are never uploaded.</p>
+      <p lang="ja" class="note">画面はデモ用のライブラリです。写真の分析は端末の中で行い、アップロードされることはありません。</p>
+      <p lang="ko" class="note">화면은 예시 보관함이에요. 사진 분석은 휴대폰 안에서 이루어지고, 사진은 업로드되지 않아요.</p>
+    </div>
+  </section>
+
+  <!-- ══ 修圖：九宮格與兩組對比都是 App 的真實輸出 ══ -->
+  <section class="band edit" id="edit">
+    <div class="w">
+      <div class="ed-set">
+        <div class="ed-copy">
+          <h2 lang="zh-Hant"><span class="k">一整組照片，</span><br>修成同一種感覺</h2>
+          <h2 lang="zh-Hans"><span class="k">一整组照片，</span><br>修成同一种感觉</h2>
+          <h2 lang="en">Give a whole set<br>the same look</h2>
+          <h2 lang="ja"><span class="k">何枚もの写真を、</span><br>同じ雰囲気に</h2>
+          <h2 lang="ko">여러 장의 사진을<br>같은 분위기로</h2>
+          <p lang="zh-Hant" class="lede">把照片攤開一起修，選一種風格，整組跟著變。只想改眼前這一張，也可以。</p>
+          <p lang="zh-Hans" class="lede">把照片摊开一起修，选一种风格，整组跟着变。只想改眼前这一张，也可以。</p>
+          <p lang="en" class="lede">Lay your photos out together, pick a style and the whole set follows. Or change just the one in front of you.</p>
+          <p lang="ja" class="lede">写真を並べてスタイルを選ぶと、全部が一緒に変わります。目の前の一枚だけを直すこともできます。</p>
+          <p lang="ko" class="lede">사진을 나란히 펼쳐 놓고 스타일을 고르면 모두 함께 바뀌어요. 눈앞의 한 장만 고칠 수도 있어요.</p>
+          <div class="styles" role="tablist" id="styles">
+          <button type="button" role="tab" aria-selected="true" data-style="original"><span lang="zh-Hant">原圖</span>
+<span lang="zh-Hans">原图</span>
+<span lang="en">Original</span>
+<span lang="ja">オリジナル</span>
+<span lang="ko">원본</span></button>
+          <button type="button" role="tab" aria-selected="false" data-style="teal"><span lang="zh-Hant">青橙</span>
+<span lang="zh-Hans">青橙</span>
+<span lang="en">Teal &amp; Orange</span>
+<span lang="ja">青橙</span>
+<span lang="ko">틸 오렌지</span></button>
+          <button type="button" role="tab" aria-selected="false" data-style="hongkong"><span lang="zh-Hant">港風</span>
+<span lang="zh-Hans">港风</span>
+<span lang="en">HK 90s</span>
+<span lang="ja">香港</span>
+<span lang="ko">홍콩</span></button>
+          <button type="button" role="tab" aria-selected="false" data-style="trix">Tri-X 400</button>
+          <button type="button" role="tab" aria-selected="false" data-style="polaroid">Polaroid</button>
+          <button type="button" role="tab" aria-selected="false" data-style="instax">Instax</button>
+          </div>
+        </div>
+        <div class="ed-wall" id="ed-wall">
+          <img class="on" data-style="original" src="/assets/home/style/original.webp" width="1040" height="1172" alt="九張不同的照片套用同一種風格" data-alts='{"zh-Hant": "九張不同的照片套用同一種風格", "zh-Hans": "九张不同的照片套用同一种风格", "en": "Nine different photos sharing one style", "ja": "同じスタイルを適用した9枚の写真", "ko": "같은 스타일을 적용한 사진 9장"}' loading="lazy" decoding="async">
+        </div>
+      </div>
+      <div class="ed-pair">
+        <article>
+          <div class="cmp" style="--x:50%;aspect-ratio:542/742">
+            <img src="/assets/home/match_after.webp" width="542" height="742" alt="" loading="lazy" decoding="async">
+            <img class="cmp-b" src="/assets/home/match_before.webp" width="542" height="742" alt="" loading="lazy" decoding="async">
+            <span class="cmp-l"><span lang="zh-Hant">修圖前</span>
+<span lang="zh-Hans">修图前</span>
+<span lang="en">Before</span>
+<span lang="ja">編集前</span>
+<span lang="ko">보정 전</span></span><span class="cmp-r"><span lang="zh-Hant">修圖後</span>
+<span lang="zh-Hans">修图后</span>
+<span lang="en">After</span>
+<span lang="ja">編集後</span>
+<span lang="ko">보정 후</span></span>
+            <i class="cmp-h" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 7l-5 5 5 5M15 7l5 5-5 5"/></svg></i>
+            <input type="range" min="0" max="100" step="0.5" value="50" aria-label="修圖前 / 修圖後" data-alts='{"zh-Hant": "修圖前 / 修圖後", "zh-Hans": "修图前 / 修图后", "en": "Before / After", "ja": "編集前 / 編集後", "ko": "보정 전 / 보정 후"}'>
+          </div>
+          <figure class="ma-ref"><img src="/assets/home/match_ref.webp" width="414" height="272" alt="" loading="lazy" decoding="async"><figcaption><span lang="zh-Hant">參考照片</span>
+<span lang="zh-Hans">参考照片</span>
+<span lang="en">Reference</span>
+<span lang="ja">お手本</span>
+<span lang="ko">참고 사진</span></figcaption></figure>
+          <h3 lang="zh-Hant">看到喜歡的色調，照著它調出來</h3>
+          <h3 lang="zh-Hans">看到喜欢的色调，照着它调出来</h3>
+          <h3 lang="en">Love a look? Match its colours</h3>
+          <h3 lang="ja">好きな色味を、そのまま再現</h3>
+          <h3 lang="ko">마음에 드는 색감을 그대로</h3>
+          <p lang="zh-Hant">挑一張參考照片，顏色就自動對上。可以是你自己的照片，也可以是每天更新的「色彩靈感」。</p>
+          <p lang="zh-Hans">挑一张参考照片，颜色就自动对上。可以是你自己的照片，也可以是每天更新的「色彩灵感」。</p>
+          <p lang="en">Pick a reference photo and the colours follow. Use one of your own, or an Inspiration look that refreshes daily.</p>
+          <p lang="ja">参考にする写真を一枚選ぶと、色味が自動でそろいます。自分の写真でも、毎日入れ替わる「お手本」でも。</p>
+          <p lang="ko">참고할 사진을 한 장 고르면 색감이 자동으로 맞춰져요. 내 사진도, 매일 바뀌는 ‘색감 예시’도 좋아요.</p>
+        </article>
+        <article>
+          <div class="cmp" style="--x:62%;aspect-ratio:900/929">
+            <img src="/assets/home/erase_after.webp" width="900" height="929" alt="" loading="lazy" decoding="async">
+            <img class="cmp-b" src="/assets/home/erase_before.webp" width="900" height="929" alt="" loading="lazy" decoding="async">
+            <span class="cmp-l"><span lang="zh-Hant">修圖前</span>
+<span lang="zh-Hans">修图前</span>
+<span lang="en">Before</span>
+<span lang="ja">編集前</span>
+<span lang="ko">보정 전</span></span><span class="cmp-r"><span lang="zh-Hant">修圖後</span>
+<span lang="zh-Hans">修图后</span>
+<span lang="en">After</span>
+<span lang="ja">編集後</span>
+<span lang="ko">보정 후</span></span>
+            <i class="cmp-h" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 7l-5 5 5 5M15 7l5 5-5 5"/></svg></i>
+            <input type="range" min="0" max="100" step="0.5" value="62" aria-label="修圖前 / 修圖後" data-alts='{"zh-Hant": "修圖前 / 修圖後", "zh-Hans": "修图前 / 修图后", "en": "Before / After", "ja": "編集前 / 編集後", "ko": "보정 전 / 보정 후"}'>
+          </div>
+          <h3 lang="zh-Hant">路人塗一下，就不見了</h3>
+          <h3 lang="zh-Hans">路人涂一下，就不见了</h3>
+          <h3 lang="en">Passers-by, painted away</h3>
+          <h3 lang="ja">写り込んだ人も、ひと塗りで</h3>
+          <h3 lang="ko">지나가던 사람도, 한 번 칠하면</h3>
+          <p lang="zh-Hant">塗一筆就自動貼齊要消除的東西，後面的風景一起補好。</p>
+          <p lang="zh-Hans">涂一笔就自动贴合要消除的东西，后面的风景一起补好。</p>
+          <p lang="en">One stroke snaps to what you want gone, and the scene behind it is filled in.</p>
+          <p lang="ja">ひと塗りで消したいものの輪郭に自動で合わせ、後ろの景色も補います。</p>
+          <p lang="ko">한 번 칠하면 지우고 싶은 것의 윤곽에 맞춰지고, 뒤의 풍경도 채워져요.</p>
+        </article>
+      </div>
+      <dl class="tools">
+        <div><dt><span lang="zh-Hant">裁切</span>
+<span lang="zh-Hans">裁剪</span>
+<span lang="en">Crop</span>
+<span lang="ja">切り取り</span>
+<span lang="ko">자르기</span></dt><dd><span lang="zh-Hant">去背換背景、掃描文件、自動拉直</span>
+<span lang="zh-Hans">抠图换背景、扫描文件、自动拉直</span>
+<span lang="en">Cut out and swap backgrounds, scan documents, straighten</span>
+<span lang="ja">背景の切り抜きと差し替え、書類スキャン、傾き補正</span>
+<span lang="ko">배경 제거와 교체, 문서 스캔, 수평 맞추기</span></dd></div>
+        <div><dt><span lang="zh-Hant">修復</span>
+<span lang="zh-Hans">修复</span>
+<span lang="en">Fix</span>
+<span lang="ja">補正</span>
+<span lang="ko">보정</span></dt><dd><span lang="zh-Hant">一鍵修好、消除、去霧、AI 畫質</span>
+<span lang="zh-Hans">一键修好、消除、去雾、AI 画质</span>
+<span lang="en">Quick fix, Erase, Dehaze, AI quality</span>
+<span lang="ja">まとめて補正、消しゴム、かすみ除去、AI高画質</span>
+<span lang="ko">한 번에 보정, 지우개, 안개 제거, AI 화질</span></dd></div>
+        <div><dt><span lang="zh-Hant">調色</span>
+<span lang="zh-Hans">调色</span>
+<span lang="en">Adjust</span>
+<span lang="ja">調整</span>
+<span lang="ko">조정</span></dt><dd><span lang="zh-Hant">光線、色彩與質感，一項一項調</span>
+<span lang="zh-Hans">光线、色彩与质感，一项一项调</span>
+<span lang="en">Light, colour and texture, one slider at a time</span>
+<span lang="ja">光、色、質感をひとつずつ</span>
+<span lang="ko">빛, 색감, 질감을 하나씩</span></dd></div>
+        <div><dt><span lang="zh-Hant">風格</span>
+<span lang="zh-Hans">风格</span>
+<span lang="en">Styles</span>
+<span lang="ja">スタイル</span>
+<span lang="ko">스타일</span></dt><dd><span lang="zh-Hant">底片、港風、黑白，也能存下自己的風格</span>
+<span lang="zh-Hans">胶片、港风、黑白，也能存下自己的风格</span>
+<span lang="en">Film, HK 90s, black and white, and styles of your own</span>
+<span lang="ja">フィルム、香港、モノクロ。自分のスタイルも保存</span>
+<span lang="ko">필름, 홍콩, 흑백, 직접 저장한 스타일까지</span></dd></div>
+        <div><dt><span lang="zh-Hant">美顏</span>
+<span lang="zh-Hans">美颜</span>
+<span lang="en">Beauty</span>
+<span lang="ja">美顔</span>
+<span lang="ko">뷰티</span></dt><dd><span lang="zh-Hant">一張臉一張臉調，唇色、腮紅與眉毛都有色號</span>
+<span lang="zh-Hans">一张脸一张脸调，唇色、腮红与眉毛都有色号</span>
+<span lang="en">Face by face, with shades for lips, blush and brows</span>
+<span lang="ja">顔ごとに調整。リップ、チーク、眉は色も選べる</span>
+<span lang="ko">얼굴마다 따로. 립, 블러셔, 눈썹은 색상도 선택</span></dd></div>
+        <div><dt><span lang="zh-Hant">裝飾</span>
+<span lang="zh-Hans">装饰</span>
+<span lang="en">Decor</span>
+<span lang="ja">デコ</span>
+<span lang="ko">꾸미기</span></dt><dd><span lang="zh-Hant">版面、拼貼、文字、貼圖與浮水印</span>
+<span lang="zh-Hans">版面、拼贴、文字、贴纸与水印</span>
+<span lang="en">Frames, collages, text, stickers and watermarks</span>
+<span lang="ja">フレーム、コラージュ、文字、スタンプ、透かし</span>
+<span lang="ko">프레임, 콜라주, 텍스트, 스티커, 워터마크</span></dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- ══ 影片剪輯 ══ -->
+  <section class="band video" id="video">
+    <div class="w">
+      <div class="split-h">
+        <h2 lang="zh-Hant"><span class="k">剪影片、</span><span class="k">上字幕，</span><br>不必再裝別的 App</h2>
+        <h2 lang="zh-Hans"><span class="k">剪视频、</span><span class="k">加字幕，</span><br>不必再装别的 App</h2>
+        <h2 lang="en">Cut and caption<br>in the same app</h2>
+        <h2 lang="ja"><span class="k">動画の編集も字幕も、</span><br>このアプリだけで</h2>
+        <h2 lang="ko">동영상 편집도 자막도,<br>앱 하나로</h2>
+        <p lang="zh-Hant" class="lede">自動字幕聽完影片，就把字幕一句一句排好。剪到一半可以存成草稿，完成後最高 4K 匯出。</p>
+        <p lang="zh-Hans" class="lede">自动字幕听完视频，就把字幕一句一句排好。剪到一半可以存成草稿，完成后最高 4K 导出。</p>
+        <p lang="en" class="lede">Auto captions listen to your video and lay out every line. Save a draft, pick it up later and export at up to 4K.</p>
+        <p lang="ja" class="lede">自動字幕が動画を聞き取り、一行ずつ並べます。途中で下書きに保存でき、書き出しは最大 4K です。</p>
+        <p lang="ko" class="lede">자동 자막이 동영상을 듣고 한 줄씩 배치해요. 임시 저장해 두고 이어서 편집하고, 최대 4K로 내보내요.</p>
+      </div>
+      <div class="vi-grid">
+        <ul class="vi-list">
+          <li><h3 lang="zh-Hant">去除停頓</h3>
+<h3 lang="zh-Hans">去除停顿</h3>
+<h3 lang="en">Cut pauses</h3>
+<h3 lang="ja">間をカット</h3>
+<h3 lang="ko">공백 제거</h3><p lang="zh-Hant">說話之間的空白，一鍵剪掉</p>
+<p lang="zh-Hans">说话之间的空白，一键剪掉</p>
+<p lang="en">Remove the gaps between words in one tap</p>
+<p lang="ja">話の合間の無音をまとめて詰める</p>
+<p lang="ko">말 사이의 빈 구간을 한 번에 줄여요</p></li>
+          <li><h3 lang="zh-Hant">去背換背景</h3>
+<h3 lang="zh-Hans">抠图换背景</h3>
+<h3 lang="en">New backgrounds</h3>
+<h3 lang="ja">背景の差し替え</h3>
+<h3 lang="ko">배경 바꾸기</h3><p lang="zh-Hant">留下人物，換上新的背景</p>
+<p lang="zh-Hans">留下人物，换上新的背景</p>
+<p lang="en">Keep the person, change what's behind them</p>
+<p lang="ja">人物を残して、背景だけを変える</p>
+<p lang="ko">인물은 남기고 배경만 바꿔요</p></li>
+          <li><h3 lang="zh-Hant">轉場與特效</h3>
+<h3 lang="zh-Hans">转场与特效</h3>
+<h3 lang="en">Transitions and effects</h3>
+<h3 lang="ja">トランジションとエフェクト</h3>
+<h3 lang="ko">전환과 효과</h3><p lang="zh-Hant">濾鏡、文字動畫與關鍵幀都有</p>
+<p lang="zh-Hans">滤镜、文字动画与关键帧都有</p>
+<p lang="en">With filters, text animation and keyframes</p>
+<p lang="ja">フィルター、文字の動き、キーフレームも</p>
+<p lang="ko">필터, 텍스트 애니메이션, 키프레임까지</p></li>
+        </ul>
+        <div class="phone" data-clip="video">
+          <img class="phone-poster" src="/assets/home/v/video_zh-Hant.webp" width="600" height="1256" alt="拍簿的影片剪輯畫面：野餐影片配上標題、貼圖與字幕" data-alts='{"zh-Hant": "拍簿的影片剪輯畫面：野餐影片配上標題、貼圖與字幕", "zh-Hans": "拍簿的视频剪辑画面：野餐视频配上标题、贴纸与字幕", "en": "Pibook&#39;s video editor: a picnic clip with a title, sticker and captions", "ja": "Pibook の動画編集画面。ピクニックの動画にタイトル、スタンプ、字幕が入っている", "ko": "Pibook 동영상 편집 화면. 피크닉 영상에 제목, 스티커, 자막이 들어가 있다"}' loading="lazy" decoding="async">
+          <video muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+        </div>
+        <ul class="vi-list">
+          <li><h3 lang="zh-Hant">旁白與朗讀</h3>
+<h3 lang="zh-Hans">旁白与朗读</h3>
+<h3 lang="en">Voice-over</h3>
+<h3 lang="ja">ナレーションと読み上げ</h3>
+<h3 lang="ko">내레이션과 읽어 주기</h3><p lang="zh-Hant">自己錄，或讓文字唸出來</p>
+<p lang="zh-Hans">自己录，或让文字念出来</p>
+<p lang="en">Record your own, or have text read aloud</p>
+<p lang="ja">自分で録音、または文字を読み上げ</p>
+<p lang="ko">직접 녹음하거나, 텍스트를 읽어 줘요</p></li>
+          <li><h3 lang="zh-Hant">臉部馬賽克</h3>
+<h3 lang="zh-Hans">脸部马赛克</h3>
+<h3 lang="en">Face mosaic</h3>
+<h3 lang="ja">顔のモザイク</h3>
+<h3 lang="ko">얼굴 모자이크</h3><p lang="zh-Hant">畫面裡的臉，一鍵遮住</p>
+<p lang="zh-Hans">画面里的脸，一键遮住</p>
+<p lang="en">Cover every face in one tap</p>
+<p lang="ja">映っている顔を、ワンタップで隠す</p>
+<p lang="ko">화면 속 얼굴을 한 번에 가려요</p></li>
+          <li><h3 lang="zh-Hant">文字與貼圖</h3>
+<h3 lang="zh-Hans">文字与贴纸</h3>
+<h3 lang="en">Text and stickers</h3>
+<h3 lang="ja">文字とスタンプ</h3>
+<h3 lang="ko">텍스트와 스티커</h3><p lang="zh-Hant">放在時間軸上，要出現多久自己決定</p>
+<p lang="zh-Hans">放在时间轴上，要出现多久自己决定</p>
+<p lang="en">Place them on the timeline for as long as you like</p>
+<p lang="ja">タイムラインに置いて、表示する長さも自由に</p>
+<p lang="ko">타임라인에 올려 원하는 만큼 보여 줘요</p></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ 回憶 ══ -->
+  <section class="band mem" id="memories">
+    <div class="w me-grid">
+      <div class="me-stage">
+        <div class="phone" data-clip="memory">
+          <img class="phone-poster" src="/assets/home/v/memory_zh-Hant.webp" width="600" height="1256" alt="拍簿的回憶畫面：全螢幕播放影片，往上滑看下一則" data-alts='{"zh-Hant": "拍簿的回憶畫面：全螢幕播放影片，往上滑看下一則", "zh-Hans": "拍簿的回忆画面：全屏播放视频，往上滑看下一条", "en": "Pibook&#39;s Memories screen: full-screen videos, flick up for the next", "ja": "Pibook の思い出画面。動画を全画面で再生し、上にスワイプで次へ", "ko": "Pibook 추억 화면. 동영상을 전체 화면으로 재생하고 위로 밀면 다음으로 넘어간다"}' loading="lazy" decoding="async">
+          <video muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+        </div>
+      </div>
+      <div class="me-copy">
+        <h2 lang="zh-Hant"><span class="k">像滑短影音，</span><br>回味那些日子</h2>
+        <h2 lang="zh-Hans"><span class="k">像刷短视频，</span><br>回味那些日子</h2>
+        <h2 lang="en">Relive them<br>like short videos</h2>
+        <h2 lang="ja"><span class="k">ショート動画感覚で、</span><br>あの日を振り返る</h2>
+        <h2 lang="ko">숏폼처럼 넘기며<br>그날을 다시</h2>
+        <p lang="zh-Hant" class="lede">手機裡的影片和照片隨機播給你看，往上滑就是下一則，雙擊就標記最愛。想知道那天還拍了什麼，一鍵回到圖庫的那一天。</p>
+        <p lang="zh-Hans" class="lede">手机里的视频和照片随机播给你看，往上滑就是下一条，双击就标记最爱。想知道那天还拍了什么，一键回到图库的那一天。</p>
+        <p lang="en" class="lede">Your videos and photos play in a shuffle. Flick up for the next, double-tap to favourite, and jump to that day in Gallery to see what else you shot.</p>
+        <p lang="ja" class="lede">スマホの動画や写真をランダムに再生します。上にスワイプで次へ、ダブルタップでお気に入り。その日にほかに何を撮ったかは、ワンタップでギャラリーへ。</p>
+        <p lang="ko" class="lede">휴대폰 속 동영상과 사진을 랜덤으로 보여 줘요. 위로 밀면 다음, 두 번 탭하면 즐겨찾기. 그날 또 무엇을 찍었는지는 한 번에 갤러리에서 볼 수 있어요.</p>
+        <div class="otd">
+          <div class="otd-row">
+            <figure><img src="/assets/home/p/36627096.webp" width="380" height="570" alt="" loading="lazy" decoding="async"><figcaption><span lang="zh-Hant">1 年前</span>
+<span lang="zh-Hans">1 年前</span>
+<span lang="en">1 year ago</span>
+<span lang="ja">1年前</span>
+<span lang="ko">1년 전</span></figcaption></figure>
+            <figure><img src="/assets/home/p/34360871.webp" width="380" height="570" alt="" loading="lazy" decoding="async"><figcaption><span lang="zh-Hant">2 年前</span>
+<span lang="zh-Hans">2 年前</span>
+<span lang="en">2 years ago</span>
+<span lang="ja">2年前</span>
+<span lang="ko">2년 전</span></figcaption></figure>
+            <figure><img src="/assets/home/p/32058400.webp" width="380" height="570" alt="" loading="lazy" decoding="async"><figcaption><span lang="zh-Hant">5 年前</span>
+<span lang="zh-Hans">5 年前</span>
+<span lang="en">5 years ago</span>
+<span lang="ja">5年前</span>
+<span lang="ko">5년 전</span></figcaption></figure>
+          </div>
+          <h3 lang="zh-Hant">歷史今日</h3>
+          <h3 lang="zh-Hans">历史今日</h3>
+          <h3 lang="en">On This Day</h3>
+          <h3 lang="ja">過去のこの日</h3>
+          <h3 lang="ko">예전 오늘</h3>
+          <p lang="zh-Hant">每天打開，都能看到歷年的今天拍了什麼。</p>
+          <p lang="zh-Hans">每天打开，都能看到历年的今天拍了什么。</p>
+          <p lang="en">Open Pibook each day to see what you shot on this date in years past.</p>
+          <p lang="ja">毎日ひらくと、過去の同じ日に撮った写真に会えます。</p>
+          <p lang="ko">매일 열면 지난 해 오늘 찍은 사진을 만날 수 있어요.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ 省空間：數字是 App 實際壓縮示範檔的結果 ══ -->
+  <section class="band space" id="space">
+    <div class="w">
+      <div class="split-h">
+        <h2 lang="zh-Hant"><span class="k">捨不得刪的，</span><span class="k">縮小留著就好</span></h2>
+        <h2 lang="zh-Hans"><span class="k">舍不得删的，</span><span class="k">缩小留着就好</span></h2>
+        <h2 lang="en">Can't bear to delete? Just shrink it</h2>
+        <h2 lang="ja"><span class="k">消せない写真は、</span><span class="k">小さくして残す</span></h2>
+        <h2 lang="ko">지우기 아까운 사진은 작게 줄여 남겨요</h2>
+        <p lang="zh-Hant" class="lede">影片最佔空間，也最容易瘦下來。壓縮前先告訴你能省多少，壓縮後仍保有最愛、相簿、拍攝日期與整理標記。</p>
+        <p lang="zh-Hans" class="lede">视频最占空间，也最容易瘦下来。压缩前先告诉你能省多少，压缩后仍保有最爱、相册、拍摄日期与整理标记。</p>
+        <p lang="en" class="lede">Videos take the most space and shrink the most. See the saving before you start, and keep your favourites, albums, capture dates and organising marks.</p>
+        <p lang="ja" class="lede">いちばん容量を使うのも、いちばん小さくしやすいのも動画です。始める前にどれだけ空くかを表示し、お気に入り、アルバム、撮影日、整理の記録はそのまま引き継がれます。</p>
+        <p lang="ko" class="lede">용량을 가장 많이 차지하는 것도, 가장 쉽게 줄일 수 있는 것도 동영상이에요. 시작하기 전에 얼마나 확보되는지 알려 드리고, 즐겨찾기, 앨범, 촬영 날짜, 정리 표시는 그대로 이어져요.</p>
+      </div>
+      <div class="bars" id="bars">
+        <div class="bar bar--b"><span><span lang="zh-Hant">壓縮前</span>
+<span lang="zh-Hans">压缩前</span>
+<span lang="en">Before</span>
+<span lang="ja">圧縮前</span>
+<span lang="ko">압축 전</span></span><strong>1.28 GB</strong></div>
+        <div class="bar bar--a"><i></i><span><span lang="zh-Hant">壓縮後</span>
+<span lang="zh-Hans">压缩后</span>
+<span lang="en">After</span>
+<span lang="ja">圧縮後</span>
+<span lang="ko">압축 후</span></span><strong>54.1 MB</strong></div>
+      </div>
+      <p lang="zh-Hant" class="note">以 10 張照片與 2 部 4K 影片示範。實際省下多少，因檔案而異。</p>
+      <p lang="zh-Hans" class="note">以 10 张照片与 2 部 4K 视频示范。实际省下多少，因文件而异。</p>
+      <p lang="en" class="note">Demo files: 10 photos and two 4K videos. What you save depends on your own files.</p>
+      <p lang="ja" class="note">写真10枚と4K動画2本でのデモです。実際に減る容量はファイルによって異なります。</p>
+      <p lang="ko" class="note">사진 10장과 4K 동영상 2개로 시연한 결과예요. 실제로 줄어드는 용량은 파일마다 달라요.</p>
+    </div>
+  </section>
+
+  <!-- ══ 隱私 ══ -->
+  <section class="band priv" id="privacy">
+    <div class="w pr-grid">
+      <div>
+        <img class="pr-pipi" src="/assets/mascot/pipi_locked.webp" alt="" loading="lazy" decoding="async">
+        <h2 lang="zh-Hant"><span class="k">你的照片，</span><span class="k">不離開你的手機</span></h2>
+        <h2 lang="zh-Hans"><span class="k">你的照片，</span><span class="k">不离开你的手机</span></h2>
+        <h2 lang="en">Your photos stay on your phone</h2>
+        <h2 lang="ja"><span class="k">写真は、</span><span class="k">スマホから出ません</span></h2>
+        <h2 lang="ko">사진은 휴대폰 밖으로 나가지 않아요</h2>
+        <p lang="zh-Hant" class="lede">整理、搜尋、修圖、剪輯與自動字幕，都在手機上完成。照片、影片與聲音都不會被上傳。</p>
+        <p lang="zh-Hans" class="lede">整理、搜索、修图、剪辑与自动字幕，都在手机上完成。照片、视频与声音都不会被上传。</p>
+        <p lang="en" class="lede">Organising, search, editing and auto captions all run on your phone. No photo, video or sound is uploaded.</p>
+        <p lang="ja" class="lede">整理、検索、編集、自動字幕は、すべて端末の中で行います。写真も動画も音声も、アップロードされることはありません。</p>
+        <p lang="ko" class="lede">정리, 검색, 편집, 자동 자막 모두 휴대폰 안에서 이루어져요. 사진도 동영상도 소리도 업로드되지 않아요.</p>
+        <a class="more" href="/privacy/"><span lang="zh-Hant">閱讀隱私權政策</span>
+<span lang="zh-Hans">阅读隐私权政策</span>
+<span lang="en">Read the Privacy Policy</span>
+<span lang="ja">プライバシーポリシーを読む</span>
+<span lang="ko">개인정보 처리방침 보기</span></a>
+      </div>
+      <ul class="points">
         <li>
-          <span class="qs-n">01</span>
-          <span lang="zh-Hant" class="qs-t">滑一下，整理好一張</span>
-          <span lang="zh-Hans" class="qs-t">划一下，整理好一张</span>
-          <span lang="en" class="qs-t">One swipe, one photo organised</span>
-          <span lang="ja" class="qs-t">スワイプ一回で、一枚が片づく</span>
-          <span lang="ko" class="qs-t">한 번 밀면 한 장이 정리돼요</span>
-          <span lang="zh-Hant" class="qs-d">左滑留下、下滑進待刪除，點一下相簿就分類收好。</span>
-          <span lang="zh-Hans" class="qs-d">左滑留下、下滑进待删除，点一下相册就分类收好。</span>
-          <span lang="en" class="qs-d">Left to keep, down to discard. Tap an album to file it away.</span>
-          <span lang="ja" class="qs-d">左で残す、下で削除予定へ。アルバムをタップすれば、そのまま仕分けできます。</span>
-          <span lang="ko" class="qs-d">왼쪽은 남기기, 아래는 삭제 예정. 앨범을 누르면 바로 분류돼요.</span>
+          <h3 lang="zh-Hant">不登入也能完整使用</h3>
+          <h3 lang="zh-Hans">不登录也能完整使用</h3>
+          <h3 lang="en">No account needed</h3>
+          <h3 lang="ja">ログインなしでも、すべて使える</h3>
+          <h3 lang="ko">로그인하지 않아도 모두 쓸 수 있어요</h3>
+          <p lang="zh-Hant">登入是選配的，只備份整理紀錄與你存下的風格、版面，不含照片。</p>
+          <p lang="zh-Hans">登录是选配的，只备份整理记录与你存下的风格、版面，不含照片。</p>
+          <p lang="en">Signing in is optional. It backs up your organising record and saved styles and frames, never your photos.</p>
+          <p lang="ja">ログインは任意です。バックアップされるのは整理の記録と、保存したスタイルやフレームで、写真は含まれません。</p>
+          <p lang="ko">로그인은 선택이에요. 정리 기록과 저장한 스타일, 프레임만 백업되고 사진은 포함되지 않아요.</p>
         </li>
         <li>
-          <span class="qs-n">02</span>
-          <span lang="zh-Hant" class="qs-t">連拍裡最美的，自動挑好</span>
-          <span lang="zh-Hans" class="qs-t">连拍里最美的，自动挑好</span>
-          <span lang="en" class="qs-t">The best of each burst, picked for you</span>
-          <span lang="ja" class="qs-t">連写のベストを、自動で選択</span>
-          <span lang="ko" class="qs-t">연사 중 베스트를 자동으로 골라요</span>
-          <span lang="zh-Hant" class="qs-d">相像的排成一組，其餘自動淘汰，不必一張張比。</span>
-          <span lang="zh-Hans" class="qs-d">相像的排成一组，其余自动淘汰，不必一张张比。</span>
-          <span lang="en" class="qs-d">Look-alikes grouped, the rest queued to go — no side-by-side squinting.</span>
-          <span lang="ja" class="qs-d">似ている写真をひとまとめにし、残りは自動で削除予定へ。一枚ずつ見比べる必要はありません。</span>
-          <span lang="ko" class="qs-d">비슷한 사진끼리 묶고 나머지는 자동으로 삭제 예정으로 보내요. 한 장씩 비교할 필요가 없어요.</span>
+          <h3 lang="zh-Hant">需要連網的事，也不送出照片</h3>
+          <h3 lang="zh-Hans">需要联网的事，也不发送照片</h3>
+          <h3 lang="en">Going online never sends your photos</h3>
+          <h3 lang="ja">通信するときも、写真は送りません</h3>
+          <h3 lang="ko">인터넷에 연결할 때도 사진은 보내지 않아요</h3>
+          <p lang="zh-Hant">AI 模型、色彩靈感與剪輯素材要從網路下載，這些連線都不會帶上你的照片。</p>
+          <p lang="zh-Hans">AI 模型、色彩灵感与剪辑素材要从网络下载，这些连接都不会带上你的照片。</p>
+          <p lang="en">AI models, Inspiration looks and video assets are downloaded from the web. None of them send your photos.</p>
+          <p lang="ja">AI モデル、お手本の写真、動画の素材はネットからダウンロードします。どの通信でも、写真が送られることはありません。</p>
+          <p lang="ko">AI 모델, 색감 예시, 동영상 소재는 인터넷에서 내려받아요. 어떤 연결로도 사진은 전송되지 않아요.</p>
         </li>
         <li>
-          <span class="qs-n">03</span>
-          <span lang="zh-Hant" class="qs-t">照片、影片都能瘦身</span>
-          <span lang="zh-Hans" class="qs-t">照片、视频都能瘦身</span>
-          <span lang="en" class="qs-t">Photos and videos, slimmed down</span>
-          <span lang="ja" class="qs-t">写真も動画も、すっきり軽く</span>
-          <span lang="ko" class="qs-t">사진도 동영상도 가볍게</span>
-          <span lang="zh-Hant" class="qs-d">每一張都還在、都能看，只是不再佔著你的手機。</span>
-          <span lang="zh-Hans" class="qs-d">每一张都还在、都能看，只是不再占着你的手机。</span>
-          <span lang="en" class="qs-d">Everything stays and still opens — it just stops hogging your phone.</span>
-          <span lang="ja" class="qs-d">どれもそのまま残り、そのまま見られます。スマホの容量を圧迫しなくなるだけです。</span>
-          <span lang="ko" class="qs-d">모두 그대로 남고 그대로 볼 수 있어요. 휴대폰 용량만 덜 차지할 뿐이에요.</span>
+          <h3 lang="zh-Hant">只看臉在哪裡，不認是誰</h3>
+          <h3 lang="zh-Hans">只看脸在哪里，不认是谁</h3>
+          <h3 lang="en">Finds faces, never identifies them</h3>
+          <h3 lang="ja">顔の位置だけを見て、誰かは調べない</h3>
+          <h3 lang="ko">얼굴의 위치만 찾고, 누구인지는 몰라요</h3>
+          <p lang="zh-Hant">挑最好的一張、美顏與打馬賽克會用到臉部偵測，不會辨識那是誰。</p>
+          <p lang="zh-Hans">挑最好的一张、美颜与打马赛克会用到人脸检测，不会识别那是谁。</p>
+          <p lang="en">Face detection helps pick the best shot, apply Beauty and add mosaics. It never works out who someone is.</p>
+          <p lang="ja">ベストの一枚選び、美顔、モザイクで顔検出を使いますが、誰なのかを識別することはありません。</p>
+          <p lang="ko">베스트 사진 고르기, 뷰티, 모자이크에 얼굴 감지를 쓰지만 누구인지 식별하지는 않아요.</p>
         </li>
       </ul>
-      <p lang="zh-Hant" class="qs-foot">全部在你的手機上完成，照片不離開裝置。往下看每一項在 App 裡的樣子。</p>
-      <p lang="zh-Hans" class="qs-foot">全部在你的手机上完成，照片不离开设备。往下看每一项在 App 里的样子。</p>
-      <p lang="en" class="qs-foot">All on your phone; photos never leave the device. Scroll down to see each one in the app.</p>
-      <p lang="ja" class="qs-foot">すべてスマホの中で完結し、写真が端末の外に出ることはありません。それぞれの画面は、この下でご覧いただけます。</p>
-      <p lang="ko" class="qs-foot">모든 과정이 휴대폰 안에서 끝나고, 사진은 기기 밖으로 나가지 않아요. 아래에서 앱 화면을 하나씩 살펴보세요.</p>
     </div>
   </section>
 
-  <!-- ═══ 整理（含歸檔）═══ -->
-  <section class="feat feat--blush">
-    <div class="wrap feat-grid">
-      <div class="feat-copy">
-          <div lang="zh-Hant" class="kicker">整理</div>
-          <div lang="zh-Hans" class="kicker">整理</div>
-          <div lang="en" class="kicker">ORGANISE</div>
-          <div lang="ja" class="kicker">整理</div>
-          <div lang="ko" class="kicker">정리</div>
-
-          <h2 lang="zh-Hant">滑一下，<br>就整理好一張</h2>
-          <h2 lang="zh-Hans">划一下，<br>就整理好一张</h2>
-          <h2 lang="en">One swipe,<br>one photo organised</h2>
-          <h2 lang="ja">スワイプ一回で、<br>一枚が片づく</h2>
-          <h2 lang="ko">한 번 밀면<br>한 장이 정리돼요</h2>
-
-          <p lang="zh-Hant">左滑留下、下滑先放進<b>待刪除</b> —— 你確認之前，一張都不會真的刪。</p>
-          <p lang="zh-Hans">左滑留下、下滑先放进<b>待删除</b> —— 你确认之前，一张都不会真的删。</p>
-          <p lang="en">Swipe left to keep, down to <b>discard</b> — nothing is actually deleted until you confirm.</p>
-          <p lang="ja">左にスワイプで残す、下にスワイプでいったん<b>削除予定</b>へ。確認するまで、一枚も本当に削除されることはありません。</p>
-          <p lang="ko">왼쪽으로 밀면 남기고, 아래로 밀면 먼저 <b>삭제 예정</b>으로 가요. 확인하기 전까지는 한 장도 실제로 지워지지 않아요.</p>
-
-          <p lang="zh-Hant">看到想歸檔的？常用的相簿就排在拇指旁邊，<b>點一下就收進去</b>，卡片自動換下一張。想找別的相簿，點「更多」翻完整清單，也可以當場開一本新的。</p>
-          <p lang="zh-Hans">看到想归档的？常用的相册就排在拇指旁边，<b>点一下就收进去</b>，卡片自动换下一张。想找别的相册，点“更多”翻完整列表，也可以当场新建一本。</p>
-          <p lang="en">Spot one worth filing? Your go-to albums sit right by your thumb: <b>one tap files it</b> and the next card slides in. Need another album? Tap “More” for the full list, or create one on the spot.</p>
-          <p lang="ja">アルバムに入れたい一枚があれば、よく使うアルバムが親指のすぐそばに並んでいます。<b>タップするだけで追加</b>され、カードは次の一枚へ。ほかのアルバムは「その他」から一覧で選べて、その場で新しく作ることもできます。</p>
-          <p lang="ko">앨범에 넣고 싶은 사진이 있다면, 자주 쓰는 앨범이 엄지 바로 옆에 있어요. <b>한 번 누르면 바로 들어가고</b> 카드는 다음 장으로 넘어가요. 다른 앨범은 ‘더 보기’에서 전체 목록을 보고 고를 수 있고, 그 자리에서 새로 만들 수도 있어요.</p>
-        </div>
-      <div class="feat-stage">
-          <figure class="shot-card" style="--iw:151.19%;--ml:-25.59%;--mt:-3.04%;--mb:-20.49%">
-            <img lang="zh-Hant" src="/assets/shots/zh-Hant/02_review-800.webp" srcset="/assets/shots/zh-Hant/02_review-480.webp 480w, /assets/shots/zh-Hant/02_review-800.webp 800w, /assets/shots/zh-Hant/02_review-1200.webp 1200w" sizes="(max-width: 880px) calc(min(280px, 72vw) * 1.5119), calc(296px * 1.5119)" width="1200" height="1797" alt="整理畫面：左滑保留，點下方的相簿把照片收進去" loading="lazy" decoding="async">
-            <img lang="zh-Hans" src="/assets/shots/zh-Hans/02_review-800.webp" srcset="/assets/shots/zh-Hans/02_review-480.webp 480w, /assets/shots/zh-Hans/02_review-800.webp 800w, /assets/shots/zh-Hans/02_review-1200.webp 1200w" sizes="(max-width: 880px) calc(min(280px, 72vw) * 1.5119), calc(296px * 1.5119)" width="1200" height="1797" alt="整理界面：左滑保留，点下方的相册把照片收进去" loading="lazy" decoding="async">
-            <img lang="en" src="/assets/shots/en/02_review-800.webp" srcset="/assets/shots/en/02_review-480.webp 480w, /assets/shots/en/02_review-800.webp 800w, /assets/shots/en/02_review-1200.webp 1200w" sizes="(max-width: 880px) calc(min(280px, 72vw) * 1.5119), calc(296px * 1.5119)" width="1200" height="1797" alt="Organising: swipe left to keep, tap an album below to file the photo" loading="lazy" decoding="async">
-            <img lang="ja" src="/assets/shots/ja/02_review-800.webp" srcset="/assets/shots/ja/02_review-480.webp 480w, /assets/shots/ja/02_review-800.webp 800w, /assets/shots/ja/02_review-1200.webp 1200w" sizes="(max-width: 880px) calc(min(280px, 72vw) * 1.5119), calc(296px * 1.5119)" width="1200" height="1797" alt="整理画面：左にスワイプで残し、下のアルバムをタップして仕分け" loading="lazy" decoding="async">
-            <img lang="ko" src="/assets/shots/ko/02_review-800.webp" srcset="/assets/shots/ko/02_review-480.webp 480w, /assets/shots/ko/02_review-800.webp 800w, /assets/shots/ko/02_review-1200.webp 1200w" sizes="(max-width: 880px) calc(min(280px, 72vw) * 1.5119), calc(296px * 1.5119)" width="1200" height="1797" alt="정리 화면: 왼쪽으로 밀어 남기고, 아래 앨범을 눌러 분류" loading="lazy" decoding="async">
-          </figure>
-        </div>
-    </div>
-  </section>
-
-  <!-- ═══ 回憶 ═══ -->
-  <section class="feat feat--dark feat--flip">
-    <div class="wrap">
-      <div class="feat-shell">
-        <div class="feat-grid">
-          <div class="feat-copy">
-              <div lang="zh-Hant" class="kicker">回憶</div>
-              <div lang="zh-Hans" class="kicker">回忆</div>
-              <div lang="en" class="kicker">MEMORIES</div>
-              <div lang="ja" class="kicker">思い出</div>
-              <div lang="ko" class="kicker">추억</div>
-
-              <h2 lang="zh-Hant">留下的照片，<br>會自己回來找你</h2>
-              <h2 lang="zh-Hans">留下的照片，<br>会自己回来找你</h2>
-              <h2 lang="en">The photos you keep<br>come back to find you</h2>
-              <h2 lang="ja">残した写真が、<br>また会いに来てくれる</h2>
-              <h2 lang="ko">남긴 사진이<br>먼저 찾아와요</h2>
-
-              <p lang="zh-Hant">三年前的今天拍了什麼，自動翻給你看 —— 影片會直接播起來。像滑短影音一樣一則接一則，<b>滑過即整理</b>，回味的同時，相簿也慢慢變乾淨。</p>
-              <p lang="zh-Hans">三年前的今天拍了什么，自动翻给你看 —— 视频会直接播放。像刷短视频一样一条接一条，<b>刷过即整理</b>，回味的同时，相册也慢慢变干净。</p>
-              <p lang="en">What this day looked like years ago, resurfaced on its own — videos start playing right away. Flick through like shorts; <b>every flick counts as organising</b>, so your library tidies itself while you reminisce.</p>
-              <p lang="ja">3年前の今日に撮ったものが、自動で目の前に戻ってきます。動画はそのまま再生されます。ショート動画のように次々とスワイプでき、<b>見るだけで整理が進みます</b>。思い出にひたっているあいだに、ライブラリも少しずつすっきりしていきます。</p>
-              <p lang="ko">3년 전 오늘 찍은 사진이 알아서 눈앞에 돌아와요. 동영상은 바로 재생되고요. 숏폼처럼 한 편씩 넘기다 보면 <b>보는 것만으로 정리가 돼요</b>. 추억에 잠겨 있는 동안 보관함도 조금씩 가벼워져요.</p>
-            </div>
-          <div class="feat-stage">
-              <figure class="shot-card" style="--iw:123.55%;--ml:-11.82%;--mt:-3.04%;--mb:-20.49%">
-                <img lang="zh-Hant" src="/assets/shots/zh-Hant/05_memory-800.webp" srcset="/assets/shots/zh-Hant/05_memory-480.webp 480w, /assets/shots/zh-Hant/05_memory-800.webp 800w, /assets/shots/zh-Hant/05_memory-1200.webp 1200w" sizes="(max-width: 880px) calc(min(280px, 72vw) * 1.2355), calc(296px * 1.2355)" width="1200" height="2199" alt="回憶畫面：回到 3 年前的一段影片，往上滑看下一段" loading="lazy" decoding="async">
-                <img lang="zh-Hans" src="/assets/shots/zh-Hans/05_memory-800.webp" srcset="/assets/shots/zh-Hans/05_memory-480.webp 480w, /assets/shots/zh-Hans/05_memory-800.webp 800w, /assets/shots/zh-Hans/05_memory-1200.webp 1200w" sizes="(max-width: 880px) calc(min(280px, 72vw) * 1.2355), calc(296px * 1.2355)" width="1200" height="2199" alt="回忆界面：回到 3 年前的一段视频，往上滑看下一段" loading="lazy" decoding="async">
-                <img lang="en" src="/assets/shots/en/05_memory-800.webp" srcset="/assets/shots/en/05_memory-480.webp 480w, /assets/shots/en/05_memory-800.webp 800w, /assets/shots/en/05_memory-1200.webp 1200w" sizes="(max-width: 880px) calc(min(280px, 72vw) * 1.2355), calc(296px * 1.2355)" width="1200" height="2199" alt="Memories: a video from 3 years ago; swipe up for the next one" loading="lazy" decoding="async">
-                <img lang="ja" src="/assets/shots/ja/05_memory-800.webp" srcset="/assets/shots/ja/05_memory-480.webp 480w, /assets/shots/ja/05_memory-800.webp 800w, /assets/shots/ja/05_memory-1200.webp 1200w" sizes="(max-width: 880px) calc(min(280px, 72vw) * 1.2355), calc(296px * 1.2355)" width="1200" height="2199" alt="思い出画面：3年前の動画。上にスワイプで次へ" loading="lazy" decoding="async">
-                <img lang="ko" src="/assets/shots/ko/05_memory-800.webp" srcset="/assets/shots/ko/05_memory-480.webp 480w, /assets/shots/ko/05_memory-800.webp 800w, /assets/shots/ko/05_memory-1200.webp 1200w" sizes="(max-width: 880px) calc(min(280px, 72vw) * 1.2355), calc(296px * 1.2355)" width="1200" height="2199" alt="추억 화면: 3년 전 동영상, 위로 밀면 다음 추억" loading="lazy" decoding="async">
-              </figure>
-            </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══ 相似照片 ═══ -->
-  <section class="feat feat--blue">
-    <div class="wrap feat-grid">
-      <div class="feat-copy">
-          <div lang="zh-Hant" class="kicker">相似照片</div>
-          <div lang="zh-Hans" class="kicker">相似照片</div>
-          <div lang="en" class="kicker">SIMILAR PHOTOS</div>
-          <div lang="ja" class="kicker">似ている写真</div>
-          <div lang="ko" class="kicker">비슷한 사진</div>
-
-          <h2 lang="zh-Hant">連拍裡最美的那張，<br>幫你挑好了</h2>
-          <h2 lang="zh-Hans">连拍里最美的那张，<br>帮你挑好了</h2>
-          <h2 lang="en">The best of every burst,<br>already picked</h2>
-          <h2 lang="ja">連写のいちばんの一枚を、<br>選んでおきました</h2>
-          <h2 lang="ko">연사 중 가장 잘 나온 한 장,<br>미리 골라 뒀어요</h2>
-
-          <p lang="zh-Hant">相像的自動排成一組，日期、大小標得清清楚楚。點想留的就好，<b>其餘自動淘汰</b> —— 「這張到底刪不刪」的糾結，到今天為止。</p>
-          <p lang="zh-Hans">相像的自动排成一组，日期、大小标得清清楚楚。点想留的就好，<b>其余自动淘汰</b> —— “这张到底删不删”的纠结，到今天为止。</p>
-          <p lang="en">Lookalikes line up in groups, dates and sizes laid bare. Tap what stays; <b>the rest clears itself</b>. The photo-by-photo agonising ends today.</p>
-          <p lang="ja">似ている写真は自動でグループにまとまり、日付もサイズもひと目でわかります。残したい写真をタップするだけで、<b>残りは自動で削除予定に</b>。「これ、消す？残す？」と悩む日々は今日で終わりです。</p>
-          <p lang="ko">비슷한 사진은 자동으로 한 묶음이 되고, 날짜와 용량이 한눈에 보여요. 남길 사진만 누르면 <b>나머지는 알아서 삭제 예정으로</b> 가요. ‘이거 지울까 말까’ 하는 고민은 오늘로 끝이에요.</p>
-        </div>
-      <div class="feat-stage">
-          <figure class="shot-card shot-card--panel" style="--iw:118.17%;--ml:-8.49%;--mt:-15.71%;--mb:-13.93%">
-            <img lang="zh-Hant" src="/assets/shots/zh-Hant/03_similar-800.webp" srcset="/assets/shots/zh-Hant/03_similar-480.webp 480w, /assets/shots/zh-Hant/03_similar-800.webp 800w, /assets/shots/zh-Hant/03_similar-1200.webp 1200w" sizes="(max-width: 880px) calc(min(312px, 82vw) * 1.1817), calc(332px * 1.1817)" width="1200" height="1753" alt="相似照片：連拍與重拍排成一組，標好日期與大小" loading="lazy" decoding="async">
-            <img lang="zh-Hans" src="/assets/shots/zh-Hans/03_similar-800.webp" srcset="/assets/shots/zh-Hans/03_similar-480.webp 480w, /assets/shots/zh-Hans/03_similar-800.webp 800w, /assets/shots/zh-Hans/03_similar-1200.webp 1200w" sizes="(max-width: 880px) calc(min(312px, 82vw) * 1.1817), calc(332px * 1.1817)" width="1200" height="1753" alt="相似照片：连拍与重拍排成一组，标好日期与大小" loading="lazy" decoding="async">
-            <img lang="en" src="/assets/shots/en/03_similar-800.webp" srcset="/assets/shots/en/03_similar-480.webp 480w, /assets/shots/en/03_similar-800.webp 800w, /assets/shots/en/03_similar-1200.webp 1200w" sizes="(max-width: 880px) calc(min(312px, 82vw) * 1.1817), calc(332px * 1.1817)" width="1200" height="1753" alt="Similar photos: bursts and retakes grouped, with dates and sizes" loading="lazy" decoding="async">
-            <img lang="ja" src="/assets/shots/ja/03_similar-800.webp" srcset="/assets/shots/ja/03_similar-480.webp 480w, /assets/shots/ja/03_similar-800.webp 800w, /assets/shots/ja/03_similar-1200.webp 1200w" sizes="(max-width: 880px) calc(min(312px, 82vw) * 1.1817), calc(332px * 1.1817)" width="1200" height="1753" alt="似ている写真：連写や撮り直しをグループにまとめ、日付とサイズを表示" loading="lazy" decoding="async">
-            <img lang="ko" src="/assets/shots/ko/03_similar-800.webp" srcset="/assets/shots/ko/03_similar-480.webp 480w, /assets/shots/ko/03_similar-800.webp 800w, /assets/shots/ko/03_similar-1200.webp 1200w" sizes="(max-width: 880px) calc(min(312px, 82vw) * 1.1817), calc(332px * 1.1817)" width="1200" height="1753" alt="비슷한 사진: 연사와 다시 찍은 사진을 묶고 날짜와 용량을 표시" loading="lazy" decoding="async">
-          </figure>
-        </div>
-    </div>
-  </section>
-
-  <!-- ═══ 照片與影片壓縮 ═══ -->
-  <section class="feat feat--emerald feat--flip">
-    <div class="wrap feat-grid">
-      <div class="feat-copy">
-          <div lang="zh-Hant" class="kicker">照片與影片壓縮</div>
-          <div lang="zh-Hans" class="kicker">照片与视频压缩</div>
-          <div lang="en" class="kicker">PHOTO &amp; VIDEO COMPRESSION</div>
-          <div lang="ja" class="kicker">写真と動画の圧縮</div>
-          <div lang="ko" class="kicker">사진·동영상 압축</div>
-
-          <h2 lang="zh-Hant">照片、影片，<br>都能瘦身</h2>
-          <h2 lang="zh-Hans">照片、视频，<br>都能瘦身</h2>
-          <h2 lang="en">Photos and videos,<br>slimmed down</h2>
-          <h2 lang="ja">写真も動画も、<br>すっきり軽く</h2>
-          <h2 lang="ko">사진도 동영상도<br>가볍게</h2>
-
-          <p lang="zh-Hant">影片最吃空間，也最容易瘦下來。像畫面裡這樣，10 張照片加上 2 部影片，<b>一次就省下 823.9 MB</b>。畫質與空間兼顧，每一張都還在、都能看，只是不再佔著你的手機。開始之前，就先告訴你能省多少。</p>
-          <p lang="zh-Hans">视频最占空间，也最容易瘦下来。像画面里这样，10 张照片加上 2 部视频，<b>一次就省下 823.9 MB</b>。画质与空间兼顾，每一张都还在、都能看，只是不再占着你的手机。开始之前，就先告诉你能省多少。</p>
-          <p lang="en">Videos eat the most space, and shed it the fastest. Here, 10 photos and 2 videos free up <b>823.9 MB in one go</b>. Quality and space stay in balance: everything is still there and still opens, it just stops hogging your phone. You see the savings before you start.</p>
-          <p lang="ja">いちばん容量を使うのは動画で、いちばん軽くしやすいのも動画です。画面の例では、写真 10 枚と動画 2 本で<b>一度に 823.9 MB を節約</b>。画質と容量をバランスよく保ち、どれもそのまま残って、そのまま見られます。始める前に、どれだけ空くかを先にお知らせします。</p>
-          <p lang="ko">용량을 가장 많이 차지하는 건 동영상이고, 가장 쉽게 줄어드는 것도 동영상이에요. 화면 속 예시에서는 사진 10장과 동영상 2개로 <b>한 번에 823.9 MB를 확보</b>했어요. 화질과 용량의 균형을 지키면서, 모두 그대로 남고 그대로 볼 수 있어요. 시작하기 전에 얼마나 줄일 수 있는지 먼저 알려 드려요.</p>
-        </div>
-      <div class="feat-stage">
-          <figure class="shot-card" style="--iw:123.55%;--ml:-11.82%;--mt:-3.04%;--mb:-20.49%">
-            <img lang="zh-Hant" src="/assets/shots/zh-Hant/06_compress-800.webp" srcset="/assets/shots/zh-Hant/06_compress-480.webp 480w, /assets/shots/zh-Hant/06_compress-800.webp 800w, /assets/shots/zh-Hant/06_compress-1200.webp 1200w" sizes="(max-width: 880px) calc(min(280px, 72vw) * 1.2355), calc(296px * 1.2355)" width="1200" height="2199" alt="壓縮完成：10 張照片、2 部影片，省下 823.9 MB" loading="lazy" decoding="async">
-            <img lang="zh-Hans" src="/assets/shots/zh-Hans/06_compress-800.webp" srcset="/assets/shots/zh-Hans/06_compress-480.webp 480w, /assets/shots/zh-Hans/06_compress-800.webp 800w, /assets/shots/zh-Hans/06_compress-1200.webp 1200w" sizes="(max-width: 880px) calc(min(280px, 72vw) * 1.2355), calc(296px * 1.2355)" width="1200" height="2199" alt="压缩完成：10 张照片、2 部视频，省下 823.9 MB" loading="lazy" decoding="async">
-            <img lang="en" src="/assets/shots/en/06_compress-800.webp" srcset="/assets/shots/en/06_compress-480.webp 480w, /assets/shots/en/06_compress-800.webp 800w, /assets/shots/en/06_compress-1200.webp 1200w" sizes="(max-width: 880px) calc(min(280px, 72vw) * 1.2355), calc(296px * 1.2355)" width="1200" height="2199" alt="Compression done: 10 photos and 2 videos, 823.9 MB saved" loading="lazy" decoding="async">
-            <img lang="ja" src="/assets/shots/ja/06_compress-800.webp" srcset="/assets/shots/ja/06_compress-480.webp 480w, /assets/shots/ja/06_compress-800.webp 800w, /assets/shots/ja/06_compress-1200.webp 1200w" sizes="(max-width: 880px) calc(min(280px, 72vw) * 1.2355), calc(296px * 1.2355)" width="1200" height="2199" alt="圧縮完了：写真 10 枚と動画 2 本で 823.9 MB を節約" loading="lazy" decoding="async">
-            <img lang="ko" src="/assets/shots/ko/06_compress-800.webp" srcset="/assets/shots/ko/06_compress-480.webp 480w, /assets/shots/ko/06_compress-800.webp 800w, /assets/shots/ko/06_compress-1200.webp 1200w" sizes="(max-width: 880px) calc(min(280px, 72vw) * 1.2355), calc(296px * 1.2355)" width="1200" height="2199" alt="압축 완료: 사진 10장과 동영상 2개로 823.9 MB 확보" loading="lazy" decoding="async">
-          </figure>
-        </div>
-    </div>
-  </section>
-
-  <!-- ═══ 圖庫 ═══ -->
-  <section class="feat feat--blush">
-    <div class="wrap feat-grid">
-      <div class="feat-copy">
-          <div lang="zh-Hant" class="kicker">圖庫</div>
-          <div lang="zh-Hans" class="kicker">图库</div>
-          <div lang="en" class="kicker">GALLERY</div>
-          <div lang="ja" class="kicker">ギャラリー</div>
-          <div lang="ko" class="kicker">갤러리</div>
-
-          <h2 lang="zh-Hant">哪些整理過、收進哪本相簿，<br>一眼就看得到</h2>
-          <h2 lang="zh-Hans">哪些整理过、收进哪本相册，<br>一眼就看得到</h2>
-          <h2 lang="en">What you organised, and where<br>it went — at a glance</h2>
-          <h2 lang="ja">整理したか、どのアルバムにあるか。<br>ひと目でわかります</h2>
-          <h2 lang="ko">정리했는지, 어느 앨범에 있는지<br>한눈에 보여요</h2>
-
-          <p lang="zh-Hant">手機內建的相簿只知道「這張照片存在」。拍簿的圖庫把你做過的每一個決定，直接留在那一格上。想找「上週整理過、收進旅行的那幾張」，不必一張一張點開回想。</p>
-          <p lang="zh-Hans">手机自带的相册只知道“这张照片存在”。拍簿的图库把你做过的每一个决定，直接留在那一格上。想找“上周整理过、收进旅行的那几张”，不必一张一张点开回想。</p>
-          <p lang="en">Your phone’s built-in photo app only knows that a photo exists. Pibook’s Gallery keeps every call you made right on the tile — so “the ones I organised last week and filed under Travel” takes a glance, not a hunt.</p>
-          <p lang="ja">スマホ標準の写真アプリにわかるのは、「この写真がある」ということだけです。Pibook のギャラリーは、これまでの判断を一枚一枚のサムネイルにそのまま残します。「先週整理して、旅行のアルバムに入れた写真」を探すときも、一枚ずつ開いて思い出す必要はありません。</p>
-          <p lang="ko">휴대폰 기본 사진 앱은 ‘이 사진이 있다’는 것만 알아요. Pibook 갤러리는 지금까지 내린 결정을 사진 한 칸 한 칸에 그대로 남겨 둬요. ‘지난주에 정리해서 여행 앨범에 넣은 사진’을 찾을 때도 하나씩 열어 볼 필요가 없어요.</p>
-
-          <ul class="mark-legend">
-            <li><span class="lg-dot lg-dot--keep"></span><span lang="zh-Hant">已保留</span><span lang="zh-Hans">已保留</span><span lang="en">Kept</span><span lang="ja">残した</span><span lang="ko">남김</span></li>
-            <li><span class="lg-dot lg-dot--drop"></span><span lang="zh-Hant">待刪除</span><span lang="zh-Hans">待删除</span><span lang="en">To delete</span><span lang="ja">削除予定</span><span lang="ko">삭제 예정</span></li>
-            <li><span class="lg-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 2.5h-17c-.83 0-1.5.67-1.5 1.5v2.4c0 .55.45 1 1 1h18c.55 0 1-.45 1-1V4c0-.83-.67-1.5-1.5-1.5Z"/><path d="M3.4 9.4v9.6c0 1.38 1.12 2.5 2.5 2.5h12.2c1.38 0 2.5-1.12 2.5-2.5V9.4H3.4Z"/></svg>1</span><span lang="zh-Hant">已收進 1 本相簿</span><span lang="zh-Hans">已收进 1 本相册</span><span lang="en">In 1 album</span><span lang="ja">アルバム 1 冊に追加済み</span><span lang="ko">앨범 1개에 추가됨</span></li>
-          </ul>
-        </div>
-      <div class="feat-stage">
-          <figure class="shot-card" style="--iw:123.55%;--ml:-11.82%;--mt:-3.04%;--mb:-20.49%">
-            <img lang="zh-Hant" src="/assets/shots/zh-Hant/04_gallery-800.webp" srcset="/assets/shots/zh-Hant/04_gallery-480.webp 480w, /assets/shots/zh-Hant/04_gallery-800.webp 800w, /assets/shots/zh-Hant/04_gallery-1200.webp 1200w" sizes="(max-width: 880px) calc(min(280px, 72vw) * 1.2355), calc(296px * 1.2355)" width="1200" height="2199" alt="圖庫：左上角的點是整理狀態，右上角的數字是收進幾本相簿" loading="lazy" decoding="async">
-            <img lang="zh-Hans" src="/assets/shots/zh-Hans/04_gallery-800.webp" srcset="/assets/shots/zh-Hans/04_gallery-480.webp 480w, /assets/shots/zh-Hans/04_gallery-800.webp 800w, /assets/shots/zh-Hans/04_gallery-1200.webp 1200w" sizes="(max-width: 880px) calc(min(280px, 72vw) * 1.2355), calc(296px * 1.2355)" width="1200" height="2199" alt="图库：左上角的点是整理状态，右上角的数字是收进几本相册" loading="lazy" decoding="async">
-            <img lang="en" src="/assets/shots/en/04_gallery-800.webp" srcset="/assets/shots/en/04_gallery-480.webp 480w, /assets/shots/en/04_gallery-800.webp 800w, /assets/shots/en/04_gallery-1200.webp 1200w" sizes="(max-width: 880px) calc(min(280px, 72vw) * 1.2355), calc(296px * 1.2355)" width="1200" height="2199" alt="Gallery: the top-left dot shows it is organised, the top-right number how many albums it is in" loading="lazy" decoding="async">
-            <img lang="ja" src="/assets/shots/ja/04_gallery-800.webp" srcset="/assets/shots/ja/04_gallery-480.webp 480w, /assets/shots/ja/04_gallery-800.webp 800w, /assets/shots/ja/04_gallery-1200.webp 1200w" sizes="(max-width: 880px) calc(min(280px, 72vw) * 1.2355), calc(296px * 1.2355)" width="1200" height="2199" alt="ギャラリー：左上の点は整理済みのしるし、右上の数字は入っているアルバム数" loading="lazy" decoding="async">
-            <img lang="ko" src="/assets/shots/ko/04_gallery-800.webp" srcset="/assets/shots/ko/04_gallery-480.webp 480w, /assets/shots/ko/04_gallery-800.webp 800w, /assets/shots/ko/04_gallery-1200.webp 1200w" sizes="(max-width: 880px) calc(min(280px, 72vw) * 1.2355), calc(296px * 1.2355)" width="1200" height="2199" alt="갤러리: 왼쪽 위 점은 정리 상태, 오른쪽 위 숫자는 앨범 수" loading="lazy" decoding="async">
-          </figure>
-        </div>
-    </div>
-  </section>
-
-  <!-- ═══ 隱私承諾 ═══ -->
-  <section class="promise2">
-    <div class="wrap promise2-grid">
+  <!-- ══ 常見問題 ══ -->
+  <section class="band fq" id="faq">
+    <div class="w fq-grid">
       <div>
-        <div lang="zh-Hant" class="kicker">隱私</div>
-        <div lang="zh-Hans" class="kicker">隐私</div>
-        <div lang="en" class="kicker">PRIVACY</div>
-        <div lang="ja" class="kicker">プライバシー</div>
-        <div lang="ko" class="kicker">개인정보</div>
-        <blockquote lang="zh-Hant">我們的伺服器上，沒有你的任何一張照片。</blockquote>
-        <blockquote lang="zh-Hans">我们的服务器上，没有你的任何一张照片。</blockquote>
-        <blockquote lang="en">There is not a single photo of yours on our servers.</blockquote>
-        <blockquote lang="ja">私たちのサーバーには、写真が一枚もありません。</blockquote>
-        <blockquote lang="ko">저희 서버에는 사진이 단 한 장도 없어요.</blockquote>
-        <p lang="zh-Hant">相似比對、臉部偵測與品質評分全部在裝置上完成。臉部偵測只判斷清不清楚，不辨識是誰、不建立任何身分資料。若你選擇登入並開啟雲端備份，我們保存的只是「整理進度」—— 一份無法還原成影像的單向指紋。完整說明請見<a href="/privacy/">隱私權政策</a>。</p>
-        <p lang="zh-Hans">相似比对、人脸检测与质量评分全部在设备上完成。人脸检测只判断清不清楚，不识别是谁、不建立任何身份资料。如果你选择登录并开启云端备份，我们保存的只是“整理进度” —— 一份无法还原成图像的单向指纹。完整说明请见<a href="/privacy/">隐私权政策</a>。</p>
-        <p lang="en">Grouping, face detection and scoring all run on your device. Face detection only judges sharpness — never identity. If you sign in and enable cloud backup, we store only your <em>progress</em>: one-way fingerprints no image can be rebuilt from. Full details in the <a href="/privacy/">Privacy Policy</a>.</p>
-        <p lang="ja">類似判定、顔検出、品質評価はすべて端末の中で行います。顔検出が判断するのは写りが鮮明かどうかだけで、誰なのかを識別したり、個人を特定するデータを作ったりすることはありません。サインインしてバックアップをオンにした場合も、保存するのは「整理の進み具合」だけです。画像に復元できない一方向の指紋として保存します。詳しくは<a href="/privacy/">プライバシーポリシー</a>をご覧ください。</p>
-        <p lang="ko">비슷한 사진 판별, 얼굴 감지, 품질 평가는 모두 기기 안에서 이루어져요. 얼굴 감지는 선명한지만 판단할 뿐, 누구인지 알아보거나 신원 정보를 만들지 않아요. 로그인해서 백업을 켜더라도 저희가 보관하는 건 ‘정리 진행 상황’뿐이에요. 이미지로 되돌릴 수 없는 단방향 지문 형태로요. 자세한 내용은 <a href="/privacy/">개인정보 처리방침</a>에서 확인해 주세요.</p>
+        <h2 lang="zh-Hant">常見問題</h2>
+        <h2 lang="zh-Hans">常见问题</h2>
+        <h2 lang="en">Questions</h2>
+        <h2 lang="ja">よくある質問</h2>
+        <h2 lang="ko">자주 묻는 질문</h2>
+        <a class="more" href="/support/"><span lang="zh-Hant">其他問題，到支援頁看看</span>
+<span lang="zh-Hans">其他问题，到支持页看看</span>
+<span lang="en">More answers in Support</span>
+<span lang="ja">そのほかの質問はサポートへ</span>
+<span lang="ko">다른 질문은 지원 페이지에서</span></a>
       </div>
-      <figure class="shot-card shot-card--privacy" style="--iw:101.96%;--ml:-0.98%;--mt:-7.16%;--mb:-5.82%">
-        <img lang="zh-Hant" src="/assets/shots/zh-Hant/07_privacy-800.webp" srcset="/assets/shots/zh-Hant/07_privacy-480.webp 480w, /assets/shots/zh-Hant/07_privacy-800.webp 800w, /assets/shots/zh-Hant/07_privacy-1200.webp 1200w" sizes="(max-width: 880px) calc(min(240px, 64vw) * 1.0196), calc(240px * 1.0196)" width="1200" height="1664" alt="隱私：伺服器上沒有你的任何照片、臉部偵測不建立身分資料、不登入也能完整使用" loading="lazy" decoding="async">
-        <img lang="zh-Hans" src="/assets/shots/zh-Hans/07_privacy-800.webp" srcset="/assets/shots/zh-Hans/07_privacy-480.webp 480w, /assets/shots/zh-Hans/07_privacy-800.webp 800w, /assets/shots/zh-Hans/07_privacy-1200.webp 1200w" sizes="(max-width: 880px) calc(min(240px, 64vw) * 1.0196), calc(240px * 1.0196)" width="1200" height="1664" alt="隐私：服务器上没有你的任何照片、人脸检测不建立身份资料、不登录也能完整使用" loading="lazy" decoding="async">
-        <img lang="en" src="/assets/shots/en/07_privacy-800.webp" srcset="/assets/shots/en/07_privacy-480.webp 480w, /assets/shots/en/07_privacy-800.webp 800w, /assets/shots/en/07_privacy-1200.webp 1200w" sizes="(max-width: 880px) calc(min(240px, 64vw) * 1.0196), calc(240px * 1.0196)" width="1200" height="1664" alt="Privacy: none of your photos on our servers, face detection builds no identity, works fully without signing in" loading="lazy" decoding="async">
-        <img lang="ja" src="/assets/shots/ja/07_privacy-800.webp" srcset="/assets/shots/ja/07_privacy-480.webp 480w, /assets/shots/ja/07_privacy-800.webp 800w, /assets/shots/ja/07_privacy-1200.webp 1200w" sizes="(max-width: 880px) calc(min(240px, 64vw) * 1.0196), calc(240px * 1.0196)" width="1200" height="1664" alt="プライバシー：サーバーに写真は一枚もなし、顔検出で個人を特定しない、ログインなしですべて使える" loading="lazy" decoding="async">
-        <img lang="ko" src="/assets/shots/ko/07_privacy-800.webp" srcset="/assets/shots/ko/07_privacy-480.webp 480w, /assets/shots/ko/07_privacy-800.webp 800w, /assets/shots/ko/07_privacy-1200.webp 1200w" sizes="(max-width: 880px) calc(min(240px, 64vw) * 1.0196), calc(240px * 1.0196)" width="1200" height="1664" alt="개인정보: 서버에 사진을 저장하지 않음, 얼굴 감지로 신원을 만들지 않음, 로그인 없이 모든 기능 사용" loading="lazy" decoding="async">
-      </figure>
+      <div class="fq-list">
+        <details>
+          <summary><span lang="zh-Hant">拍簿要付費嗎？</span>
+<span lang="zh-Hans">拍簿要付费吗？</span>
+<span lang="en">Is Pibook free?</span>
+<span lang="ja">Pibook は無料ですか？</span>
+<span lang="ko">Pibook은 무료인가요?</span></summary>
+          <p lang="zh-Hant">下載免費，搜尋、修圖、剪輯與回憶不必付費就能用。整理、相似照片與壓縮在免費版每天有固定的額度，Premium 沒有這個限制，也多了主題色與更多相簿圖示。</p>
+          <p lang="zh-Hans">下载免费，搜索、修图、剪辑与回忆不必付费就能用。整理、相似照片与压缩在免费版每天有固定的额度，Premium 没有这个限制，也多了主题色与更多相册图标。</p>
+          <p lang="en">It's free to download, and search, photo editing, video editing and Memories work without paying. Organising, similar photos and compression have a daily allowance on the free plan. Premium removes it and adds colour themes and more album icons.</p>
+          <p lang="ja">ダウンロードは無料で、検索、写真と動画の編集、思い出は無料のまま使えます。整理、似ている写真、圧縮は、無料版では1日に使える量が決まっています。Premium ならこの上限がなくなり、テーマカラーやアルバムのアイコンも増えます。</p>
+          <p lang="ko">다운로드는 무료이고, 검색, 사진과 동영상 편집, 추억은 무료로 쓸 수 있어요. 정리, 비슷한 사진, 압축은 무료 버전에서 하루 사용량이 정해져 있어요. Premium은 이 제한이 없고, 테마 색상과 앨범 아이콘도 더 많아요.</p>
+        </details>
+        <details>
+          <summary><span lang="zh-Hant">不小心刪掉的照片，救得回來嗎？</span>
+<span lang="zh-Hans">不小心删掉的照片，救得回来吗？</span>
+<span lang="en">Can I get back a photo I deleted by mistake?</span>
+<span lang="ja">うっかり削除した写真は戻せますか？</span>
+<span lang="ko">실수로 지운 사진을 되살릴 수 있나요?</span></summary>
+          <p lang="zh-Hant">丟掉的照片會先放在待刪除，確認之前隨時能復原。確認刪除之後，系統通常還會保留 30 天：iPhone 到「照片」App 的「最近刪除」找回，Android 11 以上可以直接在拍簿的「個人」→「進階與重設」→「最近刪除」還原。</p>
+          <p lang="zh-Hans">丢掉的照片会先放在待删除，确认之前随时能恢复。确认删除之后，系统通常还会保留 30 天：iPhone 到「照片」App 的「最近删除」找回，Android 11 以上可以直接在拍簿的「个人」→「进阶与重设」→「最近删除」恢复。</p>
+          <p lang="en">Discarded photos wait in Pending deletion, and you can restore them any time before you confirm. After that, your phone usually keeps them for 30 days. On iPhone, look in Recently Deleted in the Photos app. On Android 11 or later, restore them in Pibook under Profile, Advanced &amp; reset, Recently deleted.</p>
+          <p lang="ja">削除予定の写真は、確認する前ならいつでも戻せます。削除を確認したあとも、通常は30日間、端末に残っています。iPhone は「写真」アプリの「最近削除した項目」から、Android 11 以降は Pibook の「マイページ」→「詳細とリセット」→「最近削除した項目」から戻せます。</p>
+          <p lang="ko">삭제 예정 사진은 확인하기 전까지 언제든 되돌릴 수 있어요. 삭제를 확인한 뒤에도 보통 30일 동안 기기에 남아 있어요. iPhone은 ‘사진’ 앱의 ‘최근 삭제된 항목’에서, Android 11 이상은 Pibook의 ‘프로필’ → ‘고급 설정과 초기화’ → ‘최근 삭제된 항목’에서 복원할 수 있어요.</p>
+        </details>
+        <details>
+          <summary><span lang="zh-Hant">第一次搜尋，為什麼要等一下？</span>
+<span lang="zh-Hans">第一次搜索，为什么要等一下？</span>
+<span lang="en">Why does the first search take a moment?</span>
+<span lang="ja">初めての検索に時間がかかるのはなぜですか？</span>
+<span lang="ko">첫 검색은 왜 시간이 걸리나요?</span></summary>
+          <p lang="zh-Hant">拍簿要先在手機上認識你的照片，照片越多，需要的時間越久。過程中就能開始找，結果會陸續補上。</p>
+          <p lang="zh-Hans">拍簿要先在手机上认识你的照片，照片越多，需要的时间越久。过程中就能开始找，结果会陆续补上。</p>
+          <p lang="en">Pibook first gets to know your photos on your phone, and a larger library takes longer. You can search while it works, and more results appear as it goes.</p>
+          <p lang="ja">最初に、端末の中で写真を分析するためです。枚数が多いほど時間がかかりますが、途中でも検索でき、結果は順次追加されます。</p>
+          <p lang="ko">먼저 휴대폰 안에서 사진을 분석하기 때문이에요. 사진이 많을수록 오래 걸리지만, 그동안에도 검색할 수 있고 결과가 차례로 추가돼요.</p>
+        </details>
+        <details>
+          <summary><span lang="zh-Hant">換手機之後，要重新整理嗎？</span>
+<span lang="zh-Hans">换手机之后，要重新整理吗？</span>
+<span lang="en">Do I have to start over on a new phone?</span>
+<span lang="ja">スマホを替えたら、整理はやり直しですか？</span>
+<span lang="ko">휴대폰을 바꾸면 다시 정리해야 하나요?</span></summary>
+          <p lang="zh-Hant">不用。在舊手機登入拍簿，整理紀錄就會備份，新手機登入同一個帳號就能接著整理。照片本身請用你平常的方式搬過去，拍簿不會保存你的照片。</p>
+          <p lang="zh-Hans">不用。在旧手机登录拍簿，整理记录就会备份，新手机登录同一个账号就能接着整理。照片本身请用你平常的方式搬过去，拍簿不会保存你的照片。</p>
+          <p lang="en">No. Sign in on your old phone to back up your organising record, then sign in with the same account on the new one and carry on. Move the photos themselves the way you usually do, because Pibook doesn't store them.</p>
+          <p lang="ja">いいえ。今のスマホでログインしておくと整理の記録がバックアップされ、新しいスマホで同じアカウントにログインすれば続きから始められます。写真そのものは Pibook には保存されないため、いつもの方法で移してください。</p>
+          <p lang="ko">아니요. 쓰던 휴대폰에서 로그인하면 정리 기록이 백업되고, 새 휴대폰에서 같은 계정으로 로그인하면 이어서 할 수 있어요. 사진은 Pibook에 저장되지 않으니 평소 쓰던 방법으로 옮겨 주세요.</p>
+        </details>
+        <details>
+          <summary><span lang="zh-Hant">支援哪些手機？</span>
+<span lang="zh-Hans">支持哪些手机？</span>
+<span lang="en">Which phones does it work on?</span>
+<span lang="ja">対応しているスマホは？</span>
+<span lang="ko">어떤 휴대폰에서 쓸 수 있나요?</span></summary>
+          <p lang="zh-Hant">iPhone 需要 iOS 15.5 以上，Android 需要 Android 8 以上。介面有繁體中文、簡體中文、英文、日文與韓文。</p>
+          <p lang="zh-Hans">iPhone 需要 iOS 15.5 以上，Android 需要 Android 8 以上。界面有繁体中文、简体中文、英文、日文与韩文。</p>
+          <p lang="en">iPhone with iOS 15.5 or later, and Android phones with Android 8 or later. Pibook speaks English, Japanese, Korean, Traditional Chinese and Simplified Chinese.</p>
+          <p lang="ja">iOS 15.5 以降の iPhone と、Android 8 以降のスマホです。日本語、英語、韓国語、繁体字中国語、簡体字中国語に対応しています。</p>
+          <p lang="ko">iOS 15.5 이상의 iPhone과 Android 8 이상의 휴대폰에서 쓸 수 있어요. 한국어, 영어, 일본어, 중국어 번체와 간체를 지원해요.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ 下載 ══ -->
+  <section class="band dl" id="download">
+    <div class="w">
+      <img src="/assets/mascot/pipi_walking.webp" alt="" loading="lazy" decoding="async">
+      <h2 lang="zh-Hant"><span class="k">今天拍的，</span><span class="k">今天就整理好</span></h2>
+      <h2 lang="zh-Hans"><span class="k">今天拍的，</span><span class="k">今天就整理好</span></h2>
+      <h2 lang="en">Sort today's photos today</h2>
+      <h2 lang="ja"><span class="k">今日の写真は、</span><span class="k">今日のうちに</span></h2>
+      <h2 lang="ko">오늘 찍은 사진은 오늘 정리해요</h2>
+      <div class="badges">
+        <a class="store-badge store-badge--apple" href="https://apps.apple.com/app/id6806170678" aria-label="Download on the App Store">
+          <svg class="sb-glyph" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.05 12.54c-.03-2.9 2.37-4.3 2.48-4.37-1.35-1.98-3.46-2.25-4.21-2.28-1.79-.18-3.5 1.05-4.4 1.05-.9 0-2.31-1.03-3.8-1-1.95.03-3.75 1.14-4.76 2.88-2.03 3.52-.52 8.73 1.46 11.59.97 1.4 2.12 2.97 3.63 2.91 1.46-.06 2.01-.94 3.77-.94 1.76 0 2.26.94 3.8.91 1.57-.03 2.57-1.42 3.53-2.83 1.11-1.62 1.57-3.19 1.6-3.27-.04-.02-3.07-1.18-3.1-4.65ZM14.16 4c.8-.97 1.34-2.32 1.19-3.67-1.15.05-2.55.77-3.38 1.74-.74.86-1.39 2.24-1.22 3.56 1.29.1 2.6-.65 3.41-1.63Z"/></svg>
+          <span class="sb-text"><small>Download on the</small><strong>App Store</strong></span>
+        </a>
+        <a class="store-badge store-badge--play" href="https://play.google.com/store/apps/details?id=com.minobear.pibook" aria-label="Get it on Google Play">
+          <svg class="sb-glyph sb-glyph--play" viewBox="0 0 512 512" aria-hidden="true"><defs><linearGradient id="pbPlayA2" x1="261.2" y1="63.4" x2="53.4" y2="271.2" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#00A0FF"/><stop offset=".01" stop-color="#00A1FF"/><stop offset=".26" stop-color="#00BEFF"/><stop offset=".51" stop-color="#00D2FF"/><stop offset=".76" stop-color="#00DFFF"/><stop offset="1" stop-color="#00E3FF"/></linearGradient><linearGradient id="pbPlayB2" x1="504.6" y1="256" x2="82.5" y2="256" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#FFE000"/><stop offset=".41" stop-color="#FFBD00"/><stop offset=".78" stop-color="#FFA500"/><stop offset="1" stop-color="#FF9C00"/></linearGradient><linearGradient id="pbPlayC2" x1="437.5" y1="296.3" x2="16.9" y2="716.9" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#FF3A44"/><stop offset="1" stop-color="#C31162"/></linearGradient><linearGradient id="pbPlayD2" x1="46.1" y1="-112.2" x2="233.9" y2="75.6" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#32A071"/><stop offset=".07" stop-color="#2DA771"/><stop offset=".48" stop-color="#15CF74"/><stop offset=".8" stop-color="#06E775"/><stop offset="1" stop-color="#00F076"/></linearGradient></defs><path fill="url(#pbPlayA2)" d="M99.6 24.8C93.4 31.3 89.8 41.4 89.8 54.5v403c0 13.1 3.6 23.2 9.8 29.7l1.3 1.3 225.9-225.9v-5.3L101 23.5l-1.4 1.3z"/><path fill="url(#pbPlayB2)" d="M401.9 331.6l-75.1-75.1v-5.3l75.2-75.2 1.7 1 89.1 50.6c25.4 14.4 25.4 38.1 0 52.6l-89.1 50.6-1.8.8z"/><path fill="url(#pbPlayC2)" d="M403.7 330.8l-76.9-76.9L99.6 481.1c8.4 8.9 22.2 10 37.8 1.1l266.3-151.4"/><path fill="url(#pbPlayD2)" d="M403.7 177.1L137.4 25.8C121.8 16.9 108 18 99.6 26.9l227.2 227.1 76.9-76.9z"/></svg>
+          <span class="sb-text"><small>GET IT ON</small><strong>Google Play</strong></span>
+        </a>
+      </div>
     </div>
   </section>
 
@@ -526,7 +1069,7 @@
   </div>
 </footer>
 <!-- @/partial:footer -->
-
-<script src="/assets/lang.js?v=20260925"></script>
+<script src="/assets/lang.js?v=20261229"></script>
+<script src="/assets/home.js?v=20261229"></script>
 </body>
 </html>

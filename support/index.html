@@ -106,7 +106,7 @@
 <link rel="canonical" href="https://pibook.app/support/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="/assets/style.css?v=20260925">
+<link rel="stylesheet" href="/assets/style.css?v=20261229">
 </head>
 <body>
 
@@ -125,15 +125,25 @@
         <span lang="zh-Hans" class="latin">PIBOOK</span>
       </span>
     </a>
+    <nav class="site-nav">
+      <a href="/#organise"><span lang="zh-Hant">整理</span><span lang="zh-Hans">整理</span><span lang="en">Organise</span><span lang="ja">整理</span><span lang="ko">정리</span></a>
+      <a href="/#search"><span lang="zh-Hant">搜尋</span><span lang="zh-Hans">搜索</span><span lang="en">Search</span><span lang="ja">検索</span><span lang="ko">검색</span></a>
+      <a href="/#edit"><span lang="zh-Hant">修圖</span><span lang="zh-Hans">修图</span><span lang="en">Edit</span><span lang="ja">写真編集</span><span lang="ko">사진 편집</span></a>
+      <a href="/#video"><span lang="zh-Hant">剪輯</span><span lang="zh-Hans">剪辑</span><span lang="en">Video</span><span lang="ja">動画編集</span><span lang="ko">동영상 편집</span></a>
+      <a href="/#memories"><span lang="zh-Hant">回憶</span><span lang="zh-Hans">回忆</span><span lang="en">Memories</span><span lang="ja">思い出</span><span lang="ko">추억</span></a>
+      <a href="/#privacy"><span lang="zh-Hant">隱私</span><span lang="zh-Hans">隐私</span><span lang="en">Privacy</span><span lang="ja">プライバシー</span><span lang="ko">개인정보</span></a>
+    </nav>
     <div class="lang-switch">
       <button type="button" class="lang-button" id="lang-button"
               aria-haspopup="menu" aria-expanded="false" aria-controls="lang-menu">
         <svg class="lang-globe" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.6"/><path d="M3.4 12h17.2"/><path d="M12 3.4c2.3 2.4 3.5 5.3 3.5 8.6s-1.2 6.2-3.5 8.6c-2.3-2.4-3.5-5.3-3.5-8.6s1.2-6.2 3.5-8.6z"/></svg>
-        <span lang="zh-Hant">繁體中文</span>
-        <span lang="zh-Hans">简体中文</span>
-        <span lang="en">English</span>
-        <span lang="ja">日本語</span>
-        <span lang="ko">한국어</span>
+        <span class="lang-now">
+          <span lang="zh-Hant">繁體中文</span>
+          <span lang="zh-Hans">简体中文</span>
+          <span lang="en">English</span>
+          <span lang="ja">日本語</span>
+          <span lang="ko">한국어</span>
+        </span>
         <svg class="lang-chevron" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.6 6 7.6 9 4.6"/></svg>
       </button>
       <ul class="lang-menu" id="lang-menu" role="menu" aria-labelledby="lang-button" hidden>
@@ -144,6 +154,7 @@
         <li role="none"><button type="button" role="menuitemradio" aria-checked="false" data-set-lang="ko"><span lang="ko">한국어</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.4 6.6 11.4 12.5 4.8"/></svg></button></li>
       </ul>
     </div>
+    <a class="site-get" href="/#download"><span lang="zh-Hant">下載</span><span lang="zh-Hans">下载</span><span lang="en">Get the app</span><span lang="ja">ダウンロード</span><span lang="ko">다운로드</span></a>
   </div>
 </header>
 <!-- @/partial:header -->
@@ -157,11 +168,11 @@
     <h1 lang="ja">サポート</h1>
     <h1 lang="ko">지원</h1>
     <div class="doc-meta">
-      <span lang="zh-Hant">最後更新：2026 年 10 月 8 日</span>
-      <span lang="zh-Hans">最后更新：2026 年 10 月 8 日</span>
-      <span lang="en">Last updated: 8 October 2026</span>
-      <span lang="ja">最終更新日：2026年10月8日</span>
-      <span lang="ko">최종 수정일: 2026년 10월 8일</span>
+      <span lang="zh-Hant">最後更新：2026 年 12 月 29 日</span>
+      <span lang="zh-Hans">最后更新：2026 年 12 月 29 日</span>
+      <span lang="en">Last updated: 29 December 2026</span>
+      <span lang="ja">最終更新日：2026年12月29日</span>
+      <span lang="ko">최종 수정일: 2026년 12월 29일</span>
     </div>
   </div>
 
@@ -202,13 +213,13 @@
       <details>
         <summary>我的照片會被上傳嗎？</summary>
         <div class="answer">
-          <p>不會。相似照分群、臉部偵測、品質評分、壓縮，全部在你的手機上完成，我們的伺服器上沒有你的任何照片。</p>
+          <p>不會。相似照片分群、搜尋、修圖、剪輯、自動字幕與壓縮，全部在你的手機上完成，我們的伺服器上沒有你的任何照片。</p>
         </div>
       </details>
       <details>
         <summary>你們會辨識照片裡的人是誰嗎？</summary>
         <div class="answer">
-          <p>不會。臉部偵測只用來判斷「這張裡的臉清不清楚、眼睛有沒有閉起來」，好在一組相似照中挑出比較好的那張。我們不建立臉部特徵樣板，也不比對不同照片裡的人是不是同一個人，這些資料完全不離開你的裝置。</p>
+          <p>不會。臉部偵測只用來找出臉在哪裡、清不清楚、眼睛有沒有閉起來，好在一組相似照片中挑出比較好的那張，並讓美顏與臉部馬賽克作用在對的位置。我們不建立臉部特徵樣板，也不比對不同照片裡的人是不是同一個人，這些資料完全不離開你的裝置。</p>
         </div>
       </details>
       <details>
@@ -230,13 +241,13 @@
       <details>
         <summary>我的照片会被上传吗？</summary>
         <div class="answer">
-          <p>不会。相似照片分组、人脸检测、质量评分、压缩，全部在你的手机上完成，我们的服务器上没有你的任何照片。</p>
+          <p>不会。相似照片分组、搜索、修图、剪辑、自动字幕与压缩，全部在你的手机上完成，我们的服务器上没有你的任何照片。</p>
         </div>
       </details>
       <details>
         <summary>你们会识别照片里的人是谁吗？</summary>
         <div class="answer">
-          <p>不会。人脸检测只用来判断“这张照片里的脸清不清楚、眼睛有没有闭上”，以便在一组相似照片中挑出更好的那张。我们不建立人脸特征模板，也不比对不同照片里的人是不是同一个人，这些数据完全不会离开你的设备。</p>
+          <p>不会。人脸检测只用来找出脸在哪里、清不清楚、眼睛有没有闭上，以便在一组相似照片中挑出更好的那张，并让美颜与脸部马赛克作用在对的位置。我们不建立人脸特征模板，也不比对不同照片里的人是不是同一个人，这些数据完全不会离开你的设备。</p>
         </div>
       </details>
       <details>
@@ -258,13 +269,13 @@
       <details>
         <summary>Are my photos uploaded?</summary>
         <div class="answer">
-          <p>No. Grouping, face detection, quality scoring and compression all run on your phone. Our servers hold none of your photos.</p>
+          <p>No. Grouping similar photos, search, photo and video editing, auto captions and compression all run on your phone. Our servers hold none of your photos.</p>
         </div>
       </details>
       <details>
         <summary>Do you identify who is in my photos?</summary>
         <div class="answer">
-          <p>No. Face detection only judges whether faces are sharp and eyes are open, so we can pick the better shot from a group of similar ones. We build no face templates, never match people across photos, and none of it leaves your device.</p>
+          <p>No. Face detection only finds where faces are, and whether they are sharp with eyes open. That lets us pick the better shot from a group of similar ones, and lets Beauty and face mosaics land in the right place. We build no face templates, never match people across photos, and none of it leaves your device.</p>
         </div>
       </details>
       <details>
@@ -286,13 +297,13 @@
       <details>
         <summary>写真はアップロードされますか？</summary>
         <div class="answer">
-          <p>いいえ。似ている写真のグループ分け、顔検出、品質評価、圧縮は、すべてお使いの端末上で行われます。私たちのサーバーに写真は 1 枚もありません。</p>
+          <p>いいえ。似ている写真のグループ分け、検索、写真と動画の編集、自動字幕、圧縮は、すべてお使いの端末上で行われます。私たちのサーバーに写真は 1 枚もありません。</p>
         </div>
       </details>
       <details>
         <summary>写真に写っている人が誰なのかを識別しますか？</summary>
         <div class="answer">
-          <p>いいえ。顔検出は「この写真の顔ははっきり写っているか、目を閉じていないか」を判断するためだけに使い、似ている写真のグループの中から、より良い 1 枚を選ぶのに役立てています。顔の特徴テンプレートを作ることはなく、別々の写真に写っている人が同一人物かどうかを照合することもありません。これらのデータが端末の外に出ることは一切ありません。</p>
+          <p>いいえ。顔検出は、顔の位置、はっきり写っているか、目を閉じていないかを調べるためだけに使います。似ている写真のグループの中からより良い 1 枚を選び、美顔や顔のモザイクを正しい位置にかけるためです。顔の特徴テンプレートを作ることはなく、別々の写真に写っている人が同一人物かどうかを照合することもありません。これらのデータが端末の外に出ることは一切ありません。</p>
         </div>
       </details>
       <details>
@@ -314,13 +325,13 @@
       <details>
         <summary>제 사진이 업로드되나요?</summary>
         <div class="answer">
-          <p>아니요. 비슷한 사진 묶기, 얼굴 감지, 품질 평가, 압축은 모두 휴대폰 안에서 이루어져요. 저희 서버에는 사진이 한 장도 없어요.</p>
+          <p>아니요. 비슷한 사진 묶기, 검색, 사진과 동영상 편집, 자동 자막, 압축은 모두 휴대폰 안에서 이루어져요. 저희 서버에는 사진이 한 장도 없어요.</p>
         </div>
       </details>
       <details>
         <summary>사진 속 사람이 누구인지 식별하나요?</summary>
         <div class="answer">
-          <p>아니요. 얼굴 감지는 ‘이 사진 속 얼굴이 선명한지, 눈을 감지는 않았는지’를 판단하는 데에만 쓰여요. 비슷한 사진 묶음에서 더 잘 나온 한 장을 고르기 위해서예요. 얼굴 특징 템플릿을 만들지 않고, 여러 사진 속 사람이 같은 사람인지 비교하지도 않아요. 이 데이터는 기기 밖으로 전혀 나가지 않아요.</p>
+          <p>아니요. 얼굴 감지는 얼굴이 어디에 있는지, 선명한지, 눈을 감지는 않았는지 알아보는 데에만 쓰여요. 비슷한 사진 묶음에서 더 잘 나온 한 장을 고르고, 뷰티와 얼굴 모자이크를 알맞은 위치에 적용하기 위해서예요. 얼굴 특징 템플릿을 만들지 않고, 여러 사진 속 사람이 같은 사람인지 비교하지도 않아요. 이 데이터는 기기 밖으로 전혀 나가지 않아요.</p>
         </div>
       </details>
       <details>
@@ -334,6 +345,146 @@
         <summary>이용 데이터 공유를 끌 수 있나요?</summary>
         <div class="answer">
           <p>네, 언제든지 끌 수 있어요. ‘프로필 → 고급 설정과 초기화 → 이용 데이터 공유’ 스위치를 끄면 돼요. 끈 뒤에는 앱이 분석 이벤트를 하나도 보내지 않아요.</p>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- ─────────────────────────────────────────────────────────── -->
+  <section>
+    <h2 lang="zh-Hant">搜尋、修圖與剪輯</h2>
+    <h2 lang="zh-Hans">搜索、修图与剪辑</h2>
+    <h2 lang="en">Search, photo editing and video editing</h2>
+    <h2 lang="ja">検索と編集</h2>
+    <h2 lang="ko">검색과 편집</h2>
+
+    <div lang="zh-Hant" class="faq">
+      <details>
+        <summary>第一次搜尋，為什麼要等一下？</summary>
+        <div class="answer">
+          <p>拍簿要先在你的手機上認識照片裡有什麼，照片越多，需要的時間越久。過程中就可以開始找，結果會陸續補上。</p>
+        </div>
+      </details>
+      <details>
+        <summary>搜尋結果為什麼分成兩段？</summary>
+        <div class="answer">
+          <p>「最相關」是最符合那句話的照片，「可能相關」是有點像、但不確定的照片。找不到想要的那張時，多加一個時間或地點通常會更準。</p>
+        </div>
+      </details>
+      <details>
+        <summary>修圖覆寫了原照片，還能還原嗎？</summary>
+        <div class="answer">
+          <p>可以。在拍簿裡打開那張照片的修圖畫面，選「還原成原照片」，就會回到修圖之前的樣子。</p>
+        </div>
+      </details>
+      <details>
+        <summary>為什麼有些功能要先下載東西？</summary>
+        <div class="answer">
+          <p>AI 消除、Android 的自動字幕這類功能需要的模型比較大，所以不放在 App 裡，第一次使用時才下載。下載之後都在你的手機上執行，不會送出照片、影片或聲音。</p>
+        </div>
+      </details>
+    </div>
+    <div lang="zh-Hans" class="faq">
+      <details>
+        <summary>第一次搜索，为什么要等一下？</summary>
+        <div class="answer">
+          <p>拍簿要先在你的手机上认识照片里有什么，照片越多，需要的时间越久。过程中就可以开始找，结果会陆续补上。</p>
+        </div>
+      </details>
+      <details>
+        <summary>搜索结果为什么分成两段？</summary>
+        <div class="answer">
+          <p>“最相关”是最符合那句话的照片，“可能相关”是有点像、但不确定的照片。找不到想要的那张时，多加一个时间或地点通常会更准。</p>
+        </div>
+      </details>
+      <details>
+        <summary>修图覆盖了原照片，还能还原吗？</summary>
+        <div class="answer">
+          <p>可以。在拍簿里打开那张照片的修图画面，选“还原为原照片”，就会回到修图之前的样子。</p>
+        </div>
+      </details>
+      <details>
+        <summary>为什么有些功能要先下载东西？</summary>
+        <div class="answer">
+          <p>AI 消除、Android 的自动字幕这类功能需要的模型比较大，所以不放在 App 里，第一次使用时才下载。下载之后都在你的手机上运行，不会发送照片、视频或声音。</p>
+        </div>
+      </details>
+    </div>
+    <div lang="en" class="faq">
+      <details>
+        <summary>Why does the first search take a moment?</summary>
+        <div class="answer">
+          <p>Pibook first gets to know what is in your photos, on your phone, and a larger library takes longer. You can search while it works, and more results appear as it goes.</p>
+        </div>
+      </details>
+      <details>
+        <summary>Why are results split into two groups?</summary>
+        <div class="answer">
+          <p>Best matches fit what you typed most closely. Possible matches look similar, but are less certain. If the photo you want is missing, adding a time or a place usually helps.</p>
+        </div>
+      </details>
+      <details>
+        <summary>I overwrote the original when editing. Can I go back?</summary>
+        <div class="answer">
+          <p>Yes. Open that photo in the Pibook editor and choose Revert to original. It returns to how it was before you edited it.</p>
+        </div>
+      </details>
+      <details>
+        <summary>Why do some features need a download first?</summary>
+        <div class="answer">
+          <p>Features such as AI erase, and auto captions on Android, use larger models that are not included in the app, so they download the first time you use them. After that they run on your phone and never send your photos, videos or sound.</p>
+        </div>
+      </details>
+    </div>
+    <div lang="ja" class="faq">
+      <details>
+        <summary>初めての検索に時間がかかるのはなぜですか？</summary>
+        <div class="answer">
+          <p>最初に、写真に何が写っているかを端末の中で確認するためです。枚数が多いほど時間がかかりますが、途中でも検索でき、結果は順次追加されます。</p>
+        </div>
+      </details>
+      <details>
+        <summary>検索結果が 2 つに分かれているのはなぜですか？</summary>
+        <div class="answer">
+          <p>「関連度が高い」は入力した言葉によく合う写真、「関連の可能性あり」は似ているものの確実ではない写真です。見つからないときは、時期や場所を加えると探しやすくなります。</p>
+        </div>
+      </details>
+      <details>
+        <summary>編集で元の写真を置き換えました。元に戻せますか？</summary>
+        <div class="answer">
+          <p>はい。Pibook でその写真の編集画面を開き、「オリジナルに戻す」を選ぶと、編集前の状態に戻ります。</p>
+        </div>
+      </details>
+      <details>
+        <summary>使う前にダウンロードが必要な機能があるのはなぜですか？</summary>
+        <div class="answer">
+          <p>AI消去や Android の自動字幕などは、使用するモデルが大きいため、アプリには含めず、初めて使うときにダウンロードします。その後は端末の中で動作し、写真、動画、音声が送信されることはありません。</p>
+        </div>
+      </details>
+    </div>
+    <div lang="ko" class="faq">
+      <details>
+        <summary>첫 검색은 왜 시간이 걸리나요?</summary>
+        <div class="answer">
+          <p>먼저 사진 속에 무엇이 있는지 휴대폰 안에서 살펴보기 때문이에요. 사진이 많을수록 오래 걸리지만, 그동안에도 검색할 수 있고 결과가 차례로 추가돼요.</p>
+        </div>
+      </details>
+      <details>
+        <summary>검색 결과가 왜 두 부분으로 나뉘나요?</summary>
+        <div class="answer">
+          <p>‘가장 관련 있는 사진’은 입력한 말에 가장 잘 맞는 사진이고, ‘관련 있을 수도 있음’은 비슷하지만 확실하지 않은 사진이에요. 원하는 사진이 없다면 시기나 장소를 덧붙여 보세요.</p>
+        </div>
+      </details>
+      <details>
+        <summary>편집하면서 원본을 덮어썼어요. 되돌릴 수 있나요?</summary>
+        <div class="answer">
+          <p>네. Pibook에서 그 사진의 편집 화면을 열고 ‘원본으로 되돌리기’를 고르면 편집하기 전으로 돌아가요.</p>
+        </div>
+      </details>
+      <details>
+        <summary>왜 어떤 기능은 먼저 내려받아야 하나요?</summary>
+        <div class="answer">
+          <p>AI 지우기나 Android의 자동 자막 같은 기능은 모델이 커서 앱에 넣지 않고, 처음 쓸 때 내려받아요. 그다음부터는 휴대폰 안에서 실행되고 사진, 동영상, 소리를 보내지 않아요.</p>
         </div>
       </details>
     </div>
@@ -518,10 +669,11 @@
       <details>
         <summary>我不小心刪掉照片了，救得回來嗎？</summary>
         <div class="answer">
-          <p>拍簿本身沒有你的照片副本，所以我們沒辦法直接幫你救回。但作業系統通常還留著：</p>
-          <p><strong>iPhone：</strong>照片 App → 相簿 → 最近刪除（保留 30 天）。<br>
-          <strong>Android：</strong>Google 相簿 → 收藏庫 → 垃圾桶（保留 30 或 60 天）。</p>
-          <p>建議整理前先確認你有可靠的雲端備份。</p>
+          <p>丟掉的照片會先放在<strong>待刪除</strong>，確認刪除之前，隨時可以在那裡復原。</p>
+          <p>確認刪除之後，系統通常還會保留 30 天：</p>
+          <p><strong>iPhone：</strong>「照片」App → 最近刪除。<br>
+          <strong>Android 11 以上：</strong>拍簿的「個人 → 進階與重設 → 最近刪除」，可以直接還原。</p>
+          <p>拍簿沒有你的照片副本，超過保留期限就無法救回。整理前，建議先確認你有可靠的雲端備份。</p>
         </div>
       </details>
       <details>
@@ -548,10 +700,11 @@
       <details>
         <summary>我不小心删掉了照片，还能找回来吗？</summary>
         <div class="answer">
-          <p>拍簿本身没有你的照片副本，所以我们没办法直接帮你找回。但操作系统通常还保留着：</p>
-          <p><strong>iPhone：</strong>照片 App → 相簿 → 最近删除（保留 30 天）。<br>
-          <strong>Android：</strong>Google 相册 → 合集 → 回收站（保留 30 或 60 天）。</p>
-          <p>建议在整理前先确认你有可靠的云端备份。</p>
+          <p>丢掉的照片会先放在<strong>待删除</strong>，确认删除之前，随时可以在那里恢复。</p>
+          <p>确认删除之后，系统通常还会保留 30 天：</p>
+          <p><strong>iPhone：</strong>“照片”App → 最近删除。<br>
+          <strong>Android 11 以上：</strong>拍簿的“个人 → 进阶与重设 → 最近删除”，可以直接恢复。</p>
+          <p>拍簿没有你的照片副本，超过保留期限就无法找回。整理前，建议先确认你有可靠的云端备份。</p>
         </div>
       </details>
       <details>
@@ -578,10 +731,11 @@
       <details>
         <summary>I deleted a photo by mistake — can it be recovered?</summary>
         <div class="answer">
-          <p>Pibook holds no copy of your photos, so we cannot recover it directly. Your operating system usually still has it:</p>
-          <p><strong>iPhone:</strong> Photos → Albums → Recently Deleted (kept 30 days).<br>
-          <strong>Android:</strong> Google Photos → Library → Trash (kept 30 or 60 days).</p>
-          <p>We recommend confirming you have a reliable cloud backup before an organising session.</p>
+          <p>Discarded photos wait in <strong>Pending deletion</strong>, and you can restore them there any time before you confirm.</p>
+          <p>After you confirm, your phone usually keeps them for 30 days:</p>
+          <p><strong>iPhone:</strong> Photos app → Recently Deleted.<br>
+          <strong>Android 11 or later:</strong> in Pibook, Profile → Advanced &amp; reset → Recently deleted, where you can restore them directly.</p>
+          <p>Pibook holds no copy of your photos, so nothing can be recovered after that. We recommend checking that you have a reliable cloud backup before you start organising.</p>
         </div>
       </details>
       <details>
@@ -608,10 +762,11 @@
       <details>
         <summary>誤って写真を削除してしまいました。元に戻せますか？</summary>
         <div class="answer">
-          <p>Pibook は写真のコピーを持っていないため、私たちが直接復元することはできません。ただし、多くの場合は OS 側にまだ残っています。</p>
-          <p><strong>iPhone：</strong>写真アプリ → アルバム → 最近削除した項目（30 日間保存）<br>
-          <strong>Android：</strong>Google フォト → ライブラリ → ゴミ箱（30 日間または 60 日間保存）</p>
-          <p>整理を始める前に、信頼できるクラウドのバックアップがあるかどうかを確認しておくことをおすすめします。</p>
+          <p>削除予定の写真は、削除を確認する前なら、いつでも<strong>「削除予定」</strong>から戻せます。</p>
+          <p>削除を確認したあとも、通常は 30 日間、端末に残っています。</p>
+          <p><strong>iPhone：</strong>「写真」アプリ → 最近削除した項目<br>
+          <strong>Android 11 以降：</strong>Pibook の「マイページ → 詳細とリセット → 最近削除した項目」から直接戻せます。</p>
+          <p>Pibook は写真のコピーを持っていないため、保存期間を過ぎた写真は復元できません。整理を始める前に、信頼できるクラウドのバックアップがあるかどうかを確認しておくことをおすすめします。</p>
         </div>
       </details>
       <details>
@@ -638,10 +793,11 @@
       <details>
         <summary>실수로 사진을 지웠어요. 되살릴 수 있나요?</summary>
         <div class="answer">
-          <p>Pibook에는 사진 사본이 없어서 저희가 직접 되살려 드릴 수는 없어요. 하지만 대개는 운영체제에 아직 남아 있어요.</p>
-          <p><strong>iPhone:</strong> 사진 앱 → 앨범 → 최근 삭제된 항목(30일 동안 보관)<br>
-          <strong>Android:</strong> Google 포토 → 라이브러리 → 휴지통(30일 또는 60일 동안 보관)</p>
-          <p>정리를 시작하기 전에 믿을 수 있는 클라우드 백업이 있는지 먼저 확인해 두시길 권해요.</p>
+          <p>삭제 예정 사진은 삭제를 확인하기 전까지 언제든 <strong>‘삭제 예정’</strong>에서 되돌릴 수 있어요.</p>
+          <p>삭제를 확인한 뒤에도 보통 30일 동안 기기에 남아 있어요.</p>
+          <p><strong>iPhone:</strong> ‘사진’ 앱 → 최근 삭제된 항목<br>
+          <strong>Android 11 이상:</strong> Pibook의 ‘프로필 → 고급 설정과 초기화 → 최근 삭제된 항목’에서 바로 복원할 수 있어요.</p>
+          <p>Pibook에는 사진 사본이 없어서 보관 기간이 지난 사진은 되살릴 수 없어요. 정리를 시작하기 전에 믿을 수 있는 클라우드 백업이 있는지 먼저 확인해 두시길 권해요.</p>
         </div>
       </details>
       <details>
@@ -757,6 +913,6 @@
 </footer>
 <!-- @/partial:footer -->
 
-<script src="/assets/lang.js?v=20260925"></script>
+<script src="/assets/lang.js?v=20261229"></script>
 </body>
 </html>

@@ -106,7 +106,7 @@
 <link rel="canonical" href="https://pibook.app/delete-account/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="/assets/style.css?v=20260925">
+<link rel="stylesheet" href="/assets/style.css?v=20261229">
 </head>
 <body>
 
@@ -125,15 +125,25 @@
         <span lang="zh-Hans" class="latin">PIBOOK</span>
       </span>
     </a>
+    <nav class="site-nav">
+      <a href="/#organise"><span lang="zh-Hant">整理</span><span lang="zh-Hans">整理</span><span lang="en">Organise</span><span lang="ja">整理</span><span lang="ko">정리</span></a>
+      <a href="/#search"><span lang="zh-Hant">搜尋</span><span lang="zh-Hans">搜索</span><span lang="en">Search</span><span lang="ja">検索</span><span lang="ko">검색</span></a>
+      <a href="/#edit"><span lang="zh-Hant">修圖</span><span lang="zh-Hans">修图</span><span lang="en">Edit</span><span lang="ja">写真編集</span><span lang="ko">사진 편집</span></a>
+      <a href="/#video"><span lang="zh-Hant">剪輯</span><span lang="zh-Hans">剪辑</span><span lang="en">Video</span><span lang="ja">動画編集</span><span lang="ko">동영상 편집</span></a>
+      <a href="/#memories"><span lang="zh-Hant">回憶</span><span lang="zh-Hans">回忆</span><span lang="en">Memories</span><span lang="ja">思い出</span><span lang="ko">추억</span></a>
+      <a href="/#privacy"><span lang="zh-Hant">隱私</span><span lang="zh-Hans">隐私</span><span lang="en">Privacy</span><span lang="ja">プライバシー</span><span lang="ko">개인정보</span></a>
+    </nav>
     <div class="lang-switch">
       <button type="button" class="lang-button" id="lang-button"
               aria-haspopup="menu" aria-expanded="false" aria-controls="lang-menu">
         <svg class="lang-globe" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.6"/><path d="M3.4 12h17.2"/><path d="M12 3.4c2.3 2.4 3.5 5.3 3.5 8.6s-1.2 6.2-3.5 8.6c-2.3-2.4-3.5-5.3-3.5-8.6s1.2-6.2 3.5-8.6z"/></svg>
-        <span lang="zh-Hant">繁體中文</span>
-        <span lang="zh-Hans">简体中文</span>
-        <span lang="en">English</span>
-        <span lang="ja">日本語</span>
-        <span lang="ko">한국어</span>
+        <span class="lang-now">
+          <span lang="zh-Hant">繁體中文</span>
+          <span lang="zh-Hans">简体中文</span>
+          <span lang="en">English</span>
+          <span lang="ja">日本語</span>
+          <span lang="ko">한국어</span>
+        </span>
         <svg class="lang-chevron" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.6 6 7.6 9 4.6"/></svg>
       </button>
       <ul class="lang-menu" id="lang-menu" role="menu" aria-labelledby="lang-button" hidden>
@@ -144,6 +154,7 @@
         <li role="none"><button type="button" role="menuitemradio" aria-checked="false" data-set-lang="ko"><span lang="ko">한국어</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.4 6.6 11.4 12.5 4.8"/></svg></button></li>
       </ul>
     </div>
+    <a class="site-get" href="/#download"><span lang="zh-Hant">下載</span><span lang="zh-Hans">下载</span><span lang="en">Get the app</span><span lang="ja">ダウンロード</span><span lang="ko">다운로드</span></a>
   </div>
 </header>
 <!-- @/partial:header -->
@@ -740,6 +751,6 @@
 </footer>
 <!-- @/partial:footer -->
 
-<script src="/assets/lang.js?v=20260925"></script>
+<script src="/assets/lang.js?v=20261229"></script>
 </body>
 </html>

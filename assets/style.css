@@ -89,7 +89,7 @@
 
 * { box-sizing: border-box; }
 
-html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+html { scroll-behavior: smooth; scroll-padding-top: 64px; }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
@@ -133,13 +133,51 @@ body {
 }
 
 .site-header .inner {
-  max-width: 1000px;
+  max-width: 1248px;
   margin: 0 auto;
-  padding: 14px 24px;
+  padding: 13px clamp(20px, 3.4vw, 32px);
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 16px;
+  gap: 14px;
+}
+
+/* 首頁各段的入口。寬度不夠就整排收起來：手機上往下捲就是同一件事。 */
+.site-nav { display: flex; gap: 4px; margin: 0 auto 0 clamp(16px, 3vw, 44px); }
+.site-nav a {
+  padding: 7px 11px;
+  border-radius: 9px;
+  color: var(--ink-soft);
+  font-size: 14.5px;
+  font-weight: 500;
+  line-height: 1.4;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color .15s ease;
+}
+.site-nav a:hover { color: var(--ink); }
+.site-get {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  height: 36px;
+  padding: 0 17px;
+  border-radius: 11px;
+  background: var(--ink);
+  color: var(--ground);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.site-nav a:focus-visible, .site-get:focus-visible { outline: 2px solid var(--coral-mark); outline-offset: 2px; }
+@media (max-width: 960px) {
+  .site-nav { display: none; }
+  .brand { margin-right: auto; }
+}
+@media (max-width: 460px) {
+  .lang-now { display: none; }
+  .lang-button { padding: 0 10px; }
 }
 
 .brand {
@@ -671,6 +709,9 @@ code {
 }
 
 .btn:hover { background: var(--blue-deep); color: #fff; }
+/* 內文連結的顏色比 .btn 具體，會把按鈕上的字染成藍灰、讀不清楚。 */
+main a.btn, a.btn { background: var(--ink); color: var(--ground); }
+main a.btn:hover, a.btn:hover { background: var(--ink); color: var(--ground); opacity: .9; }
 
 /* ── 頁尾 ─────────────────────────────────────────────────────────── */
 
@@ -682,9 +723,9 @@ code {
 }
 
 .site-footer .inner {
-  max-width: 1000px;
+  max-width: 1248px;
   margin: 0 auto;
-  padding: 0 24px;
+  padding: 0 clamp(20px, 3.4vw, 32px);
   display: flex;
   flex-wrap: wrap;
   gap: 32px;
